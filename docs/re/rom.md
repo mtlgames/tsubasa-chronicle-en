@@ -37,7 +37,7 @@ Running `tools/ndsrom.py` on the clean dump matches **100% of all 62+ MiB of Nit
 - `0x1E43D0..0x1E4400` (48 B, FAT → ICON)
 - `0x1E4C40..0x1E4E00` (448 B, ICON → NitroFS)
 
-In Phase 3, zeroing those 5 alignment pads produces a **100% byte-identical** 64 MiB ROM.
+Zeroing those 5 alignment pads produces a **100% byte-identical** 64 MiB ROM, implemented in `tools/ndsrom.py` and verified by `tests/test_identity.py`.
 
 ## `arm9.bin` internal memory map (**verified**)
 
