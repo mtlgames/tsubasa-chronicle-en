@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 import engine_hooks  # noqa: E402
 import font_en  # noqa: E402
+import gfx  # noqa: E402
 import groups  # noqa: E402
 from ndsrom import save as nds_save  # noqa: E402
 
@@ -288,9 +289,12 @@ def build_rom(
     overrides: Optional[Dict[str, str]] = None,
     writes_log_path: Optional[Path] = None,
     slots_log_path: Optional[Path] = None,
+    apply_gfx: Optional[bool] = None,
 ) -> Tuple[bytes, Dict[str, object]]:
     """Build patched NDS ROM bytes and return (rom_bytes, stats)."""
     overrides = overrides or {}
+    if apply_gfx is None:
+        apply_gfx = not marker
     scripts = load_all_scripts()
     rom = ndspy.rom.NintendoDSRom(orig_rom_bytes)
     orig_arm9 = bytes(rom.arm9)
@@ -311,6 +315,32 @@ def build_rom(
             orig_slice = orig_slice + b"\xff" * (len(data) - len(orig_slice))
         writes.append(f"{off:X} {orig_slice.hex()} {data.hex()} {by}")
         buf[off:off + len(data)] = data
+
+    # 0. Re-import all redrawn graphics (obj -> objrom.pcg, swf -> SWF_DATA.R00, bgd -> graph/*.bgd, w4 -> arm9)
+    gfx_applied = 0
+    objrom_id = rom.filenames.idOf("graph/objrom.pcg")
+    orig_objrom = bytes(rom.files[objrom_id])
+    if apply_gfx:
+        gfx_done, gfx_bad = gfx.apply(rom, write=True)
+        assert not gfx_bad, f"gfx.apply reported {len(gfx_bad)} problems: {gfx_bad[:5]}"
+        all_units = gfx.units()
+        assert len(gfx_done) == len(all_units), f"gfx.apply drew {len(gfx_done)}/{len(all_units)} units"
+        gfx_applied = len(gfx_done)
+        # Verify objrom Font 1 glyph bank tail was untouched by OBJ sprite edits
+        assert bytes(rom.files[objrom_id])[OBJROM_FONT1_OFF:] == orig_objrom[OBJROM_FONT1_OFF:], (
+            "gfx.apply wrote into objrom.pcg Font 1 glyph bank!"
+        )
+        # Route every w4 ARM9 graphics write through put() so romdiff.py --writes verifies every ARM9 byte
+        gfx_arm9 = bytes(rom.arm9)
+        w4_covered = bytearray(len(orig_arm9))
+        for name, u in all_units.items():
+            if u["kind"] == "w4":
+                off, size, _ = gfx.w4_ref(u["ref"])
+                put(arm9, off, gfx_arm9[off:off + size], f"gfx:{name}")
+                w4_covered[off:off + size] = b"\x01" * size
+        for i in range(len(orig_arm9)):
+            if gfx_arm9[i] != orig_arm9[i] and not w4_covered[i]:
+                raise AssertionError(f"gfx.apply modified arm9+0x{i:X} outside declared w4 ranges")
 
     # 1. Decide which entries to encode & insert
     alloc = font_en.DigraphAllocator()
@@ -340,6 +370,10 @@ def build_rom(
                     target_text = make_marker_text(bank, entry, grp, stress=stress)
                 elif entry.get("en"):
                     target_text = entry["en"]
+                elif bank.startswith("f1_"):
+                    # Pure-ASCII Font 1 strings (e.g. BGM, BGM1..16, TO BE CONTINUED) and DATE_SEP_ID
+                    # must still be re-encoded into our English Font 1 glyph bank (0x000C..0x14E1)!
+                    target_text = entry["jp"]
 
             if target_text is None:
                 if bank.startswith("f1_") and F1_POOL_LO <= ptr_off < F1_POOL_HI:
@@ -362,6 +396,15 @@ def build_rom(
             elif bank == "sjis":
                 raw = f2_alloc.encode_sjis_tagged(target_text)
                 encoded_sjis.append((entry, raw, bank))
+
+    # Verify every translated / classified live entry in every bank was encoded & placed
+    expected_f1 = sum(1 for b in SCRIPT_FILES if b.startswith("f1_") for e in scripts[b]
+                      if groups.classify_entry(b, e) is not None)
+    expected_f2 = sum(1 for e in scripts["f2_wireless"] if groups.classify_entry("f2_wireless", e) is not None)
+    expected_sjis = sum(1 for e in scripts["sjis"] if groups.classify_entry("sjis", e) is not None)
+    assert len(encoded_f1) == expected_f1, f"F1 count mismatch: {len(encoded_f1)} != {expected_f1}"
+    assert len(encoded_f2) == expected_f2, f"F2 count mismatch: {len(encoded_f2)} != {expected_f2}"
+    assert len(encoded_sjis) == expected_sjis, f"SJIS count mismatch: {len(encoded_sjis)} != {expected_sjis}"
 
     # 2. Pack Font 1, Font 2, and SJIS into free in-place pool gaps; spill rest into overflow pool
     f1_gaps = _compute_free_gaps(F1_POOL_LO, F1_POOL_HI, f1_reserved)
@@ -449,12 +492,11 @@ def build_rom(
             written_slots_info.append((slot_off, new_addr, entry["id"]))
             repointed_slots += 1
 
-    # 6. Update graph/objrom.pcg Font 1 glyph bank
-    objrom_id = rom.filenames.idOf("graph/objrom.pcg")
-    orig_objrom = bytes(rom.files[objrom_id])
-    assert len(orig_objrom) == OBJROM_FONT1_OFF + OBJROM_FONT1_LEN
-    new_glyph_bank, total_glyphs = alloc.build_glyph_bank(orig_objrom[OBJROM_FONT1_OFF:])
-    rom.files[objrom_id] = orig_objrom[:OBJROM_FONT1_OFF] + new_glyph_bank
+    # 6. Update graph/objrom.pcg Font 1 glyph bank (preserving any OBJ graphics re-imported in step 0)
+    cur_objrom = bytes(rom.files[objrom_id])
+    assert len(cur_objrom) == OBJROM_FONT1_OFF + OBJROM_FONT1_LEN
+    new_glyph_bank, total_glyphs = alloc.build_glyph_bank(cur_objrom[OBJROM_FONT1_OFF:])
+    rom.files[objrom_id] = cur_objrom[:OBJROM_FONT1_OFF] + new_glyph_bank
 
     # 7. Update arm9 and NDS iconBanner
     rom.arm9 = bytes(arm9)
@@ -475,7 +517,9 @@ def build_rom(
         "f1_inserted": len(encoded_f1),
         "f2_inserted": len(encoded_f2),
         "sjis_inserted": len(encoded_sjis),
+        "gfx_applied": gfx_applied,
         "digraphs_allocated": len(alloc.pair_to_id),
+        "f2_digraphs_allocated": len(f2_alloc.pair_to_id),
         "total_f1_glyphs": total_glyphs,
         "overflow_bytes": len(overflow_buf),
         "overflow_entries": len(overflow_entries),

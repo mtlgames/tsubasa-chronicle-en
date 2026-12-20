@@ -95,10 +95,12 @@ def obj_write(arm9, objrom, sid, img, owner, who):
     px = img.load()
     orig = obj_render(arm9, objrom, sid).load()  # unchanged pixels stay: overlapping parts hide some tile pixels
     bad = []
+    covered = set()
     for part in parts:
         pal = obj_pal(arm9, part["pal"])
         index = {c: i for i, c in reversed(list(enumerate(pal))) if i}
         for cx, cy, off, hi in obj_pixels(part, x0, y0):
+            covered.add((cx, cy))
             c = px[cx, cy]
             if c == orig[cx, cy]:
                 continue
@@ -110,6 +112,9 @@ def obj_write(arm9, objrom, sid, img, owner, who):
                 bad.append(f"{who}: tile byte 0x{off:X} also drawn by {owner[off, hi][0]} differently")
             owner[off, hi] = (who, v)
             objrom[off] = (objrom[off] & 0x0F) | (v << 4) if hi else (objrom[off] & 0xF0) | v
+    outside = [(x, y) for y in range(h) for x in range(w) if px[x, y] != KEY and (x, y) not in covered]
+    if outside:
+        bad.append(f"{who}: {len(outside)} non-transparent pixels outside OAM parts (first at {outside[0]})")
     return bad
 
 

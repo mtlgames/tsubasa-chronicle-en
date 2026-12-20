@@ -178,9 +178,16 @@ def render_logo(unit, region, transparent):
         cnt[c] = cnt.get(c, 0) + 1
     ink = sorted((c for c, n in cnt.items() if n >= 12), key=lum, reverse=True)
     white = (255, 255, 255)
-    wm = wordmark(bx1 - bx0 + 1, by1 - by0 + 1)
-    w, h = wm.size
-    ox, oy = (bx0 + bx1) // 2 - w // 2, (by0 + by1) // 2 - h // 2
+    if transparent:
+        # obj_196 has OAM parts at y=0..31 only for x>=96, y=32..63 for x=0..255, y=64..95 for x=0..223.
+        # Keep the wordmark + 1px white outline strictly inside y=33..80, x=20..222 so zero pixels clip.
+        wm = wordmark(198, 44)
+        w, h = wm.size
+        ox, oy = 121 - w // 2, 33
+    else:
+        wm = wordmark(bx1 - bx0 + 1, by1 - by0 + 1)
+        w, h = wm.size
+        ox, oy = (bx0 + bx1) // 2 - w // 2, (by0 + by1) // 2 - h // 2
     wp = wm.load()
     on = {(ox + x, oy + y) for y in range(h) for x in range(w) if wp[x, y]}
     ring = {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on

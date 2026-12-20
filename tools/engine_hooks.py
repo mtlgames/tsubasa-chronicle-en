@@ -373,6 +373,9 @@ def verify_no_swallowed_branch(orig_arm9: bytes, addr: int, span_len: int) -> No
     lo = max(0, (addr - BASE) - 0x1000)
     hi = min(len(orig_arm9) - 3, (addr - BASE) + span_len + 0x1000)
     for off in range(lo, hi, 4):
+        src = BASE + off
+        if addr <= src < addr + span_len:
+            continue  # internal branch inside the replaced span itself cannot execute after replacement
         w = struct.unpack_from("<I", orig_arm9, off)[0]
         if (w & 0x0E000000) == 0x0A000000:
             imm = w & 0x00FFFFFF

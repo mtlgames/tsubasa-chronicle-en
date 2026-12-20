@@ -291,7 +291,9 @@ def do_logo(u, text):
 def do_bold(u, text):
     img = load(u)
     clear_rect(img, (0, 0, img.width, img.height), "255,0,255")
-    m, s = fit_ttf(text, "fonts/DejaVuSans-Bold.ttf", img.width - 2, 28, 2, smax=26)
+    # obj_556's second OAM part (x=23..55) covers only y=8..23, so cap height at 16 (with 2px outline -> 12px ink)
+    max_h = 16 if u == "obj_556" else 28
+    m, s = fit_ttf(text, "fonts/DejaVuSans-Bold.ttf", img.width - 2, max_h, 2, smax=26)
     put(img, m, img.width / 2, img.height / 2, WHITE, BLACK, r=2)
     return img
 

@@ -76,7 +76,9 @@ def main(argv=None):
     rel = out_path.relative_to(ROOT) if out_path.is_relative_to(ROOT) else out_path
     print(
         f"built {rel}: F1={stats['f1_inserted']} F2={stats['f2_inserted']} SJIS={stats['sjis_inserted']} "
+        f"gfx={stats['gfx_applied']} "
         f"digraphs={stats['digraphs_allocated']} (total_glyphs={stats['total_f1_glyphs']}) "
+        f"f2_digraphs={stats['f2_digraphs_allocated']} "
         f"overflow={stats['overflow_bytes']}B ({stats['overflow_entries']} strs) "
         f"resident={stats['resident_size']}B (end=0x{stats['resident_end']:08X}) "
         f"repointed={stats['repointed_slots']} slots"
