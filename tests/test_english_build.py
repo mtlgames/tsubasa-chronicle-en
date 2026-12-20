@@ -1,4 +1,4 @@
-"""Phase 7 Insert, fit, check tests: full English + 257 graphics ROM build, romdiff, NitroFS leaf diff,
+"""Phase 7 Insert, fit, check tests: full English + 259 graphics ROM build, romdiff, NitroFS leaf diff,
 hook branch-target check, and zero-reachable-Japanese verification."""
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ def built_english(orig_bytes, tmp_path_factory):
     return built, stats, writes_path, slots_path, tmp
 
 
-def _allowed_arm9_ranges(orig_arm9_len: int, new_arm9_len: int) -> list[str]:
+def _allowed_arm9_ranges(orig_arm9: bytes, new_arm9_len: int) -> list[str]:
     """Build explicit inclusive hex ARM9 allowed ranges (hooks, pointers, pools, w4 gfx, autoload)."""
     ranges: list[tuple[int, int]] = []
     # 1. Fixed hook sites + dead BLZ flush stub + modparams + arena_hi literal
@@ -63,7 +63,8 @@ def _allowed_arm9_ranges(orig_arm9_len: int, new_arm9_len: int) -> list[str]:
     ranges.append((0x1A283C, insert.F2_NON_TEXT[0] - 1))
     ranges.append((insert.F2_NON_TEXT[1], insert.F2_POOL_HI - 1))
     for off in (0x1AA114, 0x1AA36C, 0x1AA38C, 0x1B5CA0, 0x1B5CD8):
-        ranges.append((off, off + 63))
+        orig_len = insert._measure_orig_len(orig_arm9, "sjis", off)
+        ranges.append((off, off + orig_len - 1))
     # 3. Valid pointer slots (code literal pools, pointer tables, struct tables)
     scripts = insert.load_all_scripts()
     for bank, entries in scripts.items():
@@ -117,7 +118,7 @@ def test_english_rom_build_romdiff_and_allowed_ranges(orig_bytes, built_english)
     assert rc == 0
 
     # 2. romdiff with explicit allowed ARM9 ranges (without --writes): 0 writes outside allowed regions
-    allowed = _allowed_arm9_ranges(len(orig_rom.arm9), len(built_rom.arm9))
+    allowed = _allowed_arm9_ranges(bytes(orig_rom.arm9), len(built_rom.arm9))
     rc2 = subprocess.call(
         [sys.executable, "-X", "utf8", str(ROOT / "tools/romdiff.py"),
          str(orig_a9), str(built_a9), *allowed],

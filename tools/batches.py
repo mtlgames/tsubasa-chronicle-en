@@ -115,7 +115,7 @@ ANNOTATED = ("box", "max", "_bank")  # set from tools/groups.py + docs/boxes.tsv
 LINES = {"dialogue": 2, "ability_desc": 2, "menu_desc": 2, "item_desc": 4, "popup_msg": 7}  # lines per page
 # Auto-wrap edge (cells) in self-wrapping drawers (0x020148E0 / 0x02014A88 / 0x0200E0A8): a line at or past this
 # width immediately before {nl}/{nl2} double-wraps in the unhooked engine and skips a row.
-SELF_WRAP_EDGE = {"item_desc": 18, "popup_msg": 28, "menu_desc": 28, "ability_desc": 28, "dialogue": 32}
+SELF_WRAP_EDGE = {"item_desc": 18, "popup_msg": 28, "menu_desc": 28, "dialogue": 32}
 OPT_MAX = 20  # choice_opt bar, docs/boxes.tsv
 _BOXES = None
 

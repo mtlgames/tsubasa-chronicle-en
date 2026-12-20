@@ -26,13 +26,14 @@ All findings below are **verified** via DeSmuME cold-boot 45/45 scene marker tou
 - **Single-char `+7 px` advance & safe dialogue wrap:**
   - Single-instruction `BL` hooks at `0x02014A40` (sub string), `0x02014BE8` (main string), `0x02016C18` (boot string), `0x0200E07C` (dialogue), and `0x0200E26C` (choices) advance `+7 px` for single-char IDs `0x000C..0x007F` and `+14 px` for digraphs/original glyphs -> zero half-cell gaps on odd-length strings and concatenations.
   - `0x0200E0A8` (`b dlg_wrap`) replaces `x % 0xE0 == 0` with `if (x >= 0xE0) { x = 0; row++; }` so odd-width dialogue lines still wrap cleanly.
+  - `0x02034220` (`bl card_detail_y_check`) and `0x0204A134` (`b card_detail_draw`) add `{nl}` (`0x80E0`) line breaks, `+7 px` single-char advance, per-line pixel centering, and 2-line Y/blue-box selection to the Card Detail trigger/ability drawer.
 - **Extended VRAM cache (4,096 extra chunks `0x8D59..0x9D58`):**
   - Single-instruction `BL` hooks at main (`0x02016290`, `0x020162B8`, `0x020161D4`, `0x02016208`, `0x02016614`) and sub (`0x02016514`, `0x0201653C`, `0x02016458`, `0x0201648C`, `0x020166C4`) route `chunk_id >= 0x8D59` to `ext_main_cache` / `ext_sub_cache`. Verified live in DeSmuME with 1,634 total Font 1 glyphs.
 
 ## 3. Font 2 English Engine (Wireless Mode)
 
 - **Why 12×12 digraphs instead of `0x020671C0`:** The wireless message box BG uses 2×2 row-major tile blocks (`0x020672B0`, `r7 += 4`), whereas `0x020671C0` (6×12 ASCII) writes 1×2 column-major tiles (`r7 += 2`, causing staggered rows inside a 2×2 tilemap).
-- **Solution:** Pack pairs of the game's own built-in 6×12 1bpp ASCII glyphs (ARM9 `0x0E7C5C`) side-by-side into 18-byte 12×12 1bpp Font 2 digraphs (`0x0222..0x0FFF`) stored in the resident block.
+- **Solution:** Pack pairs of `tools/font_en.py`'s MIT 5×11 bitmap glyphs side-by-side into 18-byte 12×12 1bpp Font 2 digraphs (`0x0222..0x0FFF`, zero retail `0x0E7C5C` pixels copied) stored in the resident block.
   - `0x02066B28`: raise `cmp r4, #0x230` -> `cmp r4, #0x1000`.
   - `0x02067388`: `bl hook_f2_glyph_byte` routes byte offset `>= 546 * 18` (`0x2664`) to the resident Font 2 digraph bank.
   - `0x02066B80` (Shift-JIS drawer): `b hook_f2_sjis` checks for sentinel `0x7F` (format `0x7F, 0x00, u16 digraphs..., 0xFFFF`) and delegates to `0x02066B00`.

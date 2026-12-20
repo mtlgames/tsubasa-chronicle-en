@@ -5,9 +5,9 @@
 #   Font 2 English digraph engine: 1 cell = 6 px (2 cells = one 12x12 digraph cell, +12 px pitch).
 # Every line_max below was measured directly from zoomed cold-boot ruler/marker shots in work/qa/boxes/.
 
-ability_desc	self	26	work/qa/boxes/ability_detail.png	Card Detail blue box; auto-wraps at 26 cells (182 px), max 2 lines (pre-wrap EN <=26)
+ability_desc	self	26	work/qa/boxes/ability_detail.png	Card Detail blue box; hooked drawer (0x0204A134) handles {nl}, +7px advance & per-line centering; max 26 cells (182 px) x 2 lines
 ability_trigger	none	15	work/qa/boxes/ability_detail.png	Card Detail yellow trigger box; 1 line, 15 cells (105 px) fits cleanly inside inner border
-battle_banner	none	30	work/qa/boxes/battle_pre.png	Direct-glyph +14px battle/level-up banner strings (0x0203F25C..0x02060DDC); 1 line <=30 cells
+battle_banner	none	30	work/qa/boxes/battle_pre.png	Direct-glyph +7px half-cell battle/level-up banner strings (0x0203F25C..0x02060DDC); 1 line <=30 cells
 battle_quote	none	28	work/qa/boxes/battle_win.png	Battle Win/taunt top-screen gold box; ruler fits 28 cells (196 px), char 29 hits border
 boot_date_sep	none	6	work/qa/boxes/boot_lucky.png	Special 3-glyph boot date array (f1_14DFB0); encoded as '/', '/', ' ' -> 2026/12/20
 boot_lucky_char	none	14	work/qa/boxes/boot_lucky.png	Boot bubble line 2 after label; bubble total 30 cells (label <=16 + char <=14)

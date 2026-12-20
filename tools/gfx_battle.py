@@ -72,7 +72,7 @@ def pix_mask(text, gap=1):
 
 def ttf_mask(text, font, size, track=0):
     """1-bit mask of `text` set glyph by glyph (advance + track), tight bbox."""
-    f = ImageFont.truetype(str(ROOT / font), size)
+    f = ImageFont.truetype(str(ROOT / font), size, layout_engine=ImageFont.Layout.BASIC)
     adv = [f.getlength(c) for c in text]
     w = int(sum(adv) + track * len(text)) + 8
     m = Image.new("1", (w, size * 2), 0)

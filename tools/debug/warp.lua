@@ -258,6 +258,9 @@ local SCENES = {
   camp_deck_detail = {
     kind = "chapter", ch = 0, opts = RICH,
     post = function()
+      if FORCE_ABILITY then
+        for i = 0, 15 do poke16(SAVE_DECK + i * 30 + 0x10, tonumber(FORCE_ABILITY)) end
+      end
       camp_open(78)
       L.press("-", 30)
       L.press("t200,78", 8)   -- Open Syaoran card detail on top screen

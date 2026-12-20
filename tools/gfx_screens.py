@@ -13,7 +13,7 @@ GRAD = [(255, 164, 115)] * 3 + [(255, 139, 90)] * 4 + [(255, 98, 65)] * 4 + [(25
 
 
 def font(name, size):
-    return ImageFont.truetype(str(ROOT / "fonts" / name), size)
+    return ImageFont.truetype(str(ROOT / "fonts" / name), size, layout_engine=ImageFont.Layout.BASIC)
 
 
 def mask(img_size, text, f, x, base, align="l"):

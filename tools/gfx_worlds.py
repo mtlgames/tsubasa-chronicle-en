@@ -83,10 +83,10 @@ def main():
         size = 99
         for text, x0, x1 in BANNERS.values():
             s = 16
-            while s > 6 and textsize(ImageFont.truetype(str(FONT), s), text)[0] > x1 - x0 + 1:
+            while s > 6 and textsize(ImageFont.truetype(str(FONT), s, layout_engine=ImageFont.Layout.BASIC), text)[0] > x1 - x0 + 1:
                 s -= 1
             size = min(size, s)
-    font = ImageFont.truetype(str(FONT), size)
+    font = ImageFont.truetype(str(FONT), size, layout_engine=ImageFont.Layout.BASIC)
     print("size", size)
     tmpl = blank_scroll()
     tp = tmpl.load()

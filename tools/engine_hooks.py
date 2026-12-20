@@ -3,9 +3,10 @@
 Installs a 3rd NitroSDK autoload block at RESIDENT_BASE (0x023A8000) containing:
   1. Extended Font 1 VRAM cache hooks (4,096 extra chunks 0x8D59..0x9D58 = 5,346 total Font 1 glyphs;
      8 KiB main + 8 KiB sub extension tables zeroed in autoload BSS and initialized to -1 on cache clear).
-  2. Font 1 single-char +7 px advance hooks for sub/main/boot string drawers, dialogue/choices, and
-     direct-glyph battle/level-up banners (so odd-length digraph strings and concatenations have zero
-     half-cell gap), safe >= 0xE0 dialogue wrap, and pre-control-code auto-wrap suppression in
+  2. Font 1 single-char +7 px advance hooks for sub/main/boot string drawers, dialogue/choices,
+     direct-glyph battle/level-up banners, and the Card Detail trigger/ability drawer (0x0204A134
+     with {nl} line breaks, per-line pixel centering, +7 px advance, and 0x02034220 2-line Y/box
+     selection), safe >= 0xE0 dialogue wrap, and pre-control-code auto-wrap suppression in
      0x020148E0 / 0x02014A88 (preventing double-wrap before {nl}/{nl2}).
   3. Font 2 12x12 digraph hooks for 0x02066B00 (u16 codes 0x0222..0x0FFF), 0x02066B64 (0x7F-tagged
      Shift-JIS strings redirected to 0x02066B00), and 0x02067388 (18-byte 1bpp digraph bank in the
@@ -93,6 +94,10 @@ ADDR_DLG_WRAP_ROW = 0x0200E0F0
 ADDR_DLG_WRAP_DONE = 0x0200E2BC
 ADDR_CHOICE_ADV = 0x0200E26C
 
+ADDR_CARD_DETAIL_Y_CMP = 0x02034220
+ADDR_CARD_DETAIL_DRAW = 0x0204A134
+ADDR_ABILITY_PTR_VAR = 0x021B7034
+
 ADDR_F2_U16_CMP = 0x02066B28
 ADDR_F2_U16_FN = 0x02066B00
 ADDR_F2_SJIS_LD = 0x02066B80
@@ -122,6 +127,8 @@ EXPECTED_ORIG: Dict[int, int] = {
     ADDR_DLG_ADV: 0xE3A0000E,           # mov r0, #0xe
     ADDR_DLG_WRAP: 0xE1D020B0,          # ldrh r2, [r0]
     ADDR_CHOICE_ADV: 0xE3A0000E,        # mov r0, #0xe
+    ADDR_CARD_DETAIL_Y_CMP: 0xE356000D, # cmp r6, #0xd
+    ADDR_CARD_DETAIL_DRAW: 0xE92D000F,  # push {r0, r1, r2, r3}
     ADDR_F2_U16_CMP: 0xE3540E23,        # cmp r4, #0x230
     ADDR_F2_SJIS_LD: 0xE1D000D0,        # ldrsb r0, [r0]
     ADDR_F2_GLYPH_LD: 0xE7D00001,       # ldrb r0, [r0, r1]
@@ -411,6 +418,137 @@ def assemble_hook_blob(ext_main_addr: int, ext_sub_addr: int, f2_bank_addr: int)
     buf.extend(_asm("mov r2, #0\nstrh r2, [r0]", RESIDENT_BASE + len(buf)))
     buf.extend(encode_arm_branch(RESIDENT_BASE + len(buf), ADDR_DLG_WRAP_ROW, link=False))
 
+    # card_detail_y_check: called via BL at 0x02034220 (replaces `cmp r6, #0xd`).
+    # If r6 <= 13, scans ability_ptr->desc for {nl} (0x80E0); if present, forces r6 = 14 so both
+    # 0x02034224 (text Y = 0x88 vs 0x90) and 0x020343A8 (2-line vs 1-line blue box sprite) select 2-line layout.
+    # 15 insns (60 bytes = 0x3C) + 3 literals at +0x3C (ADDR_ABILITY_PTR_VAR), +0x40 (0x80E0), +0x44 (0xFFFF):
+    #   ins2 (+0x08): pc = +0x10 -> +0x3C => #0x2C
+    #   ins5 (+0x14): pc = +0x1C -> +0x40 => #0x24
+    #   ins6 (+0x18): pc = +0x20 -> +0x44 => #0x24
+    cdy_addr = RESIDENT_BASE + len(buf)
+    syms["card_detail_y_check"] = cdy_addr
+    cdy_part = _asm(
+        """
+        cmp r6, #0x0D
+        bgt cdy_ret
+        ldr r0, [pc, #0x2C]
+        ldr r0, [r0]
+        ldr r0, [r0, #8]
+        ldr r2, [pc, #0x24]
+        ldr r3, [pc, #0x24]
+        cdy_loop:
+        ldrh r1, [r0], #2
+        cmp r1, r3
+        beq cdy_done
+        cmp r1, r2
+        bne cdy_loop
+        mov r6, #0x0E
+        cdy_done:
+        cmp r6, #0x0D
+        cdy_ret:
+        bx lr
+        """,
+        cdy_addr,
+    )
+    assert len(cdy_part) == 15 * 4
+    buf.extend(cdy_part)
+    buf.extend(struct.pack("<3I", ADDR_ABILITY_PTR_VAR, 0x000080E0, 0x0000FFFF))
+
+    # card_detail_draw: replaces 0x0204A134 via B (r0=str_ptr, r1=center_x, r2=base_y, r3=pal, [sp+4]=max_cols).
+    # Splits lines on {nl} (0x80E0) or max_cols*14 px, advances +7 px for single-char glyphs 0x000C..0x007F
+    # and +14 px for digraphs/others, and centers each line independently around center_x.
+    cd_addr = RESIDENT_BASE + len(buf)
+    syms["card_detail_draw"] = cd_addr
+    cd_part = _asm(
+        """
+        push {r4, r5, r6, r7, r8, r9, r10, r11, lr}
+        sub sp, sp, #0x14
+        mov r4, r0
+        mov r7, r1
+        add r8, r2, #0x12
+        mov r9, r3
+        ldrsh r0, [sp, #0x3C]
+        mov r1, #14
+        mul r10, r0, r1
+        mov r11, #0x8000
+        orr r11, r11, #0xE0
+        cd_next_line:
+        mov r5, r4
+        mov r6, #0
+        cd_scan_loop:
+        ldrh r1, [r5]
+        add r0, r1, #1
+        cmp r0, #0x10000
+        beq cd_scan_done
+        cmp r1, r11
+        beq cd_scan_done
+        mov r2, #14
+        cmp r1, #0x0C
+        blo cd_scan_w
+        cmp r1, #0x7F
+        movls r2, #7
+        cd_scan_w:
+        add r0, r6, r2
+        cmp r0, r10
+        ble cd_scan_accept
+        cmp r5, r4
+        bhi cd_scan_done
+        cd_scan_accept:
+        mov r6, r0
+        add r5, r5, #2
+        b cd_scan_loop
+        cd_scan_done:
+        sub r6, r7, r6, lsr #1
+        cd_draw_loop:
+        cmp r4, r5
+        bhs cd_line_done
+        mov r0, #0
+        str r0, [sp]
+        str r0, [sp, #4]
+        str r0, [sp, #8]
+        mov r0, #0x11
+        str r0, [sp, #0x0C]
+        ldrh r2, [r4], #2
+        mov r0, r6
+        mov r1, r8
+        cmp r2, #0x0C
+        blo cd_adv14
+        cmp r2, #0x7F
+        bhi cd_adv14
+        add r6, r6, #7
+        b cd_do_draw
+        cd_adv14:
+        add r6, r6, #14
+        cd_do_draw:
+        lsl r2, r2, #16
+        asr r2, r2, #16
+        mov r3, r9
+        nop
+        b cd_draw_loop
+        cd_line_done:
+        ldrh r1, [r4]
+        add r0, r1, #1
+        cmp r0, #0x10000
+        beq cd_ret
+        cmp r1, r11
+        addeq r4, r4, #2
+        add r8, r8, #0x10
+        b cd_next_line
+        cd_ret:
+        add sp, sp, #0x14
+        pop {r4, r5, r6, r7, r8, r9, r10, r11, lr}
+        bx lr
+        """,
+        cd_addr,
+    )
+    cd_mut = bytearray(cd_part)
+    # Locate the single `nop` placeholder and patch to `bl ADDR_DRAW_GLYPH_MAIN`
+    nop_offs = [o for o in range(0, len(cd_mut), 4) if struct.unpack_from("<I", cd_mut, o)[0] in (0xE1A00000, 0xE320F000)]
+    assert len(nop_offs) == 1, f"expected 1 nop in card_detail_draw, found {nop_offs}"
+    bl_off = nop_offs[0]
+    cd_mut[bl_off : bl_off + 4] = encode_arm_branch(cd_addr + bl_off, ADDR_DRAW_GLYPH_MAIN, link=True)
+    buf.extend(cd_mut)
+
     # ---- 3. Font 2 12x12 digraph hooks (2x 6x12 native ASCII per 2x2 tile block) ----
     # f2_glyph_byte: called via BL at 0x02067388 (inputs r0=0x0219F204, r1=byte_offset; clobbers r0, r1, r2)
     # 6 insns (24 bytes) + 2 literals (+0x18 = F2_ORIG_GLYPH_BYTES, +0x1C = f2_bank_addr):
@@ -560,6 +698,8 @@ def install_engine_hooks(
         (ADDR_DLG_ADV, syms["f1_advance_dlg"], True, "hook:dlg_adv"),
         (ADDR_DLG_WRAP, syms["dlg_wrap"], False, "hook:dlg_wrap"),
         (ADDR_CHOICE_ADV, syms["f1_advance_dlg"], True, "hook:choice_adv"),
+        (ADDR_CARD_DETAIL_Y_CMP, syms["card_detail_y_check"], True, "hook:card_detail_y_check"),
+        (ADDR_CARD_DETAIL_DRAW, syms["card_detail_draw"], False, "hook:card_detail_draw"),
         (ADDR_F2_SJIS_LD, syms["f2_sjis"], False, "hook:f2_sjis"),
         (ADDR_F2_GLYPH_LD, syms["f2_glyph_byte"], True, "hook:f2_glyph_byte"),
         *[(a, syms["banner_draw_main_r4"], True, f"hook:banner_main_r4_{a:X}") for a in BANNER_DRAW_MAIN_R4_SITES],
