@@ -79523,7 +79523,7 @@
     "main:520"
    ],
    "jp": "わかったか、{color:0400}サクラ{color:0700}{eff_on}？{opt_begin:0000}わかった！{opt_end:7406}{nl}{opt_begin:0100}兄様の説明を聞く！{opt_end:7005}{opt_begin:0200}最初から説明する！{opt_end:4A06}{eff_off}{end}",
-   "en": "Get it, {color:0400}Sakura{color:0700}{eff_on}?{opt_begin:0000}Got it!{opt_end:7406}{nl}{opt_begin:0100}Again!{opt_end:7005}{opt_begin:0200}I'll explain!{opt_end:4A06}{eff_off}{end}",
+   "en": "Get it, {color:0400}Sakura{color:0700}{eff_on}?{opt_begin:0000}Got it!{opt_end:7406}{nl}{opt_begin:0100}Tell me!{opt_end:7005}{opt_begin:0200}From start!{opt_end:4A06}{eff_off}{end}",
    "status": "done"
   },
   {
