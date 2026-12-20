@@ -100,9 +100,8 @@ Every single byte of `0x14D078 .. 0x184C74` (228,348 bytes, 6,764 unique strings
 
 ---
 
-## Event Script Engine (`EveScr050904`) (**partially verified**)
+## Event & Map Script Engines (`EveScr050904` & `MapScr050828`) (**verified**)
 
-- Located in `arm9.bin` at `0x0ECA7C .. 0x14D078` (`0x020ECA7C`, 394,748 bytes).
-- Header: ASCII `"EveScr0509041100"` (16 bytes), followed by a `u32` offset table (`0x000005B8`, `0x000007CF`, ...) indexing individual event/scene scripts.
-- Referenced by ARM9 code at `0x02008368`, `0x020087EC`, `0x02009388`, `0x02009A30`, `0x0200A9E0`.
-- Contains opcodes such as `0x30 <u16 msg_id>` (display message from `tbl_6273`, e.g. `30 22 17` -> message `0x1722`). Useful in Phase 2 for building scene warps and mapping string IDs to chapters/scenes.
+- **`EveScr0509041100`** (`0x0ECA7C .. 0x14A124`, 382,632 bytes): 16-byte magic header + 362 `u32` event script offsets (`0..361`). Each event starts with `u16 num_steps`, `num_steps` `u32` step offsets, then step bytecodes (`u16 delay_frames`, opcodes, `0xFF` end). Opcode `0x30 <u16 msg_id>` displays `*(u32*)(0x0218BE24 + msg_id*4)` (i.e. `tbl_6273[239 + msg_id]`), loading the pointer into `0x021B6F78` (`0x0200B094`); opcode `0x10 <u16 bgd_id>` loads `graph/*.bgd` from `0x02191C6C[bgd_id]`; opcode `0xF0` starts a battle (`0x02031B04`).
+- **`MapScr0508281348`** (`0x14A124 .. 0x14D078`, 12,116 bytes): 16-byte magic header + 19 `u16` chapter/world script offsets (`0..18`, indexed by `save+0x10` at `0x021BC6F0`). Opcodes include `0x10 <world>`, `0x11 <name_idx>` (stored to `0x021BE05A`), `0x40 <u16 eve_id> <u16 flag> <u16 prob>` (run event), `0x63 <id>` (Item Shop `0x02022970`), `0x65 <id>` (Gallery Shop `0x0201F260`), and `0xF0` (Game Clear -> Staff Credits `0x02062448`).
+- Save struct (`0x021BC6E0..0x021BE270`, `0x1B90` bytes, magic `"TBS\0"`, 8-bit sum checksum at `+0x04`): fully mapped in `tools/debug/save_layout.md`.

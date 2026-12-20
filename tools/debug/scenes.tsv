@@ -1,0 +1,72 @@
+# Tsubasa Chronicle (NDS) scene list for scene_states.py regen
+# Columns: scene<TAB>addr=val[<TAB>frames]
+# RAM proof flags (verified from ARM9 disassembly):
+#   0x021B6D3C = fade counter (0x00 when screen fully visible)
+#   0x021B6AD0 = valid save flag on Title screen (0xFF)
+#   0x021BE05A = current MapScr world/area name index (written by MapScr op 0x11)
+#   0x021B6E08 = story/field active flag (0x50 once 0x02010D3C entered)
+#   0x021B6E1C = dialogue state (0x02=wait/end, 0x04=choice wait)
+#   0x021B6DA0 = battle mode (0x00=pre-battle, 0x02=active battle)
+#   0x021B6DA4 = battle sub-state (0x0B=win/reward, 0x0C=lose)
+#   0x0235F7EC = wireless subsystem active flag (0x01)
+
+# Boot & Title
+boot_lucky	0x021B6D3C=0x00	400
+title	0x021B6AD0=0xFF	900
+title_story_menu	0x021B6AD0=0xFF	950
+title_newgame_warn	0x021B6AD0=0xFF	1050
+
+# All Worlds & Chapters (MapScr)
+ch0_clow	0x021BE05A=0x00	1050
+ch1_nihon	0x021BE05A=0x07	1100
+ch2_ceres	0x021BE05A=0x09	1100
+ch3_yuuko	0x021BE05A=0x0B	1100
+ch5_hanshin	0x021BE05A=0x0E	1050
+ch6_hanshin_castle	0x021BE05A=0x18	1050
+ch7_hanshin_boss	0x021BE05A=0x1B	1050
+ch8_nayutaya	0x021BE05A=0x1F	1050
+ch9_nayutaya_inner	0x021BE05A=0x29	1050
+ch13_nayutaya_boss	0x021BE05A=0x39	1050
+ch15_jade	0x021BE05A=0x3E	1050
+ch16_jade_forest	0x021BE05A=0x46	1050
+ch17_jade_castle	0x021BE05A=0x4C	1050
+ch18_final	0x021BE05A=0x51	1050
+
+# Camp Menus, Opened List Entries, Deck Edit & Warning Popups, Save, Config
+camp_menu	0x021B6E08=0x50	1200
+camp_items	0x021B6E08=0x50	1300
+camp_gallery_char	0x021B6E08=0x50	1400
+camp_gallery_bgm	0x021B6E08=0x50	1350
+camp_deck	0x021B6E08=0x50	1300
+camp_deck_detail	0x021B6E08=0x50	1350
+camp_deck_warn_16	0x021B6E08=0x50	1450
+camp_deck_warn_trash	0x021B6E08=0x50	1550
+camp_save	0x021B6E08=0x50	1450
+camp_config	0x021B6E08=0x50	1300
+
+# Shops
+shop_card	0x021BE05A=0x3D	1250
+shop_item	0x021BE05A=0x3D	1250
+
+# Dialogue, Choices, Tutorials, Eyecatch
+dialogue_story	0x021B6E1C=0x02	1150
+dialogue_choice	0x021B6E1C=0x04	1250
+tut_bottom	0x021BE05A=0x3D	1150
+tut_deck	0x021BE05A=0x3D	1150
+tut_ability	0x021BE05A=0x3D	1150
+tut_double	0x021BE05A=0x3D	1150
+eyecatch_syaoran	0x021BE05A=0x3D	1150
+
+# Battle & Flow Events
+battle_pre	0x021B6DA0=0x00	1200
+battle_active	0x021B6DA0=0x02	1800
+battle_win	0x021B6DA4=0x0B	1920
+battle_lose	0x021B6DA4=0x0C	1800
+
+# Wireless Mode (Font 2 + ARM9 4bpp buttons)
+wireless_menu	0x0235F7EC=0x01	1000
+wireless_host	0x0235F7EC=0x01	1150
+
+# Ending & Credits
+ending_event	0x021BE05A=0x3D	1200
+credits	0x021BE05A=0x3D	1350
