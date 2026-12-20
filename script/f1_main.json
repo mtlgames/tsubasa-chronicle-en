@@ -33633,7 +33633,7 @@
     "main:348"
    ],
    "jp": "決定ボタンをタッチ！{end}",
-   "en": "Touch the Confirm button!{end}",
+   "en": "Touch the OK button!{end}",
    "status": "done"
   },
   {
@@ -39145,7 +39145,7 @@
     "main:347"
    ],
    "jp": "横に決定ボタンが出るから{end}",
-   "en": "and a Confirm button{nl}appears next to it.{end}",
+   "en": "and an OK button{nl}appears next to it.{end}",
    "status": "done"
   },
   {
@@ -55265,7 +55265,7 @@
     "main:854"
    ],
    "jp": "カードをタッチして{nl}決定ボタンが出たら{end}",
-   "en": "Touch a card, and when{nl}the Confirm button appears,{end}",
+   "en": "Touch a card, and when{nl}the OK button appears,{end}",
    "status": "done"
   },
   {
@@ -71957,7 +71957,7 @@
     "main:350"
    ],
    "jp": "ジャンケンで勝つと攻撃が出来て{nl}先に相手のHPを0にしたら勝ち{end}",
-   "en": "Win at rock-paper-scissors{nl}to attack. Bring their HP to 0{nl}{page}first, and you win!{end}",
+   "en": "Win at rock-paper-scissors{nl}to attack. Bring their HP{nl}{page}to 0 first, and you win!{end}",
    "status": "done"
   },
   {

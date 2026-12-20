@@ -20,7 +20,7 @@ Assembles with keystone (named labels only) and verifies every assembled block w
 from __future__ import annotations
 
 import struct
-from typing import Callable, Dict, List, Tuple
+from typing import Callable, Dict, List, Optional, Tuple
 
 import capstone
 import keystone
@@ -688,6 +688,41 @@ def verify_no_swallowed_branch(orig_arm9: bytes, addr: int, span_len: int) -> No
                 raise AssertionError(
                     f"Hook span 0x{addr:08X}..0x{addr+span_len:08X} swallows branch from 0x{BASE+off:08X} -> 0x{tgt:08X}"
                 )
+
+
+def f2_reveal_sites(orig_arm9: bytes, slot: int) -> Dict[int, int]:
+    """Wireless strings are revealed cell by cell: `mov r1, #N` before `bl 0x02067614`, N = the JP cell count.
+    Returns {arm9 offset of that mov: N} for every call that follows a load of the string pointer at `slot`."""
+    sites = {}
+    for off in range(max(0, slot - 0x1000), min(len(orig_arm9) - 4, slot + 0x1000), 4):  # pools sit either side
+        w = struct.unpack_from("<I", orig_arm9, off)[0]
+        if (w & 0x0F7F0000) != 0x051F0000 or off + 8 + (w & 0xFFF if w & 0x800000 else -(w & 0xFFF)) != slot:
+            continue
+        for call in range(off + 4, off + 120, 4):
+            c = struct.unpack_from("<I", orig_arm9, call)[0]
+            if c >> 24 == 0xEB and call + 8 + (((c & 0xFFFFFF) ^ 0x800000) - 0x800000) * 4 == 0x67614:
+                mov, cells = _mov_r1(orig_arm9, call)
+                if mov is None:
+                    break
+                sites[mov] = (cells, 1)
+                # The tile upload next to it (`bl 0x020675C0`, r1 = 4 tiles per cell) must grow with it
+                for copy in range(call - 0x30, call + 0x20, 4):
+                    k = struct.unpack_from("<I", orig_arm9, copy)[0]
+                    if k >> 24 == 0xEB and copy + 8 + (((k & 0xFFFFFF) ^ 0x800000) - 0x800000) * 4 == 0x675C0:
+                        tmov, tiles = _mov_r1(orig_arm9, copy)
+                        if tiles == cells * 4:
+                            sites[tmov] = (tiles, 4)
+                break
+    return sites
+
+
+def _mov_r1(arm9: bytes, call: int) -> Tuple[Optional[int], int]:
+    """The `mov r1, #imm` that sets up the call at arm9 offset `call`: (its offset, imm) or (None, 0)."""
+    for off in range(call - 4, call - 20, -4):
+        w = struct.unpack_from("<I", arm9, off)[0]
+        if w & 0xFFFFF000 == 0xE3A01000:
+            return off, w & 0xFFF
+    return None, 0
 
 
 def install_engine_hooks(

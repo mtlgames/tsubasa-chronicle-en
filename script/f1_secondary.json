@@ -702,7 +702,7 @@
     "tbl122:0"
    ],
    "jp": "力の証{end}",
-   "en": "Mark of Power{end}",
+   "en": "Power Mark{end}",
    "status": "done"
   },
   {
@@ -780,7 +780,7 @@
     "tbl122:7"
    ],
    "jp": "力の秘宝{end}",
-   "en": "Treasure of Power{end}",
+   "en": "Power Treasure{end}",
    "status": "done"
   },
   {
@@ -793,7 +793,7 @@
     "tbl122:6"
    ],
    "jp": "神の秘宝{end}",
-   "en": "Treasure of Gods{end}",
+   "en": "Gods' Treasure{end}",
    "status": "done"
   },
   {
@@ -923,7 +923,7 @@
     "tbl122:5"
    ],
    "jp": "守護の証{end}",
-   "en": "Mark of Warding{end}",
+   "en": "Warding Mark{end}",
    "status": "done"
   },
   {
@@ -949,7 +949,7 @@
     "tbl122:3"
    ],
    "jp": "守りの証{end}",
-   "en": "Mark of Defense{end}",
+   "en": "Defense Mark{end}",
    "status": "done"
   },
   {
@@ -962,7 +962,7 @@
     "tbl122:4"
    ],
    "jp": "鉄壁の証{end}",
-   "en": "Mark of Iron Wall{end}",
+   "en": "Iron Wall Mark{end}",
    "status": "done"
   },
   {
@@ -988,7 +988,7 @@
     "tbl122:2"
    ],
    "jp": "必殺の証{end}",
-   "en": "Mark of Deathblow{end}",
+   "en": "Deathblow Mark{end}",
    "status": "done"
   },
   {
@@ -1001,7 +1001,7 @@
     "tbl122:1"
    ],
    "jp": "怪力の証{end}",
-   "en": "Mark of Might{end}",
+   "en": "Might Mark{end}",
    "status": "done"
   },
   {
@@ -1053,7 +1053,7 @@
     "tbl122:112"
    ],
    "jp": "カイル卿{end}",
-   "en": "Kyle's{end}",
+   "en": "Lord Kyle{end}",
    "status": "done"
   },
   {
@@ -1066,7 +1066,7 @@
     "tbl122:103"
    ],
    "jp": "カイル卿{end}",
-   "en": "Kyle's{end}",
+   "en": "Lord Kyle{end}",
    "status": "done"
   },
   {
@@ -1300,7 +1300,7 @@
     "tbl122:8"
    ],
    "jp": "守りの秘宝{end}",
-   "en": "Treasure of Guard{end}",
+   "en": "Guard Treasure{end}",
    "status": "done"
   },
   {
@@ -1339,7 +1339,7 @@
     "tbl122:14"
    ],
    "jp": "転生の書グー{end}",
-   "en": "Rebirth: Rock{end}",
+   "en": "Rock Reborn{end}",
    "status": "done"
   },
   {
@@ -1352,7 +1352,7 @@
     "tbl122:16"
    ],
    "jp": "転生の書パー{end}",
-   "en": "Rebirth: Paper{end}",
+   "en": "Paper Reborn{end}",
    "status": "done"
   },
   {
@@ -1365,7 +1365,7 @@
     "tbl122:15"
    ],
    "jp": "転生の書チョキ{end}",
-   "en": "Rebirth: Scissors{end}",
+   "en": "Scissors Reborn{end}",
    "status": "done"
   },
   {

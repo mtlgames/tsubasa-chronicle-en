@@ -240,12 +240,11 @@ def do_plaque(u, text, rect, clr, kind):
     else:
         clear_rect(img, rect, clr)
         if u in ("obj_295", "obj_296", "obj_297", "obj_298"):
-            # Clear dark drop-shadow remnants along the bottom border (row 22)
+            # JP drop shadow hangs over the bottom border: repaint rows 22-23 with each row's left-margin colour
             px = img.load()
-            rim = Counter(px[xx, 22] for xx in range(2, 94) if sum(px[xx, 22]) > 200).most_common(1)[0][0]
-            for xx in range(2, 94):
-                if sum(px[xx, 22]) <= 200:
-                    px[xx, 22] = rim
+            for yy in (22, 23):
+                for xx in range(3, 94):
+                    px[xx, yy] = px[3, yy]
     m, s = fit_ttf(text, "fonts/DejaVuSans-Bold.ttf", w - 4, h - 2, 1, smax=15)
     put(img, m, x + w / 2, y + h / 2, WHITE, out)
     return img

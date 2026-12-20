@@ -119,9 +119,9 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | 命の雫 | Drop of Life | | item | |
 | 万能薬 | Panacea | | item | |
 | 旅人の羽根 | Feather of Travel | | item | |
-| 力の証 | Mark of Power | | item; 〜の証 = Mark of ... | |
-| 力の秘宝 | Treasure of Power | | item; 〜の秘宝 = Treasure of ... | |
-| 転生の書 | Rebirth | | item: 転生の書グー = Rebirth: Rock | |
+| 力の証 | Power Mark | | item; 〜の証 = ... Mark (shop row holds 15 cells) | |
+| 力の秘宝 | Power Treasure | | item; 〜の秘宝 = ... Treasure (shop row holds 15 cells) | |
+| 転生の書 | Reborn | | item: 転生の書グー = Rock Reborn (shop row holds 15 cells before the coin icon) | |
 | ヘルプカード | Help Card | | | |
 | カードトレード | Card Trade | | | |
 | 捨て札 | discard pile | | | |

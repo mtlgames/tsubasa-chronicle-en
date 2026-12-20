@@ -478,6 +478,17 @@ def build_rom(
     hook_info = engine_hooks.install_engine_hooks(arm9, orig_arm9, bytes(overflow_buf), f2_glyph_bank, put)
     overflow_base = hook_info["overflow_base"]
 
+    # Lengthen the wireless reveal counts where English needs more 12px cells than the Japanese did
+    reveal: Dict[int, int] = {}
+    for entry, raw, _ in encoded_f2:
+        cells = len(raw) // 2 - 1
+        for slot in groups.valid_slots(entry):
+            for mov, (imm, scale) in engine_hooks.f2_reveal_sites(orig_arm9, slot).items():
+                if cells * scale > imm:
+                    reveal[mov] = max(cells * scale, reveal.get(mov, 0))
+    for mov, imm in sorted(reveal.items()):
+        put(arm9, mov, struct.pack("<I", 0xE3A01000 | imm), "hook:f2_reveal")
+
     # Resolve overflow repoints now that overflow_base is known
     for entry, _, ovf_off in overflow_entries:
         _repoint(entry, overflow_base + ovf_off)

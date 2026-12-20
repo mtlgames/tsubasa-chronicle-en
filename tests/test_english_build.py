@@ -51,7 +51,10 @@ def _allowed_arm9_ranges(orig_arm9: bytes, new_arm9_len: int) -> list[str]:
     for addr in engine_hooks.EXPECTED_ORIG:
         off = addr - engine_hooks.BASE
         ranges.append((off, off + 3))
-    flush_off = engine_hooks.ADDR_DEAD_BLZ_FLUSH - engine_hooks.BASE
+    for entry in insert.load_all_scripts()["f2_wireless"]:  # reveal-count immediates (`mov r1, #cells`)
+        for slot in groups.valid_slots(entry):
+            ranges += [(off, off + 3) for off in engine_hooks.f2_reveal_sites(orig_arm9, slot)]
+    flush_off =engine_hooks.ADDR_DEAD_BLZ_FLUSH - engine_hooks.BASE
     ranges.append((flush_off, flush_off + 47))
     mp_off = engine_hooks.ADDR_MODPARAMS - engine_hooks.BASE
     ranges.append((mp_off, mp_off + 7))
