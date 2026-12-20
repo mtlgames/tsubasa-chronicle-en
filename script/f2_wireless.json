@@ -1551,7 +1551,7 @@
     "code:077F80"
    ],
    "jp": "のカードを取得した。{end}",
-   "en": "'s card obtained.{end}",
+   "en": " Card obtained.{end}",
    "status": "done"
   },
   {
@@ -2083,7 +2083,7 @@
     "code:06EF10"
    ],
    "jp": "データ受け取りを拒否されました。{end}",
-   "en": "They refused to receive data.{end}",
+   "en": "Opponent refused the data.{end}",
    "status": "done"
   },
   {

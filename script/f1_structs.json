@@ -2589,7 +2589,7 @@
     "struct:195290"
    ],
    "jp": "誉めてやる{end}",
-   "en": "Not bad. I'll give you that.{end}",
+   "en": "I'll give you that much.{end}",
    "status": "done"
   },
   {
@@ -3412,7 +3412,7 @@
     "struct:19F1B0"
    ],
    "jp": "このターン相手の     カード1枚が使用禁止{end}",
-   "en": "Seals 1 opponent card{nl}this turn{end}",
+   "en": "Seal 1 opponent card{nl}this turn{end}",
    "status": "done"
   },
   {

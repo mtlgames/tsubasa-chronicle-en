@@ -864,7 +864,7 @@
     "code:05E404"
    ],
    "jp": "カードバトルをはじめます。{end}",
-   "en": "The card battle begins!{end}",
+   "en": "Starting a card battle.{end}",
    "status": "done"
   },
   {
@@ -918,7 +918,7 @@
     "code:030110"
    ],
    "jp": "このままゲームを続けますか？{end}",
-   "en": "Continue the game as is?{end}",
+   "en": "Continue playing?{end}",
    "status": "done"
   },
   {
@@ -1026,7 +1026,7 @@
     "code:0608FC"
    ],
    "jp": "ポイントを割り振ってください。{end}",
-   "en": "Please allot your points.{end}",
+   "en": "Please assign your points.{end}",
    "status": "done"
   },
   {
@@ -1162,7 +1162,7 @@
     "code:01C654"
    ],
    "jp": "はじめから遊ぶ場合はセーブデータが上書きされます。セーブデータが上書きされると今まで持っていたカードのデータが全て消えてしまいます。はじめから遊ぶ場合は{color:0200}STARTボタン{color:0700}を押してください。{end}",
-   "en": "Starting a new game will{nl}overwrite your save data.{nl}Once it is overwritten, all{nl}the card data you have so{nl}far will be erased. To{nl}start a new game, press the{nl}{color:0200}START Button{color:0700}.{end}",
+   "en": "Starting a new game will{nl}overwrite your save data.{nl}Once it is overwritten, all{nl}of your existing card data{nl}will be erased. To start a{nl}new game, press the{nl}{color:0200}START Button{color:0700}.{end}",
    "status": "done"
   },
   {

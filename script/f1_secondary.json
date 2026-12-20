@@ -858,7 +858,7 @@
     "tbl122:101"
    ],
    "jp": "町長の家{end}",
-   "en": "Mayor Home{end}",
+   "en": "Mayor's{end}",
    "status": "done"
   },
   {
@@ -962,7 +962,7 @@
     "tbl122:4"
    ],
    "jp": "鉄壁の証{end}",
-   "en": "Mark of Fortress{end}",
+   "en": "Mark of Iron Wall{end}",
    "status": "done"
   },
   {
@@ -1053,7 +1053,7 @@
     "tbl122:112"
    ],
    "jp": "カイル卿{end}",
-   "en": "Kyle House{end}",
+   "en": "Kyle's{end}",
    "status": "done"
   },
   {
@@ -1066,7 +1066,7 @@
     "tbl122:103"
    ],
    "jp": "カイル卿{end}",
-   "en": "Kyle House{end}",
+   "en": "Kyle's{end}",
    "status": "done"
   },
   {
@@ -1235,7 +1235,7 @@
     "tbl122:70"
    ],
    "jp": "衣料品市場{end}",
-   "en": "Cloth Shop{end}",
+   "en": "Apparel{end}",
    "status": "done"
   },
   {
@@ -1534,7 +1534,7 @@
     "tbl122:28"
    ],
    "jp": "HPが100回復する薬。戦いに疲れた体を休めてくれる。{end}",
-   "en": "Restores 100 HP.{nl}Rests a body worn{nl}out from battle.{end}",
+   "en": "Restores 100 HP.{nl}Soothes a body{nl}worn out from{nl}battle.{end}",
    "status": "done"
   },
   {
