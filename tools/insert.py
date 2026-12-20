@@ -92,6 +92,15 @@ def _fill_text(prefix: str, target_len: int) -> str:
     return s[:target_len].rstrip()
 
 
+# A page's last inked-to-the-edge character (not . or ,), followed only by control codes up to the page break or end
+PAGE_END_RE = re.compile(r"""([A-Za-z0-9?!~"')\-♪♥★])((?:\{(?!page\}|end)[^}]*\})*(?:\{page\}|\{end(?:_alt)?\}))""")
+
+
+def pad_page_ends(text: str) -> str:
+    """The page-wait icon is drawn 2 px into the last cell: give a letter there one blank half-cell."""
+    return PAGE_END_RE.sub(r"\1 \2", text)
+
+
 def make_marker_text(bank: str, entry: dict, group: str, stress: bool = False) -> str:
     """Build a control-code-preserving marker string `[XXXX] ...` for Phase 5 verification."""
     eid = entry["id"]
@@ -371,7 +380,7 @@ def build_rom(
                 if marker:
                     target_text = make_marker_text(bank, entry, grp, stress=stress)
                 elif entry.get("en"):
-                    target_text = entry["en"]
+                    target_text = pad_page_ends(entry["en"]) if grp == "dialogue" else entry["en"]
                 elif bank.startswith("f1_"):
                     # Pure-ASCII Font 1 strings (e.g. BGM, BGM1..16, TO BE CONTINUED) and DATE_SEP_ID
                     # must still be re-encoded into our English Font 1 glyph bank (0x000C..0x14E1)!
