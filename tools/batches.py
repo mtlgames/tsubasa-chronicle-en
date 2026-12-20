@@ -43,6 +43,7 @@ BLANK = " 　"
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\{[^}\n]*\}")  # control codes and placeholders; must survive translation
 FREE = {"{nl}", "{page}"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+FORMAT = re.compile(r"\{(eff|mode|speed|color|fx|wait|pause)")  # draw no text: ignored when matching glossary terms
 VARIABLE = r"\{var[^}]*\}"  # this game draws no numbers inside script text; kept for the shared checks
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "くん": "-kun", "ちゃん": "-chan", "姫": "-hime", "様": "-sama"}  # D1: kept
@@ -314,7 +315,9 @@ def problems(entry, en, terms):
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
-    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    # effect/format codes drop out, so "Moko{eff_on}na" still names Mokona and the effect can wrap real letters
+    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else "" if FORMAT.match(m[0]) else m[0], en)
+                        .replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
@@ -449,8 +452,9 @@ def check_batch(batch, entries, terms):
     return bad, dict(rows)
 
 
-def merge(new, overwrite):
-    """Refuses to replace different English unless told to, before anything is written."""
+def merge(new, overwrite, copy_dups=True):
+    """Refuses to replace different English unless told to, before anything is written. copy_dups=False (fix):
+    only the listed ids change; the same JP elsewhere may answer another line and keeps its own English."""
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:
@@ -459,7 +463,7 @@ def merge(new, overwrite):
     changed = 0
     by_jp = {(e["jp"], e.get("box")): new[entry_key(e)] for e in index().values() if entry_key(e) in new}
     copies = {entry_key(e): by_jp[e["jp"], e.get("box")] for e in index().values() if entry_key(e) not in new
-              and (e["jp"], e.get("box")) in by_jp and (not e.get("en") or overwrite)}
+              and (e["jp"], e.get("box")) in by_jp and (not e.get("en") or overwrite) and copy_dups}
     new = {**new, **copies}  # same JP elsewhere (split sends it once) gets the same English
     for path, doc, entries in docs():
         touched = False
@@ -553,6 +557,8 @@ def chapters(synopsis, out):
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
+        if not entries:  # a synopsis section with no scripts:/main: lines (Who is who) is no chapter
+            continue
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
@@ -655,7 +661,7 @@ def main(argv):
         for line in bad:
             print("  " + line)
         if not bad and not dry:
-            merge(dict(rows), True)
+            merge(dict(rows), True, copy_dups=False)
         return 1 if bad else 0
     overwrite = "--overwrite" in args
     over = opt(args, "--overflow-out")

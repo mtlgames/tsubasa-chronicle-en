@@ -74,10 +74,11 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | シャオラン | Syaoran | | katakana spelling | |
 | フローライト | Flowright | | Fai D. Flowright | Fluorite |
 | リョンフィ | Ryonfi | | Nayutaya | |
-| ワラシ | Warashi | | | |
+| ワラシ | younglings | | Kiishim's archaic word for children (童), not a name | Warashi |
 | 白マンジュウ / 白まんじゅう | meat bun | | Kurogane's name for Mokona: "white meat bun" | manjuu |
 | 綿主 | Ryanban | | lord who rules a town (Nayutaya) | Cotton Lord |
 | 密偵衆 | Spies | | enemy card | |
+| 密偵衆さん | Spies | | Fai's 密偵衆さんたち: no -san on an English plural common noun | Spies-san |
 | おやじさん | Pops | | | |
 | 遺跡調査員 | Ruin Researcher / Researcher | 15 | "Researcher" only in 14-cell Wireless card names (D10) | |
 

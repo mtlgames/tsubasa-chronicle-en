@@ -33,13 +33,13 @@ ROUND = {
 
 YELLOW_OUTLINE = (131, 106, 32)
 
-# unit -> English; the wordings come from work/gfx/*.txt
+# unit -> English, from the committed gfx/*.tsv (unit, en, note)
 LABELS = {}
 for _f in ("buttons", "wireless"):
-    for _l in (ROOT / f"work/gfx/{_f}.txt").read_text(encoding="utf-8").splitlines():
+    for _l in (ROOT / f"gfx/{_f}.tsv").read_text(encoding="utf-8").splitlines():
         _p = _l.split("\t")
-        if len(_p) == 6 and _p[0] != "unit":
-            LABELS[_p[0]] = _p[5]
+        if len(_p) >= 2 and not _l.startswith("#"):
+            LABELS[_p[0]] = _p[1]
 
 
 def lum(c):
@@ -165,7 +165,7 @@ def grey(unit, text):
     pal = set(im.getdata()) - {KEY}
     ink = [nearest(pal, c) for c in [(82, 123, 123), (57, 106, 123), (32, 106, 123), (8, 98, 123)]]
     outline = nearest(pal, (24, 32, 41))
-    for y in range(3, 21):
+    for y in range(2, 21):  # row 2 too: stray dark pixels of the JP text sit there
         f = Counter(px[x, y] for x in list(range(7, 11)) + list(range(84, 88))).most_common(1)[0][0]
         for x in range(7, 88):
             px[x, y] = f

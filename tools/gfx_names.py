@@ -112,7 +112,7 @@ obj_449 Landlady
 obj_450 Ruin Researcher
 obj_451 Citizen
 obj_452 Guard
-obj_453 Fei Wang's Soldier
+obj_453 Fei Wang Soldier
 obj_454 Kurogane
 obj_455 Tomoyo
 obj_456 Souma
@@ -137,9 +137,9 @@ obj_474 Royal Guard
 obj_475 Primera
 obj_476 Fire Kudan
 obj_477 Water Kudan
-obj_478 Chinese Kudan
+obj_478 China Kudan
 obj_479 Dragon Kudan
-obj_480 Shell Kudan
+obj_480 Carapace Kudan
 obj_481 Wind Kudan
 obj_482 Wyvern Kudan
 obj_483 Voice Kudan
@@ -152,13 +152,13 @@ obj_489 Spies
 obj_490 Spies
 obj_491 Spies
 obj_492 Pops
-obj_493 Sorcery Soldier
+obj_493 Arcane Soldier
 obj_494 Town Hero
 obj_495 Soldier
 obj_496 Monster
 obj_497 Kyle
 obj_498 Grosam
-obj_499 Princess|Emeraude
+obj_499 Emeraude-hime
 obj_500 Young|Man
 obj_501 Mayor
 obj_502 Shopkeeper
