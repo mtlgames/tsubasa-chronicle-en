@@ -212,8 +212,8 @@ def card(s):
         brown = s.dark((96, top, 63, 10), 3)
         s.flat((96, top, 63, 10), s.common([(97, y) for y in range(top, top + 10)] + [(158, top + 7)]))
         put(s.img, pix_mask(text, gap=3), 127.5, top + 4.5, brown)
-    # black boxes: When drawn / Heal 20 HP
-    for text, (cx, cy) in (("When drawn", (128, 125)), ("Heal 20 HP", (128, 168))):
+    # black boxes: When drawn / Restore 20 HP
+    for text, (cx, cy) in (("When drawn", (128, 125)), ("Restore 20 HP", (128, 168))):
         bx, by, bw, bh = box(s, cx, cy)
         ink = s.bright((bx, by, bw, bh), 6)
         s.flat((bx, by, bw, bh), Counter(s.region(bx, by, bw, bh)).most_common(1)[0][0])

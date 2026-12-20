@@ -36,25 +36,74 @@ def near(c, targets, d=14):
 HOT = [(238, 8, 139), (238, 32, 148), (238, 57, 164), (238, 57, 156), (246, 90, 172), (246, 123, 189)]
 PALE = [(246, 164, 213), (246, 164, 205), (255, 197, 222), (246, 222, 238)]
 WHITE = [(255, 255, 255)]
-SWOOSH = [(106, 205, 246), (98, 189, 230), (98, 189, 222), (82, 164, 197), (148, 148, 148), (180, 205, 213), (205, 222, 230)]
+# Only the 3 pure blue swoosh shades belong to the swoosh; grey/blue-grey (148,148,148 / 180,205,213 / 205,222,230)
+# are katakana drop shadow / anti-alias and must be erased along with the pink/white glyphs.
+SWOOSH = [(106, 205, 246), (98, 189, 230), (98, 189, 222), (82, 164, 197)]
+
+EYECATCH_XOFF = {
+    "bgd_eyecatch01": 86,
+    "bgd_eyecatch03": 0,
+    "bgd_eyecatch04": 0,
+    "bgd_eyecatch05": 86,
+    "bgd_eyecatch06": 86,
+}
+_EYECATCH_STAMP = None
 
 
-def logo_mask(a, region):
-    """Boolean mask of the katakana pink fill + its white / pale outline inside region (x0, y0, x1, y1)."""
+def eyecatch_kata_stamp():
+    """Exact consensus mask (62x170, y=130..192 relative to x_off) of the katakana + white outline + grey shadow
+    shared across all 5 eyecatches, excluding the pure blue swoosh."""
+    global _EYECATCH_STAMP
+    if _EYECATCH_STAMP is not None:
+        return _EYECATCH_STAMP
+    crops = []
+    for u, xo in EYECATCH_XOFF.items():
+        arr = np.array(Image.open(SRC / f"{u}.png").convert("RGB"), dtype=float)
+        crops.append(arr[130:192, xo:xo + 170])
+    stack = np.stack(crops, axis=0)
+    med = np.median(stack, axis=0)
+    dist = np.sqrt(((stack - med) ** 2).sum(axis=3))
+    d_sort = np.sort(dist, axis=0)
+    same = d_sort[3] < 32.0
+    is_blue = (med[:, :, 2] - med[:, :, 0] > 35.0) & (med[:, :, 2] > 165.0)
+    kata = same & ~is_blue
+    # Include the semi-transparent down-right drop shadow (shifted +0..+4 px in x and y) and a 2 px AA fringe,
+    # without eating the pure blue swoosh.
+    shadow = kata.copy()
+    for dy in range(0, 5):
+        for dx in range(0, 5):
+            if dx == 0 and dy == 0:
+                continue
+            shifted = np.zeros_like(kata)
+            shifted[dy:, dx:] = kata[:kata.shape[0] - dy, :kata.shape[1] - dx]
+            shadow |= shifted
+    kata = ndimage.binary_dilation(shadow, iterations=2) & ~is_blue
+    _EYECATCH_STAMP = kata
+    return kata
+
+
+def logo_mask(a, region, unit=None):
+    """Boolean mask of the katakana pink fill + white outline + grey shadow inside region (x0, y0, x1, y1)."""
     h, w, _ = a.shape
-    pix = [[tuple(a[y, x]) for x in range(w)] for y in range(h)]
     core = np.zeros((h, w), bool)
-    soft = np.zeros((h, w), bool)
     x0, y0, x1, y1 = region
     for y in range(y0, y1):
         for x in range(x0, x1):
-            c = pix[y][x]
+            c = tuple(int(v) for v in a[y, x])
             if near(c, HOT, 22):
                 core[y, x] = True
-            elif (c[0] >= 200 and c[2] - c[1] >= 18 and c[0] - c[1] >= 30) or min(c) >= 215:
-                soft[y, x] = True  # lighter pink / white outline: only counts next to the hot pink
-    near_core = ndimage.binary_dilation(core, iterations=3)
-    return core | (soft & near_core), core
+    if unit in EYECATCH_XOFF:
+        xo = EYECATCH_XOFF[unit]
+        m = np.zeros((h, w), bool)
+        m[130:192, xo:xo + 170] = eyecatch_kata_stamp()
+        return m, core & m
+    # Transparent logo units (obj_196, swf_725): EVERY non-background, non-SWOOSH pixel is katakana/outline/shadow.
+    bg = tuple(int(v) for v in a[0, 0])
+    sw = np.zeros((h, w), bool)
+    for c in SWOOSH:
+        sw |= (a == np.array(c)).all(axis=2)
+    is_bg = (a == np.array(bg)).all(axis=2)
+    return (~is_bg) & (~sw), core
 
 
 def shear(mask, k):
@@ -91,9 +140,8 @@ def render_logo(unit, region, transparent):
     im = Image.open(SRC / f"{unit}.png").convert("RGB")
     a = np.array(im)
     a0 = a.copy()
-    pal = sorted(set(im.getdata()))
-    m, core = logo_mask(a, region)
-    ys, xs = np.nonzero(m)
+    m, core = logo_mask(a, region, unit=unit)
+    ys, xs = np.nonzero(core)
     bx0, bx1 = (int(np.percentile(xs, p)) for p in (1, 99))  # robust to a few stray art pixels
     by0, by1 = (int(np.percentile(ys, p)) for p in (1, 99))
     # remove
@@ -102,26 +150,26 @@ def render_logo(unit, region, transparent):
         sw = np.zeros(m.shape, bool)
         for c in SWOOSH:
             sw |= (a == np.array(c)).all(axis=2)
-        # swoosh where it runs through the old letters: both sides (row or column) within 12 px are swoosh
+        # swoosh where it runs through the old letters: both sides (row or column) within 10 px are pure blue swoosh
         fill = a.copy()
-        sw_pad = ndimage.binary_dilation(sw, iterations=1)
         for y, x in zip(*np.nonzero(m)):
-            l = next((sw[y, x - n] for n in range(1, 13) if x - n >= 0 and not m[y, x - n]), False)
-            r = next((sw[y, x + n] for n in range(1, 13) if x + n < m.shape[1] and not m[y, x + n]), False)
-            u = next((sw[y - n, x] for n in range(1, 13) if y - n >= 0 and not m[y - n, x]), False)
-            d = next((sw[y + n, x] for n in range(1, 13) if y + n < m.shape[0] and not m[y + n, x]), False)
+            l = next((sw[y, x - n] for n in range(1, 11) if x - n >= 0 and not m[y, x - n]), False)
+            r = next((sw[y, x + n] for n in range(1, 11) if x + n < m.shape[1] and not m[y, x + n]), False)
+            u = next((sw[y - n, x] for n in range(1, 11) if y - n >= 0 and not m[y - n, x]), False)
+            d = next((sw[y + n, x] for n in range(1, 11) if y + n < m.shape[0] and not m[y + n, x]), False)
             if (l and r) or (u and d):
-                src = (y, x - 1) if l and r else (y - 1, x)
-                nn = [(y + dy, x + dx) for dy in range(-12, 13) for dx in range(-12, 13)
-                      if 0 <= y + dy < m.shape[0] and 0 <= x + dx < m.shape[1] and sw[y + dy, x + dx] and not m[y + dy, x + dx]]
+                nn = [(y + dy, x + dx) for dy in range(-10, 11) for dx in range(-10, 11)
+                      if 0 <= y + dy < m.shape[0] and 0 <= x + dx < m.shape[1] and sw[y + dy, x + dx]]
                 yy, xx = min(nn, key=lambda p: (p[0] - y) ** 2 + (p[1] - x) ** 2)
                 fill[y, x] = a[yy, xx]
             else:
                 fill[y, x] = bg
         a = fill
     else:
-        idx = ndimage.distance_transform_edt(m, return_distances=False, return_indices=True)
-        a = a[idx[0], idx[1]]
+        # Inpaint only within the visible art rows (y < 192) so the black letterbox never bleeds upward
+        art_m = m[:192, :]
+        idx = ndimage.distance_transform_edt(art_m, return_distances=False, return_indices=True)
+        a[:192, :] = a[:192, :][idx[0], idx[1]]
     out = Image.fromarray(a.astype("uint8"), "RGB")
     px = out.load()
     # ink gradient: the logo's hot pinks light -> dark, outline white

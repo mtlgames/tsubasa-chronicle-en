@@ -81,6 +81,8 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | 密偵衆さん | Spies | | Fai's 密偵衆さんたち: no -san on an English plural common noun | Spies-san |
 | おやじさん | Pops | | | |
 | 遺跡調査員 | Ruin Researcher / Researcher | 15 | "Researcher" only in 14-cell Wireless card names (D10) | |
+| 若者 | Young Man | | card/gallery name (note: F1 table OCR'd 若 as 著) | Author |
+| サクラの父 | Sakura's Father / Sakura's Dad | | "Sakura's Dad" only in 14-cell Wireless card names (D10) | |
 
 ## Places
 | JP | EN | max | notes | Avoid |

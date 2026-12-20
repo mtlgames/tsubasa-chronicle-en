@@ -29,7 +29,7 @@ script; the script decides wording. All dialogue is in `script/f1_main.json`; `m
 - **Nayutaya Country** (Koryo-like): Chun Hyang (spirited girl whose town is oppressed), the Ryanban (綿主, the
   tyrant lord, and his son), Tambal, Bulgal, Kiishim; a castle protected by sorcery and a barrier.
 - **Jade Country**: Kyle (a doctor who arrived in town; children are disappearing: suspect), Grosam, Princess
-  Emeraude (legend of the princess and the feather), the town mayor, the author of the history book.
+  Emeraude (legend of the princess and the feather), the town mayor, a young man of the town.
 
 ## Prologue and Clow Country
 main: 239-899

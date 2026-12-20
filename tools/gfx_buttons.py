@@ -138,7 +138,7 @@ def wood(unit, text, style=None):
     for y in range(4, 21):
         for x in range(2, im.width - 2):
             px[x, y] = tex[y % 2][(x - 2 + 3 * (y // 2)) % (im.width - 4)]
-    maxw = 84
+    maxw = 90
     for f, s in [(BOLD, n) for n in range(14, 9, -1)] + [(REG, n) for n in range(12, 7, -1)]:
         m = text_mask(text, f, s)
         if m.width <= maxw - 4 and m.height <= 14:
@@ -196,14 +196,14 @@ def banner(unit, text):
     dark = sorted(pal, key=lum)[:3]  # tablet rim colours (darkest non-black)
     rim = {c for c in dark if c != (0, 0, 0)}
     textc = pal - st["wood"] - st["wing"]  # the tablet rim lies outside X0..Y1
-    X0, X1, Y0, Y1 = 5, 226, 19, 57
+    X0, X1, Y0, Y1 = 5, 226, 19, 58
 
     def cls(x, y):
         c = px[x, y]
         return "t" if c in textc else "w" if c in st["wing"] else "k" if c in st["wood"] else "r"
 
     def scan(x, y, dx, dy):
-        for n in range(1, 14):
+        for n in range(1, 22):
             xx, yy = x + dx * n, y + dy * n
             if not (X0 <= xx <= X1 and Y0 <= yy <= Y1):
                 return None

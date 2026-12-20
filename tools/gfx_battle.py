@@ -161,14 +161,14 @@ def darkest(img):
 # ink white + palette-darkest outline unless overridden in OVR
 PLAQUE = {
     # big plaques: bold TTF
-    "obj_295": ("Start Battle", (4, 2, 88, 20), "cf:2,3,92,93", "bold"),
-    "obj_296": ("Start Battle", (4, 2, 88, 20), "cf:2,3,92,93", "bold"),
-    "obj_297": ("Edit Deck", (4, 2, 88, 20), "cf:2,3,92,93", "bold"),
-    "obj_298": ("Edit Deck", (4, 2, 88, 20), "cf:2,3,92,93", "bold"),
+    "obj_295": ("Start Battle", (2, 2, 92, 20), "cf:2,3,92,93", "bold"),
+    "obj_296": ("Start Battle", (2, 2, 92, 20), "cf:2,3,92,93", "bold"),
+    "obj_297": ("Edit Deck", (2, 2, 92, 20), "cf:2,3,92,93", "bold"),
+    "obj_298": ("Edit Deck", (2, 2, 92, 20), "cf:2,3,92,93", "bold"),
     "obj_303": ("Done", (5, 3, 86, 18), "col:3,4", "bold"),
     "obj_304": ("Done", (5, 3, 86, 18), "col:3,4", "bold"),
-    "obj_305": ("OK", (5, 3, 28, 18), "col:34,35", "bold"),
-    "obj_306": ("OK", (5, 3, 28, 18), "col:34,35", "bold"),
+    "obj_305": ("OK", (3, 2, 33, 20), "pill:obj_303", "bold"),
+    "obj_306": ("OK", (3, 2, 33, 20), "pill:obj_304", "bold"),
 }
 # tabs, 16 px high: pixel caps
 _W, _N = (3, 2, 52, 12), (3, 2, 30, 12)  # 58-wide and 36-wide plaques
@@ -211,8 +211,42 @@ def do_plaque(u, text, rect, clr, kind):
     img = load(u)
     out = darkest(img)
     x, y, w, h = rect
-    clear_rect(img, rect, clr)
-    m, s = fit_ttf(text, "fonts/DejaVuSans-Bold.ttf", w, h, 1, smax=15)
+    if clr.startswith("pill:"):
+        # Rebuild the rounded pill face cleanly from the clean right margin (col 91) of its 96px sibling (obj_303/304),
+        # snapped to the unit's own non-cyan/non-outline pill background palette.
+        donor = load(clr.split(":", 1)[1])
+        dp = donor.load()
+        pal = [c for c in set(img.getdata()) if c != MAG]
+        if u == "obj_305":
+            # Keep only neutral silver/grey shades (exclude cyan glyph fills & dark glyph outlines)
+            bg_pal = [c for c in pal if max(c) - min(c) <= 30 and sum(c) >= 360 and c != WHITE]
+        else:
+            # Keep only gold shades (exclude pure white glyph fill & very dark glyph outlines)
+            bg_pal = [c for c in pal if c != WHITE and sum(c) >= 300]
+        px = img.load()
+        for yy in range(y, y + h):
+            ref = dp[91, yy]
+            fill = min(bg_pal, key=lambda p: sum((p[i] - ref[i]) ** 2 for i in range(3)))
+            # Respect rounded corners of the 39x24 pill (outer white rim stays untouched)
+            for xx in range(x, x + w):
+                if px[xx, yy] != MAG and (yy not in (2, 21) or 4 <= xx <= 34):
+                    px[xx, yy] = fill
+        # Also clean columns 2 and 36 (left & right inner rims) on rows 4..19 where kanji strokes leaked
+        for yy in range(4, 20):
+            ref = dp[92, yy]
+            c = min(bg_pal, key=lambda p: sum((p[i] - ref[i]) ** 2 for i in range(3)))
+            px[2, yy] = c
+            px[36, yy] = c
+    else:
+        clear_rect(img, rect, clr)
+        if u in ("obj_295", "obj_296", "obj_297", "obj_298"):
+            # Clear dark drop-shadow remnants along the bottom border (row 22)
+            px = img.load()
+            rim = Counter(px[xx, 22] for xx in range(2, 94) if sum(px[xx, 22]) > 200).most_common(1)[0][0]
+            for xx in range(2, 94):
+                if sum(px[xx, 22]) <= 200:
+                    px[xx, 22] = rim
+    m, s = fit_ttf(text, "fonts/DejaVuSans-Bold.ttf", w - 4, h - 2, 1, smax=15)
     put(img, m, x + w / 2, y + h / 2, WHITE, out)
     return img
 

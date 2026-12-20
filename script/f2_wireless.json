@@ -491,7 +491,7 @@
     "tbl102:59"
    ],
    "jp": "若者{end}",
-   "en": "Author{end}",
+   "en": "Young Man{end}",
    "status": "done"
   },
   {
@@ -1577,7 +1577,7 @@
     "code:0688F8"
    ],
    "jp": "ルームを探してるよ。{end}",
-   "en": "Looking for a room!{end}",
+   "en": "Mokona's searching!{end}",
    "status": "done"
   },
   {
@@ -1616,7 +1616,7 @@
     "code:0692B0"
    ],
    "jp": "参加者を見つけたの。{end}",
-   "en": "Found a player!{end}",
+   "en": "Mokona got a player!{end}",
    "status": "done"
   },
   {
@@ -1763,7 +1763,7 @@
     "code:0688F0"
    ],
    "jp": "参加者を募集してるよ。{end}",
-   "en": "Looking for players!{end}",
+   "en": "Mokona's looking for players!{end}",
    "status": "done"
   },
   {
@@ -1964,7 +1964,7 @@
     "code:0692CC"
    ],
    "jp": "通信相手の操作を待ってるの。{end}",
-   "en": "Waiting for the other player!{end}",
+   "en": "Mokona's waiting for them!{end}",
    "status": "done"
   },
   {
