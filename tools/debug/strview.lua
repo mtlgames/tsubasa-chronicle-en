@@ -52,7 +52,22 @@ end
 local items = nil
 local function build_items()
   local out = {}
-  if ADDRS and ADDRS ~= "" then
+  if ADDR_FILE and ADDR_FILE ~= "" then
+    local f = io.open(ADDR_FILE, "r")
+    if not f then error("strview.lua: cannot open ADDR_FILE " .. tostring(ADDR_FILE)) end
+    local idx = 0
+    for line in f:lines() do
+      local tok = string.match(line, "^%s*0?[xX]?([0-9A-Fa-f]+)")
+      if tok then
+        local a = tonumber(tok, 16)
+        if a and a >= 0x02000000 then
+          out[#out + 1] = { id = idx, ptr = a }
+          idx = idx + 1
+        end
+      end
+    end
+    f:close()
+  elseif ADDRS and ADDRS ~= "" then
     local idx = 0
     for tok in string.gmatch(ADDRS, "[^,%s]+") do
       local a = tonumber(tok)
@@ -182,11 +197,27 @@ L.on_frame(function(n)
     -- Done with current page when ds is 2 (end), 3 (page break), 4 (choice), or 0 (empty), or timeout
     if (elapsed >= 6 and (ds == 0 or ds == 2 or ds == 3 or ds == 4)) or elapsed >= 180 then
       settle_frames = settle_frames + 1
-      if settle_frames < 4 then return end
+      if settle_frames < (NO_SHOTS and 2 or 4) then return end
       local it = items[cur_idx]
-      local shot_name = string.format("s%04d_p%d.png", it.id, cur_page)
-      L.shot(shot_name)
-      L.log(string.format("SHOT %s id=%d ptr=0x%08X ds=%d frame=%d", shot_name, it.id, it.ptr, ds, n))
+      -- Runtime glyph & row audit on the game's live 64-entry dialogue OAM buffer
+      local max_g = tonumber(MAX_GLYPH) or 0x14E1
+      local row = peek16(DLG_ROW)
+      if CHECK_ROWS and row > 1 and ds ~= 4 then
+        L.log(string.format("ROW_OVERFLOW id=%d ptr=0x%08X page=%d row=%d", it.id, it.ptr, cur_page, row))
+      end
+      for i = 0, 63 do
+        if peek(DLG_BUF + i * 18) ~= 0 then
+          local g = peek16(DLG_BUF + i * 18 + 0x0A)
+          if g > max_g then
+            L.log(string.format("GLYPH_BAD id=%d ptr=0x%08X page=%d glyph=0x%04X", it.id, it.ptr, cur_page, g))
+          end
+        end
+      end
+      if not NO_SHOTS then
+        local shot_name = string.format("s%04d_p%d.png", it.id, cur_page)
+        L.shot(shot_name)
+        L.log(string.format("SHOT %s id=%d ptr=0x%08X ds=%d frame=%d", shot_name, it.id, it.ptr, ds, n))
+      end
 
       if ds == 3 and cur_page < 12 then
         -- More pages in this string: advance page cleanly

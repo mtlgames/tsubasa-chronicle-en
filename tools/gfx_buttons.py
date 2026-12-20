@@ -26,7 +26,7 @@ KEY = (255, 0, 255)
 
 # size -> (face right rim column, text centre x, text centre y, max text width)
 ROUND = {
-    (80, 32): (70, 37, 12, 52),
+    (80, 32): (70, 37, 12, 56),
     (64, 32): (54, 29, 12, 40),
     (96, 32): (91, 47, 12, 80),
 }
@@ -88,7 +88,7 @@ def letter(im, text, cx, cy, maxw, ink, outline, font=None, size=None):
         if m.width <= maxw - 2 and m.height <= 14:
             break
     w, h = m.size
-    ox, oy = cx - w // 2, cy - h // 2 + 1
+    ox, oy = cx - w // 2, cy - h // 2
     mp, px = m.load(), im.load()
     on = {(ox + x, oy + y) for y in range(h) for x in range(w) if mp[x, y]}
     for x, y in {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on:
@@ -123,7 +123,10 @@ def wood(unit, text, style=None):
     px = im.load()
     pal = set(im.getdata()) - {KEY}
     if style is None:
-        pink = sorted((c for c in pal if c[0] >= 240 and c[1] <= 180 and 150 <= c[2] <= 230), key=lum, reverse=True)
+        # Use rich pink ink shades (exclude very pale highlight pinks so bold text stays vibrant)
+        pink = sorted((c for c in pal if c[0] >= 240 and c[1] <= 130 and 150 <= c[2] <= 230), key=lum, reverse=True)
+        if not pink:
+            pink = sorted((c for c in pal if c[0] >= 240 and c[1] <= 180 and 150 <= c[2] <= 230), key=lum, reverse=True)
         style = dict(ink=pink, outline=(255, 255, 255), shadow=min(pal, key=lum))
     ink = [nearest(pal, c) for c in style["ink"]]
     outline, shadow = nearest(pal, style["outline"]), nearest(pal, style["shadow"])
@@ -138,13 +141,13 @@ def wood(unit, text, style=None):
     for y in range(4, 21):
         for x in range(2, im.width - 2):
             px[x, y] = tex[y % 2][(x - 2 + 3 * (y // 2)) % (im.width - 4)]
-    maxw = 90
+    maxw = 88
     for f, s in [(BOLD, n) for n in range(14, 9, -1)] + [(REG, n) for n in range(12, 7, -1)]:
         m = text_mask(text, f, s)
         if m.width <= maxw - 4 and m.height <= 14:
             break
     w, h = m.size
-    ox, oy = 47 - w // 2, 12 - h // 2 + 1
+    ox, oy = 48 - w // 2, 11 - h // 2
     mp = m.load()
     on = {(ox + x, oy + y) for y in range(h) for x in range(w) if mp[x, y]}
     ring = {(x + dx, y + dy) for x, y in on for dx in (-1, 0, 1) for dy in (-1, 0, 1)} - on
@@ -179,7 +182,7 @@ C = lambda *t: set(t)  # noqa: E731
 BANNER = {
     "obj_185": dict(wood=C((205, 189, 106), (246, 197, 106)), wing=C((106, 205, 246), (148, 205, 197)),
                     ink=[(246, 106, 189), (246, 57, 164)], outline=(255, 255, 255)),
-    "obj_186": dict(wood=C((205, 189, 106), (246, 197, 106)), wing=C((106, 205, 246), (180, 197, 164)),
+    "obj_186": dict(wood=C((205, 189, 106), (246, 197, 106)), wing=C((106, 205, 246)),
                     ink=[(246, 106, 189), (246, 57, 164)], outline=(255, 255, 255)),
     "obj_187": dict(wood=C((213, 131, 131), (205, 106, 98)),
                     wing=C((255, 255, 255)),

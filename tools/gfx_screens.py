@@ -63,17 +63,17 @@ def point():
     img = Image.open(SRC / "bgd_btl_point_bg0.png").convert("RGB")
     px = img.load()
     bars = {(131, 255, 123), (255, 238, 131), (131, 197, 255), (0, 0, 0)}
-    f = font("DejaVuSans-Bold.ttf", 12)
-    # (text, clear rows, baseline)
-    for text, (y0, y1), base in (("Attack", (93, 105), 104), ("Defense", (120, 133), 132), ("Points Left", (144, 158), 156)):
+    f = font("DejaVuSans-Bold.ttf", 10)
+    # (text, clear rows, baseline) — vertically centered in bars, right edge <= 65 so 2-3 digit stat sprites never overlap
+    for text, (y0, y1), base in (("Attack", (93, 105), 100), ("Defense", (120, 133), 128), ("Points Left", (144, 158), 154)):
         for y in range(y0, y1 + 1):
             bar = px[18, y] in bars
-            for x in range(21, 97):
+            for x in range(19, 97):
                 if not bar:
                     px[x, y] = px[x + 100, y]
                 else:
                     px[x, y] = px[18, y]
-        paint(img, mask(img.size, text, f, 23, base), (57, 65, 65), None, (230, 238, 222))
+        paint(img, mask(img.size, text, f, 19, base), (57, 65, 65), None, (230, 238, 222))
     img.save(OUT / "bgd_btl_point_bg0.png")
 
 

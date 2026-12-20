@@ -39,6 +39,7 @@ camp_gallery_char	0x021B6E08=0x50	1400
 camp_gallery_bgm	0x021B6E08=0x50	1350
 camp_deck	0x021B6E08=0x50	1300
 camp_deck_detail	0x021B6E08=0x50	1350
+camp_deck_detail_2line	0x021B6E08=0x50	1350
 camp_deck_warn_16	0x021B6E08=0x50	1450
 camp_deck_warn_trash	0x021B6E08=0x50	1550
 camp_save	0x021B6E08=0x50	1450
@@ -55,12 +56,18 @@ tut_bottom	0x021BE05A=0x3D	1150
 tut_deck	0x021BE05A=0x3D	1150
 tut_ability	0x021BE05A=0x3D	1150
 tut_double	0x021BE05A=0x3D	1150
+tut_hensyu_all	0x021BE05A=0x3D	1600
+tut_tokusyu_all	0x021BE05A=0x3D	1350
+tut_double_all	0x021BE05A=0x3D	1450
+tut_sitagamen05	0x021BE05A=0x3D	1150
 eyecatch_syaoran	0x021BE05A=0x3D	1150
+eyecatch_all	0x021BE05A=0x3D	1500
 
 # Battle & Flow Events
 battle_pre	0x021B6DA0=0x00	1200
 battle_active	0x021B6DA0=0x02	1800
 battle_win	0x021B6DA4=0x0B	1920
+battle_levelup	0x021B6C04=0x18	2500
 battle_lose	0x021B6DA4=0x0C	1800
 
 # Wireless Mode (Font 2 + ARM9 4bpp buttons)

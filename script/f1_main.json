@@ -27471,7 +27471,7 @@
     "main:1048"
    ],
    "jp": "{color:0500}日本{color:0700}よ{end}",
-   "en": "{color:0500}Japan{color:0700}.{end}",
+   "en": "{color:0500}Japan{color:0700}, or Nihon.{end}",
    "status": "done"
   },
   {
@@ -32983,7 +32983,7 @@
     "main:994"
    ],
    "jp": "よく{speed:1400}わからない{end}",
-   "en": "I don't{speed:1400} really understand.{end}",
+   "en": "Chii doesn't{speed:1400} understand.{end}",
    "status": "done"
   },
   {
@@ -42096,7 +42096,7 @@
     "main:1050"
    ],
    "jp": "それとはちがう{color:0500}日本{color:0700}{end}",
-   "en": "A different {color:0500}Japan{color:0700} from yours.{end}",
+   "en": "A different {color:0500}Nihon{color:0700} from yours.{end}",
    "status": "done"
   },
   {
@@ -44566,7 +44566,7 @@
     "main:1022"
    ],
    "jp": "{wait:0C00}     日本、現在{wait:0600}{end}",
-   "en": "{wait:0C00}     Japan, present day{wait:0600}{end}",
+   "en": "{wait:0C00}      Japan, present day{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -55304,7 +55304,7 @@
     "main:939"
    ],
    "jp": "姫様、{speed:0A00}{color:0400}黒鋼{color:0700}はいずこに……？{end}",
-   "en": "Princess,{speed:0A00} where is{nl}{color:0400}Kurogane{color:0700}......?{end}",
+   "en": "Princess,{speed:0A00} where{nl}is {color:0400}Kurogane{color:0700}......?{end}",
    "status": "done"
   },
   {
@@ -55343,7 +55343,7 @@
     "main:980"
    ],
    "jp": "姫様、{speed:0A00}{color:0400}黒鋼{color:0700}はいずこに……？{end}",
-   "en": "Princess,{speed:0A00} where is{nl}{color:0400}Kurogane{color:0700}......?{end}",
+   "en": "Princess,{speed:0A00} where{nl}is {color:0400}Kurogane{color:0700}......?{end}",
    "status": "done"
   },
   {
@@ -67862,7 +67862,7 @@
     "main:988"
    ],
    "jp": "{wait:0700}うん………{wait:0600}{speed:1400}{nl}これしか方法がなかったからなぁ{end}",
-   "en": "{wait:0700}Yeah.........{wait:0600}{speed:1400}{nl}It was the only way, you know~{end}",
+   "en": "{wait:0700}Yeah.........{wait:0600}{speed:1400}{nl}It was the only way...{end}",
    "status": "done"
   },
   {
@@ -79536,7 +79536,7 @@
     "main:990"
    ],
    "jp": "{wait:0C00}そうだなー……{wait:0600}{nl}{page}{color:0400}アシュラ王{color:0700}をこの手で封印した以上{speed:1400}もう、{speed:1400}この国にはいられないなぁ{end}",
-   "en": "{wait:0C00}Let's see~......{wait:0600}{nl}{page}Since I sealed {color:0400}King Ashura{color:0700}{nl}with my own hands,{speed:1400} I can't{nl}{page}{speed:1400}stay in this country anymore~{end}",
+   "en": "{wait:0C00}Let's see......{wait:0600}{nl}{page}Since I sealed {color:0400}King Ashura{color:0700}{nl}with my own hands,{speed:1400} I can't{nl}{page}{speed:1400}stay in this country anymore.{end}",
    "status": "done"
   },
   {

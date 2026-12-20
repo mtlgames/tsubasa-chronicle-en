@@ -144,12 +144,72 @@ local function is_title_safe()
   return peek16(TITLE_SCROLL) > 0 and peek16(FADE_CNT) == 0
 end
 
+local function make_bg_scene(bg_id)
+  return {
+    kind = "mapscr14",
+    ops = { 0x40, 15, 0, 0xFF, 0xFF, 0x10, 0x27 },
+    pre = function()
+      local e_off = peek32u(EVESCR_BASE + 16 + 15 * 4)
+      local e_addr = EVESCR_BASE + e_off
+      local n_steps = peek16u(e_addr)
+      local base_code = 2 + n_steps * 4
+      write_bytes(e_addr + base_code, {
+        0x00, 0x00, 0xFB, 0x01,
+        0x10, bg_id % 256, math.floor(bg_id / 256), 0x00, 0x0F, 0x00, 0x00,
+        0x31, 0x00, 0x32, 0x00, 0x00, 0xFF,
+        0xFF, 0x7F, 0x31, 0x00, 0x32, 0x00, 0x00, 0xFF,
+      })
+    end,
+  }
+end
+
+local function make_bg_seq(bg_ids)
+  return {
+    kind = "mapscr14",
+    ops = { 0x40, 15, 0, 0xFF, 0xFF, 0x10, 0x27 },
+    pre = function()
+      local e_off = peek32u(EVESCR_BASE + 16 + 15 * 4)
+      local e_addr = EVESCR_BASE + e_off
+      local n_steps = peek16u(e_addr)
+      local base_code = 2 + n_steps * 4
+      local buf = { 0x00, 0x00, 0xFB, 0x01 }
+      for idx, bg_id in ipairs(bg_ids) do
+        local delay = (idx == 1) and 0x0000 or 0x0046 -- 70 frames between BGs
+        if idx > 1 then
+          buf[#buf + 1] = delay % 256
+          buf[#buf + 1] = math.floor(delay / 256)
+        end
+        buf[#buf + 1] = 0x10
+        buf[#buf + 1] = bg_id % 256
+        buf[#buf + 1] = math.floor(bg_id / 256)
+        buf[#buf + 1] = 0x00
+        buf[#buf + 1] = 0x0F
+        buf[#buf + 1] = 0x00
+        buf[#buf + 1] = 0x00
+        buf[#buf + 1] = 0x31; buf[#buf + 1] = 0x00
+        buf[#buf + 1] = 0x32; buf[#buf + 1] = 0x00; buf[#buf + 1] = 0x00
+        buf[#buf + 1] = 0xFF
+      end
+      buf[#buf + 1] = 0xFF; buf[#buf + 1] = 0x7F
+      buf[#buf + 1] = 0x31; buf[#buf + 1] = 0x00
+      buf[#buf + 1] = 0x32; buf[#buf + 1] = 0x00; buf[#buf + 1] = 0x00
+      buf[#buf + 1] = 0xFF
+      write_bytes(e_addr + base_code, buf)
+    end,
+  }
+end
+
 local RICH = { gold = 5000, level = 10, hp = 150, all_items = true, all_cards = true, fill_bag = 16, flags = { [0] = 1 } }
 
 -- PROJECT 2: SCENES table
 local SCENES = {
   -- === Boot & Title ===
-  boot_lucky = { kind = "boot", run = function() end },
+  boot_lucky = {
+    kind = "boot",
+    run = function()
+      L.log(string.format("TEXT %08X", peek32(0x02017490)))
+    end,
+  },
   title = { kind = "title", run = function() poke(SAVE_VALID, 0xFF) end },
   title_story_menu = {
     kind = "title",
@@ -253,7 +313,12 @@ local SCENES = {
   },
   camp_deck = {
     kind = "chapter", ch = 0, opts = RICH,
-    post = function() camp_open(78) end, -- Row 3: Card / Deck Edit
+    post = function()
+      camp_open(78)           -- Row 3: Card / Deck Edit
+      L.press("-", 30)
+      L.press("t200,52", 8)   -- Select first deck card so detail view is shown on top screen
+      L.press("-", 30)
+    end,
   },
   camp_deck_detail = {
     kind = "chapter", ch = 0, opts = RICH,
@@ -264,6 +329,16 @@ local SCENES = {
       camp_open(78)
       L.press("-", 30)
       L.press("t200,78", 8)   -- Open Syaoran card detail on top screen
+      L.press("-", 30)
+    end,
+  },
+  camp_deck_detail_2line = {
+    kind = "chapter", ch = 0, opts = RICH,
+    post = function()
+      for i = 0, 15 do poke16(SAVE_DECK + i * 30 + 0x10, 0x1101) end
+      camp_open(78)
+      L.press("-", 30)
+      L.press("t200,78", 8)   -- Open card detail with 2-line {nl} ability (f1_16459C)
       L.press("-", 30)
     end,
   },
@@ -323,8 +398,14 @@ local SCENES = {
     ops = { 0x65, 0x00 },
     post = function()
       L.press("-", 180)
-      L.press("t128,98", 8)   -- Tap 買う (y in 84..112) -> opens Card Shop buy list!
-      L.press("-", 60)
+      L.press("t128,98", 8)   -- Tap Buy -> Gallery Shop category list
+      L.press("-", 50)
+      L.press("t100,40", 8)   -- Select Characters
+      L.press("-", 25)
+      L.press("t224,40", 8)   -- Confirm -> Characters buy list
+      L.press("-", 50)
+      L.press("t100,40", 8)   -- Open first entry preview/detail
+      L.press("-", 30)
     end,
   },
   shop_item = {
@@ -333,8 +414,10 @@ local SCENES = {
     ops = { 0x63, 0x00 },
     post = function()
       L.press("-", 180)
-      L.press("t128,128", 8)  -- Tap 買う (Buy) -> opens Item Shop buy list!
-      L.press("-", 60)
+      L.press("t128,128", 8)  -- Tap Buy -> Item Shop buy list
+      L.press("-", 50)
+      L.press("t100,40", 8)   -- Open first item description on top screen
+      L.press("-", 30)
     end,
   },
 
@@ -358,23 +441,12 @@ local SCENES = {
   tut_deck = { kind = "evescr", eve = 11, step = 48 },
   tut_ability = { kind = "evescr", eve = 11, step = 80 },
   tut_double = { kind = "evescr", eve = 26, step = 30 },
-  eyecatch_syaoran = {
-    kind = "mapscr14",
-    ops = { 0x40, 15, 0, 0xFF, 0xFF, 0x10, 0x27 },
-    pre = function()
-      -- Write step 0 to load #01.bgd (id 0x0035) and hold step 1 with a long delay (0x7FFF frames)
-      local e_off = peek32u(EVESCR_BASE + 16 + 15 * 4)
-      local e_addr = EVESCR_BASE + e_off
-      local n_steps = peek16u(e_addr)
-      local base_code = 2 + n_steps * 4
-      write_bytes(e_addr + base_code, {
-        0x00, 0x00, 0xFB, 0x01,
-        0x10, 0x35, 0x00, 0x00, 0x0F, 0x00, 0x00,
-        0x31, 0x00, 0x32, 0x00, 0x00, 0xFF,
-        0xFF, 0x7F, 0x31, 0x00, 0x32, 0x00, 0x00, 0xFF,
-      })
-    end,
-  },
+  tut_hensyu_all = make_bg_seq({ 0x24, 0x25, 0x26, 0x27, 0x28, 0x29 }),
+  tut_tokusyu_all = make_bg_seq({ 0x2A, 0x2B, 0x2C }),
+  tut_double_all = make_bg_seq({ 0x47, 0x48, 0x49, 0x4A }),
+  tut_sitagamen05 = make_bg_scene(0x16),
+  eyecatch_syaoran = make_bg_scene(0x35),
+  eyecatch_all = make_bg_seq({ 0x35, 0x46, 0x23, 0x4F, 0x65 }),
 
   -- === Battle & Flow Events ===
   battle_pre = {
@@ -407,6 +479,50 @@ local SCENES = {
         poke16(BTL_RES_SUB, 0)
         poke16(BTL_SUBSTATE, 0x0B)
         st.won = true
+      end
+    end,
+  },
+  battle_levelup = {
+    kind = "evescr", eve = 11, step = 100,
+    opts = { gold = 5000, level = 1, hp = 30 },
+    on_frame = function(n, st)
+      local sub = peek16(BTL_SUBSTATE)
+      if peek16(BTL_MODE) == 0 and sub == 3 then st.saw_fade = true end
+      if st.saw_fade and not st.started and peek16(BTL_MODE) == 0 and sub == 0 then
+        poke16(0x021BE04E, 15)              -- 1 player level-up (Level 1 -> 2)
+        poke16(BTL_SUBSTATE, 4)
+        st.started = true
+      elseif st.started and not st.won and peek16(BTL_MODE) == 2 and sub == 21 then
+        poke16(0x021B7510, 100)             -- card 0 battle EXP gain -> card level-up (btl_point_bg0.bgd)
+        poke16(BTL_HP_ENEMY, 0)
+        poke16(BTL_RES_SUB, 0)
+        poke16(BTL_SUBSTATE, 0x0B)
+        st.won = true
+      elseif st.won and peek16(BTL_MODE) == 2 and sub == 0x0B then
+        local r = peek16(BTL_RES_SUB)
+        if r < 0x17 then
+          local dp = peek32(0x021B7054)
+          if dp >= 0x02000000 then poke(dp + 30, 1) end
+          poke16(0x021B7510 + 2, 500)       -- card 1 battle EXP gain -> card level-up (btl_point_bg0.bgd)
+        end
+        if (r == 0x0B or r == 0x0C) and not st.shot_plvl then
+          st.plvl_wait = (st.plvl_wait or 0) + 1
+          if st.plvl_wait == 25 then
+            L.shot("player_lvlup.png")
+            st.shot_plvl = true
+          end
+        end
+        if r == 0x18 and not st.shot_clvl then
+          st.clvl_wait = (st.clvl_wait or 0) + 1
+          if st.clvl_wait == 25 then
+            L.shot("card_lvlup.png")
+            st.shot_clvl = true
+          end
+        end
+        if r < 0x17 and (n - (st.tap or 0)) >= 45 and L.route_done() then
+          L.press("t128,96", 8)
+          st.tap = n
+        end
       end
     end,
   },
@@ -447,6 +563,16 @@ local SCENES = {
       L.press("-", 80)
     end,
   },
+  wireless_find = {
+    kind = "title",
+    run = function()
+      poke(SAVE_VALID, 0xFF)
+      L.press("t128,84", 8) -- Wireless Mode
+      L.press("-", 70)
+      L.press("t128,106", 8) -- Find Room -> Font 2 searching status!
+      L.press("-", 80)
+    end,
+  },
 
   -- === Ending & Credits ===
   ending_event = {
@@ -457,6 +583,9 @@ local SCENES = {
     kind = "mapscr14",
     opts = { gold = 5000, level = 30, hp = 360 },
     ops = { 0xF0 }, -- Game Clear -> 0x02062448 Staff Roll!
+    post = function()
+      L.log(string.format("TEXT %08X", peek32(0x020630B8)))
+    end,
   },
 }
 

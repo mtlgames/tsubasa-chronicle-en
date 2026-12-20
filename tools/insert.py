@@ -289,6 +289,8 @@ def build_rom(
     overrides: Optional[Dict[str, str]] = None,
     writes_log_path: Optional[Path] = None,
     slots_log_path: Optional[Path] = None,
+    strings_log_path: Optional[Path] = None,
+    text_log_path: Optional[Path] = None,
     apply_gfx: Optional[bool] = None,
 ) -> Tuple[bytes, Dict[str, object]]:
     """Build patched NDS ROM bytes and return (rom_bytes, stats)."""
@@ -443,14 +445,18 @@ def build_rom(
         pending_repoints.append((entry, new_ram_addr))
 
     # Pack largest strings first for best gap utilization
-    for entry, raw, _ in sorted(encoded_f1, key=lambda x: -len(x[1])):
+    entry_groups: Dict[str, str] = {}
+    for entry, raw, grp in sorted(encoded_f1, key=lambda x: -len(x[1])):
+        entry_groups[entry["id"]] = grp
         place_item(entry, raw, f1_gaps)
 
-    for entry, raw, _ in sorted(encoded_f2, key=lambda x: -len(x[1])):
+    for entry, raw, grp in sorted(encoded_f2, key=lambda x: -len(x[1])):
+        entry_groups[entry["id"]] = grp
         place_item(entry, raw, f2_gaps)
 
     # SJIS strings: try in-place at their exact original address if shorter/equal, else overflow pool
-    for entry, raw, _ in encoded_sjis:
+    for entry, raw, grp in encoded_sjis:
+        entry_groups[entry["id"]] = grp
         eid = entry["id"]
         ptr_off = int(entry["ptr"], 16) - BASE
         orig_len = _measure_orig_len(orig_arm9, "sjis", ptr_off)
@@ -520,6 +526,18 @@ def build_rom(
         slots_log_path.parent.mkdir(parents=True, exist_ok=True)
         lines = [f"{s:06X}\t{a:08X}\t{eid}" for s, a, eid in sorted(written_slots_info)]
         slots_log_path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    if strings_log_path is not None:
+        strings_log_path.parent.mkdir(parents=True, exist_ok=True)
+        s_lines = ["# id\taddr"] + [f"{e['id']}\t{addr:08X}" for e, addr in sorted(pending_repoints, key=lambda x: x[0]["id"])]
+        strings_log_path.write_text("\n".join(s_lines) + "\n", encoding="utf-8", newline="\n")
+    if text_log_path is not None:
+        text_log_path.parent.mkdir(parents=True, exist_ok=True)
+        t_lines = ["id\tgroup\tjp\ten"]
+        for e, _ in sorted(pending_repoints, key=lambda x: x[0]["id"]):
+            jp = (e.get("jp") or "").replace("\t", " ").replace("\n", " ")
+            en = (overrides.get(e["id"]) or e.get("en") or "").replace("\t", " ").replace("\n", " ")
+            t_lines.append(f"{e['id']}\t{entry_groups.get(e['id'], '')}\t{jp}\t{en}")
+        text_log_path.write_text("\n".join(t_lines) + "\n", encoding="utf-8", newline="\n")
 
     stats = {
         "f1_inserted": len(encoded_f1),

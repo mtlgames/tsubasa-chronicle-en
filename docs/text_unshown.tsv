@@ -1,0 +1,4 @@
+# Strings provably unreachable in retail gameplay (textcover.py --waive)
+# id<TAB>reason
+sjis_1B5CA0	Unused developer debug Flash Player mode (ARM9 0x0207C464, case in 0x02063DA0 never selected in retail gameplay; string is translated as "FLASH PLAYER")
+sjis_1B5CD8	Unused developer debug Flash Player mode (ARM9 0x0207C464, case in 0x02063DA0 never selected in retail gameplay; string is translated as "Repeat:")

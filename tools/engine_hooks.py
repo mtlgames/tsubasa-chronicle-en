@@ -98,6 +98,34 @@ ADDR_CARD_DETAIL_Y_CMP = 0x02034220
 ADDR_CARD_DETAIL_DRAW = 0x0204A134
 ADDR_ABILITY_PTR_VAR = 0x021B7034
 
+# Bottom-left box (center=44, 0x2C) and bottom-center (center=128, 0x80) label centering sites
+CENTER_BL_CALLS = (
+    (0x0201F6A8, 0xEBFFF571),
+    (0x02022DD8, 0xEBFFE7A5),
+    (0x02029188, 0xEBFFCEB9),
+    (0x0202CADC, 0xEBFFC064),
+    (0x0202F50C, 0xEBFFB5D8),
+    (0x020306EC, 0xEBFFB160),
+    (0x0201CA88, 0xEB000079),  # direct-glyph map-name drawer 0x0201CA28
+    (0x0201CBC8, 0xEB000029),  # direct-glyph map-name drawer 0x0201CB68
+)
+CENTER_BC_CALLS = (
+    (0x02021D90, 0xEBFFEBB7),
+    (0x02022648, 0xEBFFE989),
+    (0x0202E13C, 0xEBFFBACC),
+)
+CENTER_PITCH7_SITES = (
+    0x0201F6C4, 0x02022DF4, 0x020291A4, 0x0202CAF8, 0x0202F528, 0x02030708,
+    0x0201CAB4, 0x0201CBF4,
+    0x02021DCC, 0x02022684, 0x0202E178,
+)
+CENTER_BL_RSB_SITES = (0x0201F6D4, 0x02022E04, 0x020291B4, 0x0202CB08, 0x0202F538, 0x02030718)
+CENTER_BL_RSB_R0_SITES = (0x0201CAC4, 0x0201CC04)  # rsb r0, r0, #0x34 -> rsb r0, r0, #0x2C
+ADDR_GALLERY_HDR_X = 0x0202E73C          # mov r1, #8 -> mov r1, #0x14 (center "Gallery" at x=20)
+TOUCH_SCREEN_X_SITES = (0x02011AEC, 0x02013A48, 0x0201A8AC)  # mov r1, #0x40 -> mov r1, #0x45 (center "Touch the screen!")
+ADDR_TITLE_PROMPT_X = 0x0201BAD4         # add r0, r0, #0x25 -> add r0, r0, #0x1E (center 14-digraph title prompt)
+ADDR_TITLE_PROMPT_LEN = 0x0201BB24       # cmp r0, #0xd -> cmp r0, #0xe (draw all 14 digraphs of "Please choose from the menu.")
+
 ADDR_F2_U16_CMP = 0x02066B28
 ADDR_F2_U16_FN = 0x02066B00
 ADDR_F2_SJIS_LD = 0x02066B80
@@ -129,6 +157,15 @@ EXPECTED_ORIG: Dict[int, int] = {
     ADDR_CHOICE_ADV: 0xE3A0000E,        # mov r0, #0xe
     ADDR_CARD_DETAIL_Y_CMP: 0xE356000D, # cmp r6, #0xd
     ADDR_CARD_DETAIL_DRAW: 0xE92D000F,  # push {r0, r1, r2, r3}
+    **{a: w for a, w in CENTER_BL_CALLS},
+    **{a: w for a, w in CENTER_BC_CALLS},
+    **{a: 0xE3A0100E for a in CENTER_PITCH7_SITES},
+    **{a: 0xE2611034 for a in CENTER_BL_RSB_SITES},
+    **{a: 0xE2600034 for a in CENTER_BL_RSB_R0_SITES},
+    ADDR_GALLERY_HDR_X: 0xE3A01008,     # mov r1, #8
+    **{a: 0xE3A01040 for a in TOUCH_SCREEN_X_SITES},
+    ADDR_TITLE_PROMPT_X: 0xE2800025,    # add r0, r0, #0x25
+    ADDR_TITLE_PROMPT_LEN: 0xE350000D,  # cmp r0, #0xd
     ADDR_F2_U16_CMP: 0xE3540E23,        # cmp r4, #0x230
     ADDR_F2_SJIS_LD: 0xE1D000D0,        # ldrsb r0, [r0]
     ADDR_F2_GLYPH_LD: 0xE7D00001,       # ldrb r0, [r0, r1]
@@ -359,6 +396,34 @@ def assemble_hook_blob(ext_main_addr: int, ext_sub_addr: int, f2_bank_addr: int)
         assert len(part) == 20
         buf.extend(part)
         buf.extend(encode_arm_branch(RESIDENT_BASE + len(buf), draw_fn, link=False))
+
+    # f1_halfcell_len: exact half-cell length of a Font 1 string (1 per single-char 0x0C..0x7F,
+    # 2 per digraph/other, 0 for control codes >= 0x8000 and 0xFFFF terminator). Replaces 0x0201CC74
+    # at the 9 centered label call sites so odd-length English labels center cleanly without +1 bias.
+    emit_fn(
+        "f1_halfcell_len",
+        """
+        mov r1, #0
+        hcl_loop:
+        ldrh r2, [r0], #2
+        add r3, r2, #1
+        cmp r3, #0x10000
+        beq hcl_done
+        cmp r2, #0x8000
+        bhs hcl_loop
+        add r1, r1, #1
+        cmp r2, #0x0C
+        blo hcl_add2
+        cmp r2, #0x7F
+        bls hcl_loop
+        hcl_add2:
+        add r1, r1, #1
+        b hcl_loop
+        hcl_done:
+        mov r0, r1
+        bx lr
+        """,
+    )
 
     # f1_advance_str: inputs r6=str_ptr, r4=idx, r5=cur_x; returns r0=next_x; clobbers r0, r1
     emit_fn(
@@ -700,6 +765,8 @@ def install_engine_hooks(
         (ADDR_CHOICE_ADV, syms["f1_advance_dlg"], True, "hook:choice_adv"),
         (ADDR_CARD_DETAIL_Y_CMP, syms["card_detail_y_check"], True, "hook:card_detail_y_check"),
         (ADDR_CARD_DETAIL_DRAW, syms["card_detail_draw"], False, "hook:card_detail_draw"),
+        *[(a, syms["f1_halfcell_len"], True, f"hook:center_bl_{a:X}") for a, _ in CENTER_BL_CALLS],
+        *[(a, syms["f1_halfcell_len"], True, f"hook:center_bc_{a:X}") for a, _ in CENTER_BC_CALLS],
         (ADDR_F2_SJIS_LD, syms["f2_sjis"], False, "hook:f2_sjis"),
         (ADDR_F2_GLYPH_LD, syms["f2_glyph_byte"], True, "hook:f2_glyph_byte"),
         *[(a, syms["banner_draw_main_r4"], True, f"hook:banner_main_r4_{a:X}") for a in BANNER_DRAW_MAIN_R4_SITES],
@@ -717,6 +784,18 @@ def install_engine_hooks(
     for addr, reg, _ in BANNER_NUM_ADV_SITES:
         put(arm9, addr - BASE, _asm(f"add r0, {reg}, r0, lsl #1", addr), f"hook:banner_num2x_{addr:X}")
     put(arm9, ADDR_BANNER_HP_MUL - BASE, _asm("smulbb r2, r5, r2", ADDR_BANNER_HP_MUL), "hook:banner_hp_col_r5")
+    # Centered label pitch (14px -> 7px half-cells), bottom-left center (0x34 -> 0x2C = 44), Gallery/Touch/Title centering
+    for addr in CENTER_PITCH7_SITES:
+        put(arm9, addr - BASE, _asm("mov r1, #7", addr), f"hook:center_pitch7_{addr:X}")
+    for addr in CENTER_BL_RSB_SITES:
+        put(arm9, addr - BASE, _asm("rsb r1, r1, #0x2C", addr), f"hook:center_bl_44_{addr:X}")
+    for addr in CENTER_BL_RSB_R0_SITES:
+        put(arm9, addr - BASE, _asm("rsb r0, r0, #0x2C", addr), f"hook:center_bl_r0_44_{addr:X}")
+    put(arm9, ADDR_GALLERY_HDR_X - BASE, _asm("mov r1, #0x14", ADDR_GALLERY_HDR_X), "hook:gallery_hdr_x")
+    for addr in TOUCH_SCREEN_X_SITES:
+        put(arm9, addr - BASE, _asm("mov r1, #0x45", addr), f"hook:touch_screen_x_{addr:X}")
+    put(arm9, ADDR_TITLE_PROMPT_X - BASE, _asm("add r0, r0, #0x1E", ADDR_TITLE_PROMPT_X), "hook:title_prompt_x")
+    put(arm9, ADDR_TITLE_PROMPT_LEN - BASE, _asm("cmp r0, #0x0E", ADDR_TITLE_PROMPT_LEN), "hook:title_prompt_len")
     # Raise Font 2 max glyph_id clamp from 0x230 to 0x1000 (`cmp r4, #0x1000`)
     put(arm9, ADDR_F2_U16_CMP - BASE, _asm("cmp r4, #0x1000", ADDR_F2_U16_CMP), "hook:f2_max_glyph")
 

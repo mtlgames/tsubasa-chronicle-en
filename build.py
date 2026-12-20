@@ -44,6 +44,8 @@ def main(argv=None):
     ap.add_argument("--out", default=str(DEFAULT_OUT), help="output ROM path")
     ap.add_argument("--writes", help="write ARM9 write-log path (for romdiff.py)")
     ap.add_argument("--slots", help="write repointed pointer slots TSV path")
+    ap.add_argument("--strings", help="write id->RAM addr TSV (default: <out dir>/strings.tsv for English builds)")
+    ap.add_argument("--text", help="write id/group/jp/en TSV (default: <out dir>/text.tsv for English builds)")
     args = ap.parse_args(argv)
 
     check()
@@ -64,6 +66,8 @@ def main(argv=None):
         print(f"built {out_path.relative_to(ROOT)} (identity)")
         return 0
 
+    strings_path = Path(args.strings) if args.strings else (out_path.with_name("strings.tsv") if not args.marker else None)
+    text_path = Path(args.text) if args.text else (out_path.with_name("text.tsv") if not args.marker else None)
     out, stats = insert.build_rom(
         orig,
         marker=args.marker,
@@ -71,6 +75,8 @@ def main(argv=None):
         overrides=overrides,
         writes_log_path=Path(args.writes) if args.writes else None,
         slots_log_path=Path(args.slots) if args.slots else None,
+        strings_log_path=strings_path,
+        text_log_path=text_path,
     )
     out_path.write_bytes(out)
     rel = out_path.relative_to(ROOT) if out_path.is_relative_to(ROOT) else out_path

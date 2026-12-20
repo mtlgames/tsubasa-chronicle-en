@@ -42,7 +42,7 @@ def rects(img, boxes, clear):
 def text_mask(text, font, size):
     f = ImageFont.truetype(str(font), size, layout_engine=ImageFont.Layout.BASIC)
     lines = text.split("|")
-    boxes = [f.getbbox(line) for line in lines]
+    boxes = [f.getbbox(line, mode="1") for line in lines]
     lh = max(b[3] - b[1] for b in boxes) if boxes else 0
     gap = max(1, size // 6)
     w = max(b[2] - b[0] for b in boxes)

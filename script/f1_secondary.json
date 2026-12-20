@@ -247,7 +247,7 @@
     "tbl122:114"
    ],
    "jp": "食堂{end}",
-   "en": "Dining Hall{end}",
+   "en": "Dining{end}",
    "status": "done"
   },
   {
@@ -377,7 +377,7 @@
     "tbl122:76"
    ],
    "jp": "城内{end}",
-   "en": "Inner Castle{end}",
+   "en": "Inner Keep{end}",
    "status": "done"
   },
   {
@@ -429,7 +429,7 @@
     "tbl122:72"
    ],
    "jp": "城門{end}",
-   "en": "Castle Gate{end}",
+   "en": "Main Gate{end}",
    "status": "done"
   },
   {
@@ -585,7 +585,7 @@
     "tbl122:117"
    ],
    "jp": "北の城{end}",
-   "en": "North Castle{end}",
+   "en": "North Keep{end}",
    "status": "done"
   },
   {
@@ -611,7 +611,7 @@
     "tbl122:106"
    ],
    "jp": "北の森{end}",
-   "en": "North Forest{end}",
+   "en": "North Wood{end}",
    "status": "done"
   },
   {
@@ -637,7 +637,7 @@
     "tbl122:64"
    ],
    "jp": "天守閣{end}",
-   "en": "Castle Keep{end}",
+   "en": "The Keep{end}",
    "status": "done"
   },
   {
@@ -650,7 +650,7 @@
     "tbl122:111"
    ],
    "jp": "北の城{end}",
-   "en": "North Castle{end}",
+   "en": "North Keep{end}",
    "status": "done"
   },
   {
@@ -728,7 +728,7 @@
     "tbl122:46"
    ],
    "jp": "王の間{end}",
-   "en": "Throne Room{end}",
+   "en": "Royal Hall{end}",
    "status": "done"
   },
   {
@@ -754,7 +754,7 @@
     "tbl122:49"
    ],
    "jp": "異空間{end}",
-   "en": "Other Realm{end}",
+   "en": "Otherworld{end}",
    "status": "done"
   },
   {
@@ -832,7 +832,7 @@
     "tbl122:36"
    ],
    "jp": "クロウ国{end}",
-   "en": "Clow Country{end}",
+   "en": "Clow{end}",
    "status": "done"
   },
   {
@@ -845,7 +845,7 @@
     "tbl122:69"
    ],
    "jp": "春香の家{end}",
-   "en": "Chun Hyang's{end}",
+   "en": "Chun Hyang{end}",
    "status": "done"
   },
   {
@@ -858,7 +858,7 @@
     "tbl122:101"
    ],
    "jp": "町長の家{end}",
-   "en": "Mayor's Home{end}",
+   "en": "Mayor Home{end}",
    "status": "done"
   },
   {
@@ -897,7 +897,7 @@
     "tbl122:94"
    ],
    "jp": "第一の間{end}",
-   "en": "1st Chamber{end}",
+   "en": "1st Room{end}",
    "status": "done"
   },
   {
@@ -910,7 +910,7 @@
     "tbl122:95"
    ],
    "jp": "第二の間{end}",
-   "en": "2nd Chamber{end}",
+   "en": "2nd Room{end}",
    "status": "done"
   },
   {
@@ -936,7 +936,7 @@
     "tbl122:51"
    ],
    "jp": "ナンパ橋{end}",
-   "en": "Nanpa Bridge{end}",
+   "en": "Nanpa Span{end}",
    "status": "done"
   },
   {
@@ -1053,7 +1053,7 @@
     "tbl122:112"
    ],
    "jp": "カイル卿{end}",
-   "en": "Lord Kyle{end}",
+   "en": "Kyle House{end}",
    "status": "done"
   },
   {
@@ -1066,7 +1066,7 @@
     "tbl122:103"
    ],
    "jp": "カイル卿{end}",
-   "en": "Lord Kyle{end}",
+   "en": "Kyle House{end}",
    "status": "done"
   },
   {
@@ -1092,7 +1092,7 @@
     "tbl122:104"
    ],
    "jp": "森への道{end}",
-   "en": "Forest Road{end}",
+   "en": "Woods Road{end}",
    "status": "done"
   },
   {
@@ -1105,7 +1105,7 @@
     "tbl122:93"
    ],
    "jp": "綿主の城{end}",
-   "en": "Ryanban Cstl{end}",
+   "en": "Ryanban's{end}",
    "status": "done"
   },
   {
@@ -1118,7 +1118,7 @@
     "tbl122:77"
    ],
    "jp": "回廊入口{end}",
-   "en": "To Corridor{end}",
+   "en": "Corridor{end}",
    "status": "done"
   },
   {
@@ -1157,7 +1157,7 @@
     "tbl122:100"
    ],
    "jp": "グロサム卿{end}",
-   "en": "Lord Grosam{end}",
+   "en": "Grosam's{end}",
    "status": "done"
   },
   {
@@ -1183,7 +1183,7 @@
     "tbl122:55"
    ],
    "jp": "たこ焼き屋{end}",
-   "en": "Takoyaki Hut{end}",
+   "en": "Takoyaki{end}",
    "status": "done"
   },
   {
@@ -1196,7 +1196,7 @@
     "tbl122:57"
    ],
    "jp": "ハンシン城{end}",
-   "en": "Hanshin Cstl{end}",
+   "en": "Hanshin{end}",
    "status": "done"
   },
   {
@@ -1209,7 +1209,7 @@
     "tbl122:63"
    ],
    "jp": "ハンシン城{end}",
-   "en": "Hanshin Cstl{end}",
+   "en": "Hanshin{end}",
    "status": "done"
   },
   {
@@ -1222,7 +1222,7 @@
     "tbl122:68"
    ],
    "jp": "食べ物市場{end}",
-   "en": "Food Market{end}",
+   "en": "Food Mart{end}",
    "status": "done"
   },
   {
@@ -1235,7 +1235,7 @@
     "tbl122:70"
    ],
    "jp": "衣料品市場{end}",
-   "en": "Clothes Mart{end}",
+   "en": "Cloth Shop{end}",
    "status": "done"
   },
   {
@@ -1261,7 +1261,7 @@
     "tbl122:53"
    ],
    "jp": "お好み焼屋{end}",
-   "en": "Okonomiyaki{end}",
+   "en": "Grill Shop{end}",
    "status": "done"
   },
   {
@@ -1274,7 +1274,7 @@
     "tbl122:121"
    ],
    "jp": "地下礼拝堂{end}",
-   "en": "Crypt Chapel{end}",
+   "en": "The Crypt{end}",
    "status": "done"
   },
   {
@@ -1326,7 +1326,7 @@
     "tbl122:118"
    ],
    "jp": "巨大子供部屋{end}",
-   "en": "Huge Nursery{end}",
+   "en": "Nursery{end}",
    "status": "done"
   },
   {

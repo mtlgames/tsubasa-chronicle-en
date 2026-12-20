@@ -59,9 +59,15 @@ def main():
              "--all-items", "10", "--all-cards", "--flag", "72=1", "--flag", "73=1")
     run_save("-o", str(OUT / "stress_max.dsv"),
              "--chapter", "8", "--gold", "9999", "--level", "99", "--hp", "999",
-             "--all-items", "99", "--all-cards", "--fill-bag", "40",
-             "--flag", "48=1", "--flag", "49=1")
-    print(f"Generated 4 save fixtures in {OUT}")
+             "--all-items", "99", "--all-cards", "--fill-bag", "200",
+             "--flag", "0=1", "--flag", "48=1", "--flag", "49=1")
+    run_save("-o", str(OUT / "stress_min.dsv"),
+             "--chapter", "0", "--gold", "0", "--level", "1", "--hp", "30",
+             "--all-items", "1", "--flag", "0=1")
+    run_save("-o", str(OUT / "stress_clear.dsv"),
+             "--chapter", "18", "--clear-count", "1", "--gold", "9999", "--level", "99", "--hp", "999",
+             "--all-items", "99", "--all-cards", "--fill-bag", "100", "--all-flags-up-to", "99")
+    print(f"Generated 6 save fixtures in {OUT}")
 
 
 if __name__ == "__main__":

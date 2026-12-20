@@ -50,7 +50,7 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | ファイ・D・フローライト | Fai D. Flowright | | | |
 | 記憶のカケラ | memory fragment | | | |
 | 下宿屋 / 下宿 | boarding house / Lodgings | | "Lodgings" in 12-cell map names (D10) | |
-| 綿主の城 | Ryanban's Castle / Ryanban Cstl | | "Ryanban Cstl" only in 12-cell map names (D10) | |
+| 綿主の城 | Ryanban's Castle / Ryanban's | | "Ryanban's" in 10-cell map names (D10) | |
 | 黒ぴー | Kuro-pii | | Fai's nicknames for Kurogane: Kuro-pii, Kuro-tan, Kuro-rin, Kuro-sama, Kuro-pon | |
 | ハンシンドーム | Hanshin Dome | | | |
 | アジト | hideout | | | |
@@ -87,7 +87,7 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| クロウ国 | Clow Country | | | Kingdom of Clow |
+| クロウ国 | Clow Country / Clow | | bare "Clow" only in 10-cell map names (D10) | Kingdom of Clow |
 | クロウ | Clow | | | |
 | ニホン | Nihon | | | |
 | セレス | Celes | | | Ceres |
@@ -97,7 +97,7 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | 白鷺城 | Shirasagi Castle / Shirasagi | | bare "Shirasagi" only in 12-cell map names (D10) | |
 | セレス国 | Celes Country / Celes | | bare "Celes" only in 12-cell map names (D10) | Ceres |
 | ハンシン共和国 | Hanshin Republic | | | |
-| ハンシン城 | Hanshin Castle / Hanshin Cstl | | "Hanshin Cstl" only in 12-cell map names (D10, flagged abbreviation) | |
+| ハンシン城 | Hanshin Castle / Hanshin | | "Hanshin" only in 10-cell map names (D10) | |
 | ナユタヤ国 | Nayutaya Country / Nayutaya | | bare "Nayutaya" only in 12-cell map names (D10) | |
 | ジェイド国 | Jade Country | | | |
 
@@ -129,13 +129,13 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | 翼竜巧断 | Wyvern Kudan | | | |
 | 甲殻巧断 | Carapace Kudan | | | Shell Kudan |
 | 秘術兵 | Arcane Soldier | | | Sorcery Soldier |
-| 異空間 | Other Realm | | | |
+| 異空間 | Other Realm / Otherworld | | "Otherworld" in 10-cell map names (D10) | |
 | 町の勇士 | Town Hero | | | Town Warrior |
 | 親衛隊 | Royal Guard | | Primera's fan bodyguards | Guard Squad |
 | アシュラ王 | King Ashura | | | |
 | 銀竜 | Ginryu | | Kurogane's sword | |
 | 秘術の鏡 | Mirror of Sorcery | | | |
-| 食べ物市場 | Food Market | | | |
+| 食べ物市場 | Food Market / Food Mart | | "Food Mart" in 10-cell map names (D10) | |
 | ダブルアタック | Double Attack | | | |
 | 対価 | price | | what the Witch takes for a wish | payment, cost |
 | 羽根 | feather | | Sakura's memory feathers | plume |
@@ -147,5 +147,5 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | アイコ | Draw | | rock-paper-scissors tie | |
 
 ## Decisions from earlier batches
-- b001-b003: short forms for 12-cell map names, 16-cell card names and 14-cell Wireless card names (D10).
-- b002: 綿主の城 map name -> "Ryanban Cstl" (flagged abbreviation, D10).
+- b001-b003: short forms for 10-cell map names (revised from 12 in Phase 8 QA), 16-cell card names and 14-cell Wireless card names (D10).
+- b002: 綿主の城 map name -> "Ryanban's" (replaced flagged abbreviation "Ryanban Cstl" in Phase 8 QA, D10).
