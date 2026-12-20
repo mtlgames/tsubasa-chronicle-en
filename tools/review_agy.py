@@ -29,7 +29,9 @@ def main(argv):
     before = tracked_state()
     ask = (f"You are a read-only reviewer: never create, edit or delete files and run no commands that change "
            f"anything. Read the file {Path(a.prompt).as_posix()} and follow it. Reply with only the report.")
-    r = subprocess.run(["agy", "-p", ask, "--model", a.model], cwd=ROOT, capture_output=True, text=True,
+    # headless agy auto-denies shell use (it reads long files with commands): allow commands, inside its sandbox
+    allow = '{"permissions":{"allow":["command(*)"]}}'
+    r = subprocess.run(["agy", "-p", ask, "--model", a.model, "--sandbox", "--settings", allow], cwd=ROOT, capture_output=True, text=True,
                        encoding="utf-8", errors="replace")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(r.stdout, encoding="utf-8")

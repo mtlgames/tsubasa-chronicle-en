@@ -1222,7 +1222,7 @@
     "main:5882"
    ],
    "jp": "おう{end}",
-   "en": "Yo.{end}",
+   "en": "Mornin'.{end}",
    "status": "done"
   },
   {
@@ -20750,7 +20750,7 @@
     "main:1503"
    ],
    "jp": "おもしれぇ{end}",
-   "en": "Interesting.{end}",
+   "en": "Heh, interesting.{end}",
    "status": "done"
   },
   {
@@ -21348,7 +21348,7 @@
     "main:3897"
    ],
    "jp": "{wait:0300}ひゅー{end}",
-   "en": "{wait:0300}Fwoosh{end}",
+   "en": "{wait:0300}Fweet~{end}",
    "status": "done"
   },
   {
@@ -21543,7 +21543,7 @@
     "main:3501"
    ],
    "jp": "{wait:0600}ほざけ{end}",
-   "en": "{wait:0600}Run your mouth.{end}",
+   "en": "{wait:0600}Talk all you want.{end}",
    "status": "done"
   },
   {
@@ -21595,7 +21595,7 @@
     "main:3549"
    ],
    "jp": "{wait:0600}ほざけ{end}",
-   "en": "{wait:0600}Run your mouth.{end}",
+   "en": "{wait:0600}Talk all you want.{end}",
    "status": "done"
   },
   {
@@ -21621,7 +21621,7 @@
     "main:1333"
    ],
    "jp": "おもしれぇ{end}",
-   "en": "Interesting.{end}",
+   "en": "Heh, interesting.{end}",
    "status": "done"
   },
   {
@@ -24507,7 +24507,7 @@
     "main:5635"
    ],
    "jp": "てめえがやれ{end}",
-   "en": "You do it.{end}",
+   "en": "Do it yourself.{end}",
    "status": "done"
   },
   {
@@ -25261,7 +25261,7 @@
     "main:1713"
    ],
    "jp": "お腹ですか…{end}",
-   "en": "Hungry...{end}",
+   "en": "Are you hungry...?{end}",
    "status": "done"
   },
   {
@@ -26184,7 +26184,7 @@
     "main:4782"
    ],
    "jp": "解けない謎…{end}",
-   "en": "A riddle we can't solve...{end}",
+   "en": "An unsolved mystery...{end}",
    "status": "done"
   },
   {
@@ -26457,7 +26457,7 @@
     "main:771"
    ],
    "jp": "は{eff_on}い！{eff_off}{wait:0600}{end}",
-   "en": "I wi{eff_on}ll!{eff_off}{wait:0600}{end}",
+   "en": "Ye{eff_on}s!{eff_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -26574,7 +26574,7 @@
     "main:1870"
    ],
    "jp": "てなる夢見た！{end}",
-   "en": "It went like that in a dream!{end}",
+   "en": "Mokona dreamed that happened!{end}",
    "status": "done"
   },
   {
@@ -26639,7 +26639,7 @@
     "main:693"
    ],
    "jp": "は{eff_on}い！{eff_off}{wait:0600}{end}",
-   "en": "I wi{eff_on}ll!{eff_off}{wait:0600}{end}",
+   "en": "Ye{eff_on}s!{eff_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -31085,7 +31085,7 @@
     "main:4921"
    ],
    "jp": "お兄ちゃんすごい！{end}",
-   "en": "Wow, big bro, you're amazing!{end}",
+   "en": "Wow, mister, you're amazing!{end}",
    "status": "done"
   },
   {
@@ -31410,7 +31410,7 @@
     "main:6032"
    ],
    "jp": "って言われてもねぇ{end}",
-   "en": "Easy for you to say~{end}",
+   "en": "Well, what can we say~{end}",
    "status": "done"
   },
   {
@@ -31501,7 +31501,7 @@
     "main:1455"
    ],
    "jp": "あれは夢で見た……{end}",
-   "en": "That's what I saw in my dream{nl}...{end}",
+   "en": "That's what I saw{nl}in my dream...{end}",
    "status": "done"
   },
   {
@@ -31943,7 +31943,7 @@
     "main:1285"
    ],
    "jp": "あれは夢で見た……{end}",
-   "en": "That's what I saw in my dream{nl}...{end}",
+   "en": "That's what I saw{nl}in my dream...{end}",
    "status": "done"
   },
   {
@@ -36311,7 +36311,7 @@
     "main:5092"
    ],
    "jp": "昨日は平気だったのにー{end}",
-   "en": "It was fine yesterday~{end}",
+   "en": "You were fine yesterday~{end}",
    "status": "done"
   },
   {
@@ -36415,7 +36415,7 @@
     "main:5165"
    ],
    "jp": "昨日は平気だったのにー{end}",
-   "en": "It was fine yesterday~{end}",
+   "en": "You were fine yesterday~{end}",
    "status": "done"
   },
   {
@@ -37416,7 +37416,7 @@
     "main:4272"
    ],
    "jp": "…{speed:1400}{wait:0300}溶けた！{wait:0600}{end}",
-   "en": "...{speed:1400}{wait:0300}It melted!{wait:0600}{end}",
+   "en": "...{speed:1400}{wait:0300}It dissolved!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -37559,7 +37559,7 @@
     "main:4359"
    ],
    "jp": "…{speed:1400}{wait:0300}溶けた！{wait:0600}{end}",
-   "en": "...{speed:1400}{wait:0300}It melted!{wait:0600}{end}",
+   "en": "...{speed:1400}{wait:0300}It dissolved!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -40692,7 +40692,7 @@
     "main:5711"
    ],
    "jp": "{modeA_on}とっつかまえろ！{modeA_off}{wait:0600}{end}",
-   "en": "{modeA_on}Grab her!{modeA_off}{wait:0600}{end}",
+   "en": "{modeA_on}Grab them!{modeA_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -40770,7 +40770,7 @@
     "main:5736"
    ],
    "jp": "{modeA_on}とっつかまえろ！{modeA_off}{wait:0600}{end}",
-   "en": "{modeA_on}Grab her!{modeA_off}{wait:0600}{end}",
+   "en": "{modeA_on}Grab them!{modeA_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -42018,7 +42018,7 @@
     "main:3898"
    ],
    "jp": "その手があった{eff_on}か！{eff_off}{wait:0600}{end}",
-   "en": "So that's the tric{eff_on}k!{eff_off}{wait:0600}{end}",
+   "en": "Why didn't I think of tha{eff_on}t!{eff_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -42941,7 +42941,7 @@
     "main:5641"
    ],
    "jp": "{wait:0300}{modeA_on}それを早く言えッ！{modeA_off}{end}",
-   "en": "{wait:0300}{modeA_on}Say that sooner!{modeA_off}{end}",
+   "en": "{wait:0300}{modeA_on}Why didn't you say so{nl}sooner!{modeA_off}{end}",
    "status": "done"
   },
   {
@@ -43747,7 +43747,7 @@
     "main:4916"
    ],
    "jp": "{wait:0600}お兄ちゃんと遊んでたの…{end}",
-   "en": "{wait:0600}I was playing with big bro...{end}",
+   "en": "{wait:0600}I was playing with him...{end}",
    "status": "done"
   },
   {
@@ -43994,7 +43994,7 @@
     "main:4925"
    ],
    "jp": "{wait:0600}お兄ちゃんと遊んでたの…{end}",
-   "en": "{wait:0600}I was playing with big bro...{end}",
+   "en": "{wait:0600}I was playing with him...{end}",
    "status": "done"
   },
   {
@@ -44137,7 +44137,7 @@
     "main:5208"
    ],
    "jp": "歓迎されてないみたいだしねー{end}",
-   "en": "We're not welcome here either~{end}",
+   "en": "Looks like we're not welcome~{end}",
    "status": "done"
   },
   {
@@ -44657,7 +44657,7 @@
     "main:1273"
    ],
    "jp": "数日前から、この橋をかけて…{end}",
-   "en": "For a few days now, over this{nl}bridge...{end}",
+   "en": "For a few days now,{nl}with this bridge at stake...{end}",
    "status": "done"
   },
   {
@@ -44787,7 +44787,7 @@
     "main:1443"
    ],
    "jp": "数日前から、この橋をかけて…{end}",
-   "en": "For a few days now, over this{nl}bridge...{end}",
+   "en": "For a few days now,{nl}with this bridge at stake...{end}",
    "status": "done"
   },
   {
@@ -44969,7 +44969,7 @@
     "main:1682"
    ],
    "jp": "{fx_on:6400}阪神城■◎行✕✕▲！？{fx_off}{end}",
-   "en": "{fx_on:6400}Hanshin C#@%le &*go!?{fx_off}{end}",
+   "en": "{fx_on:6400}Hanshin Castle #@%go*&!?{fx_off}{end}",
    "status": "done"
   },
   {
@@ -45346,7 +45346,7 @@
     "main:5670"
    ],
    "jp": "森をこすって探してみましょう{end}",
-   "en": "Let's rub the forest and look.{end}",
+   "en": "Let's rub the forest to{nl}search for it.{end}",
    "status": "done"
   },
   {
@@ -47686,7 +47686,7 @@
     "main:1899"
    ],
    "jp": "そっちもな、{speed:1400}{color:0400}黒いの{color:0700}{end}",
-   "en": "You too, {speed:1400}{color:0400}Blackie{color:0700}!{end}",
+   "en": "You too, {speed:1400}{color:0400}Black One{color:0700}!{end}",
    "status": "done"
   },
   {
@@ -47712,7 +47712,7 @@
     "main:5606"
    ],
    "jp": "流れが早くて渡れそうにないな…{end}",
-   "en": "The current's too strong...{end}",
+   "en": "The current's too fast to{nl}cross...{end}",
    "status": "done"
   },
   {
@@ -47868,7 +47868,7 @@
     "main:5657"
    ],
    "jp": "{color:0500}水門{color:0700}に隠し物してたの！{end}",
-   "en": "Something's in the {color:0500}floodgate{color:0700}!{end}",
+   "en": "They hid something at the{nl}{color:0500}floodgate{color:0700}!{end}",
    "status": "done"
   },
   {
@@ -47985,7 +47985,7 @@
     "main:4558"
    ],
    "jp": "{speed:0A00}みんな秘術で操られてたんだ{end}",
-   "en": "{speed:0A00}we were all under sorcery.{end}",
+   "en": "{speed:0A00}we were all controlled{nl}by sorcery.{end}",
    "status": "done"
   },
   {
@@ -48232,7 +48232,7 @@
     "main:4692"
    ],
    "jp": "{speed:0A00}みんな秘術で操られてたんだ{end}",
-   "en": "{speed:0A00}we were all under sorcery.{end}",
+   "en": "{speed:0A00}we were all controlled{nl}by sorcery.{end}",
    "status": "done"
   },
   {
@@ -48934,7 +48934,7 @@
     "main:426"
    ],
    "jp": "王にぜひ見ていただきたいそうです{end}",
-   "en": "They'd very much like the king{nl}to see it.{end}",
+   "en": "They'd very much like you{nl}to see it, Your Majesty.{end}",
    "status": "done"
   },
   {
@@ -49012,7 +49012,7 @@
     "main:531"
    ],
    "jp": "王にぜひ見ていただきたいそうです{end}",
-   "en": "They'd very much like the king{nl}to see it.{end}",
+   "en": "They'd very much like you{nl}to see it, Your Majesty.{end}",
    "status": "done"
   },
   {
@@ -49831,7 +49831,7 @@
     "main:1646"
    ],
    "jp": "{wait:0600}{fx_on:6400}阪神城■◎行✕✕▲！？{fx_off}{end}",
-   "en": "{wait:0600}{fx_on:6400}Hanshin C#@%le &*go!?{fx_off}{end}",
+   "en": "{wait:0600}{fx_on:6400}Hanshin Castle #@%go*&!?{fx_off}{end}",
    "status": "done"
   },
   {
@@ -50234,7 +50234,7 @@
     "main:2003"
    ],
    "jp": "{wait:0600}{fx_on:6400}阪神城■◎行✕✕▲！？{fx_off}{end}",
-   "en": "{wait:0600}{fx_on:6400}Hanshin C#@%le &*go!?{fx_off}{end}",
+   "en": "{wait:0600}{fx_on:6400}Hanshin Castle #@%go*&!?{fx_off}{end}",
    "status": "done"
   },
   {
@@ -53796,7 +53796,7 @@
     "main:1679"
    ],
    "jp": "{fx_on:C800}今◎△✕鳥■◎何飛◆◎連✕✕？{fx_off}{end}",
-   "en": "{fx_on:C800}N#w %bird& wh@t fl*%n?{fx_off}{end}",
+   "en": "{fx_on:C800}Now#% bird@ what$ fly&take*?{fx_off}{end}",
    "status": "done"
   },
   {
@@ -53861,7 +53861,7 @@
     "main:1746"
    ],
    "jp": "いましたか？{nl}{speed:1400}{color:0400}黒鋼さん{color:0700}…{end}",
-   "en": "Is he here?{nl}{speed:1400}{color:0400}Kurogane-san{color:0700}...{end}",
+   "en": "Was he there?{nl}{speed:1400}{color:0400}Kurogane-san{color:0700}...{end}",
    "status": "done"
   },
   {
@@ -55005,7 +55005,7 @@
     "main:3589"
    ],
    "jp": "{wait:0700}{fx_on:3C00}{modeB_on}あ〜〜〜〜〜〜{modeB_off}{fx_off}{speed:3C00}ん{wait:0600}{end}",
-   "en": "{wait:0700}{fx_on:3C00}{modeB_on}Aaaaaaa{modeB_off}{fx_off}{speed:3C00}m{wait:0600}{end}",
+   "en": "{wait:0700}{fx_on:3C00}{modeB_on}Aaaaaaa{modeB_off}{fx_off}{speed:3C00}h~{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -55018,7 +55018,7 @@
     "main:3591"
    ],
    "jp": "{wait:0700}{fx_on:3C00}{modeB_on}あ〜〜〜〜〜〜{modeB_off}{fx_off}{speed:3C00}ん{wait:0600}{end}",
-   "en": "{wait:0700}{fx_on:3C00}{modeB_on}Aaaaaaa{modeB_off}{fx_off}{speed:3C00}m{wait:0600}{end}",
+   "en": "{wait:0700}{fx_on:3C00}{modeB_on}Aaaaaaa{modeB_off}{fx_off}{speed:3C00}h~{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -55109,7 +55109,7 @@
     "main:419"
    ],
    "jp": "{wait:0600}よ{eff_on}し、{eff_off}{speed:1400}じゃ軽く遊んでやるか{end}",
-   "en": "{wait:0600}Al{eff_on}right,{eff_off}{speed:1400} I'll go easy on you.{end}",
+   "en": "{wait:0600}All{eff_on} right,{eff_off}{speed:1400} I'll play a{nl}quick round with you.{end}",
    "status": "done"
   },
   {
@@ -55174,7 +55174,7 @@
     "main:524"
    ],
    "jp": "{wait:0600}よ{eff_on}し、{eff_off}{speed:1400}じゃ軽く遊んでやるか{end}",
-   "en": "{wait:0600}Al{eff_on}right,{eff_off}{speed:1400} I'll go easy on you.{end}",
+   "en": "{wait:0600}All{eff_on} right,{eff_off}{speed:1400} I'll play a{nl}quick round with you.{end}",
    "status": "done"
   },
   {
@@ -55759,7 +55759,7 @@
     "main:4279"
    ],
    "jp": "この池もこの珠と{nl}同じもので出来ている{end}",
-   "en": "This pond is made of the{nl}same stuff as this orb.{end}",
+   "en": "This pond is made of the{nl}same substance as this orb.{end}",
    "status": "done"
   },
   {
@@ -55889,7 +55889,7 @@
     "main:4366"
    ],
    "jp": "この池もこの珠と{nl}同じもので出来ている{end}",
-   "en": "This pond is made of the{nl}same stuff as this orb.{end}",
+   "en": "This pond is made of the{nl}same substance as this orb.{end}",
    "status": "done"
   },
   {
@@ -57527,7 +57527,7 @@
     "main:4082"
    ],
    "jp": "家に帰って{color:0400}次元の魔女{color:0700}と取引しよう{end}",
-   "en": "Let's go home and deal with{nl}the {color:0400}Dimension Witch{color:0700}.{end}",
+   "en": "Let's go home and make a deal{nl}with the {color:0400}Dimension Witch{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -58554,7 +58554,7 @@
     "main:4905"
    ],
    "jp": "{modeA_on}うん！{modeA_off}{nl}{speed:1400}おにいちゃんもあそぼうよ！{end}",
-   "en": "{modeA_on}Yeah!{modeA_off}{nl}{speed:1400}Play with me too, big bro!{end}",
+   "en": "{modeA_on}Yeah!{modeA_off}{nl}{speed:1400}Play with me too, mister!{end}",
    "status": "done"
   },
   {
@@ -59659,7 +59659,7 @@
     "main:1898"
    ],
    "jp": "{wait:0500}しっかりしろ{eff_on}よ、{eff_off}{speed:1400}{color:0400}白いの{color:0700}{end}",
-   "en": "{wait:0500}Get it together{eff_on},{eff_off} {speed:1400}{color:0400}Whitey{color:0700}.{end}",
+   "en": "{wait:0500}Get it together{eff_on},{eff_off} {speed:1400}{color:0400}White One{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -60621,7 +60621,7 @@
     "main:5220"
    ],
    "jp": "あのあたりはずっと{nl}放置されたままのはずだよ{end}",
-   "en": "That area should've been left{nl}untouched all this time.{end}",
+   "en": "That area must have been left{nl}untouched all this time.{end}",
    "status": "done"
   },
   {
@@ -61024,7 +61024,7 @@
     "main:1559"
    ],
    "jp": "{color:0400}小狼くん{color:0700}か…{nl}{speed:1400}かっこよかったなぁ{end}",
-   "en": "{color:0400}Syaoran-kun{color:0700}, huh...{nl}{speed:1400}Ya looked real cool out there.{end}",
+   "en": "{color:0400}Syaoran-kun{color:0700}, huh...{nl}{speed:1400}He was so cool...{end}",
    "status": "done"
   },
   {
@@ -61180,7 +61180,7 @@
     "main:1900"
    ],
    "jp": "{wait:0300}{modeA_on}{color:0400}黒いの{color:0700}って{speed:1400}いうな{eff_on}ッ！{eff_off}{modeA_off}{end}",
-   "en": "{wait:0300}{modeA_on}Don't call me {color:0400}Blackie{color:0700}{speed:1400}{eff_on}!{eff_off}{modeA_off}{end}",
+   "en": "{wait:0300}{modeA_on}Don't call me {color:0400}Black One{color:0700}{speed:1400}{eff_on}!{eff_off}{modeA_off}{end}",
    "status": "done"
   },
   {
@@ -61518,7 +61518,7 @@
     "main:4807"
    ],
    "jp": "だから{nl}{wait:0300}{speed:1400}{modeA_on}知らねぇって言ってんだろ！{modeA_off}{end}",
-   "en": "I told you,{nl}{wait:0300}{speed:1400}{modeA_on}I said I dunno, dammit!{modeA_off}{end}",
+   "en": "Like I said,{nl}{wait:0300}{speed:1400}{modeA_on}I don't know, dammit!{modeA_off}{end}",
    "status": "done"
   },
   {
@@ -61596,7 +61596,7 @@
     "main:2925"
    ],
    "jp": "{wait:0600}楽しそうじゃねえか{nl}{speed:1400}{color:0400}白いほう{color:0700}は{end}",
-   "en": "{wait:0600}Sure looks like it's havin'{nl}fun,{speed:1400}the {color:0400}white one{color:0700}.{end}",
+   "en": "{wait:0600}Sure looks like it's havin'{nl}fun, {speed:1400}the {color:0400}white one{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -61635,7 +61635,7 @@
     "main:2940"
    ],
    "jp": "{wait:0600}楽しそうじゃねえか{nl}{speed:1400}{color:0400}白いほう{color:0700}は{end}",
-   "en": "{wait:0600}Sure looks like it's havin'{nl}fun,{speed:1400}the {color:0400}white one{color:0700}.{end}",
+   "en": "{wait:0600}Sure looks like it's havin'{nl}fun, {speed:1400}the {color:0400}white one{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -62168,7 +62168,7 @@
     "main:1313"
    ],
    "jp": "{speed:1400}あの人…{nl}{speed:1400}どうしてあんな危険なことを？{end}",
-   "en": "{speed:1400}That boy...{nl}{speed:1400}why do something so dangerous?{end}",
+   "en": "{speed:1400}That guy...{nl}{speed:1400}why do something so dangerous?{end}",
    "status": "done"
   },
   {
@@ -62285,7 +62285,7 @@
     "main:1483"
    ],
    "jp": "{speed:1400}あの人…{nl}{speed:1400}どうしてあんな危険なことを？{end}",
-   "en": "{speed:1400}That boy...{nl}{speed:1400}why do something so dangerous?{end}",
+   "en": "{speed:1400}That guy...{nl}{speed:1400}why do something so dangerous?{end}",
    "status": "done"
   },
   {
@@ -62441,7 +62441,7 @@
     "main:1638"
    ],
    "jp": "お昼代が入っとるさかい{nl}{speed:1400}三人で仲良う食べや{end}",
-   "en": "There's lunch money in there,{nl}{speed:1400}so you three play nice.{end}",
+   "en": "There's lunch money in there,{nl}{speed:1400}so go eat nice together.{end}",
    "status": "done"
   },
   {
@@ -63078,7 +63078,7 @@
     "main:4797"
    ],
    "jp": "{wait:0600}{modeA_on}モコナ・モドキ・も・ドッキ{speed:0300}ドキ{modeA_off}{nl}{pause:1400}{end}",
-   "en": "{wait:0600}{modeA_on}Mokona-mo-dokki{speed:0300}-doki!{modeA_off}{nl}{pause:1400}{end}",
+   "en": "{wait:0600}{modeA_on}Mokona Modoki's okey-{speed:0300}dokey!{modeA_off}{nl}{pause:1400}{end}",
    "status": "done"
   },
   {
@@ -63221,7 +63221,7 @@
     "main:3103"
    ],
    "jp": "{wait:0600}{modeA_on}モコナ・モドキ・も・ドッキ{speed:0300}ドキ{modeA_off}{nl}{pause:1400}{end}",
-   "en": "{wait:0600}{modeA_on}Mokona-mo-dokki{speed:0300}-doki!{modeA_off}{nl}{pause:1400}{end}",
+   "en": "{wait:0600}{modeA_on}Mokona Modoki's okey-{speed:0300}dokey!{modeA_off}{nl}{pause:1400}{end}",
    "status": "done"
   },
   {
@@ -63975,7 +63975,7 @@
     "main:1140"
    ],
    "jp": "{wait:0600}{modeA_on}モコナ・モドキ・も・ドッキ{speed:0300}ドキ{modeA_off}{nl}{pause:1400}{end}",
-   "en": "{wait:0600}{modeA_on}Mokona-mo-dokki{speed:0300}-doki!{modeA_off}{nl}{pause:1400}{end}",
+   "en": "{wait:0600}{modeA_on}Mokona Modoki's okey-{speed:0300}dokey!{modeA_off}{nl}{pause:1400}{end}",
    "status": "done"
   },
   {
@@ -64144,7 +64144,7 @@
     "main:5496"
    ],
    "jp": "…そうだよな{nl}{page}それだと別におかしい事はないよな{end}",
-   "en": "...Yeah, right.{nl}{page}Nothin' strange about that.{end}",
+   "en": "...That's true.{nl}{page}There's nothing strange{nl}about that.{end}",
    "status": "done"
   },
   {
@@ -64170,7 +64170,7 @@
     "main:5503"
    ],
    "jp": "…そうだよな{nl}{page}それだと別におかしい事はないよな{end}",
-   "en": "...Yeah, right.{nl}{page}Nothin' strange about that.{end}",
+   "en": "...That's true.{nl}{page}There's nothing strange{nl}about that.{end}",
    "status": "done"
   },
   {
@@ -64404,7 +64404,7 @@
     "main:1774"
    ],
    "jp": "{wait:0600}{modeA_on}モコナ・モドキ・も・ドッキ{speed:0300}ドキ{modeA_off}{nl}{pause:1400}{end}",
-   "en": "{wait:0600}{modeA_on}Mokona-mo-dokki{speed:0300}-doki!{modeA_off}{nl}{pause:1400}{end}",
+   "en": "{wait:0600}{modeA_on}Mokona Modoki's okey-{speed:0300}dokey!{modeA_off}{nl}{pause:1400}{end}",
    "status": "done"
   },
   {
@@ -64833,7 +64833,7 @@
     "main:4781"
    ],
    "jp": "事件は解決したけれど{nl}解けない謎が残ったからねー{end}",
-   "en": "The case is closed, but{nl}there's an unsolvable riddle~{end}",
+   "en": "The case is closed, but an{nl}unsolved mystery remains~{end}",
    "status": "done"
   },
   {
@@ -65522,7 +65522,7 @@
     "main:930"
    ],
    "jp": "昔からよくいいます{nl}{speed:1400}悪い子には旅をさせよ{speed:1E00}と{end}",
-   "en": "As the old saying goes:{nl}{speed:1400}'Send bad kids on a journey.'{speed:1E00}{end}",
+   "en": "As the old saying goes:{nl}{page}{speed:1400}\"Send a naughty child{nl}on a journey.\"{speed:1E00}{end}",
    "status": "done"
   },
   {
@@ -65561,7 +65561,7 @@
     "main:971"
    ],
    "jp": "昔からよくいいます{nl}{speed:1400}悪い子には旅をさせよ{speed:1E00}と{end}",
-   "en": "As the old saying goes:{nl}{speed:1400}'Send bad kids on a journey.'{speed:1E00}{end}",
+   "en": "As the old saying goes:{nl}{page}{speed:1400}\"Send a naughty child{nl}on a journey.\"{speed:1E00}{end}",
    "status": "done"
   },
   {
@@ -66419,7 +66419,7 @@
     "main:5964"
    ],
    "jp": "必ず見つけ出します{nl}{speed:1400}子どもたちとおれの大事な人も{end}",
-   "en": "I will find them.{nl}{speed:1400}The children, and her too.{end}",
+   "en": "I will find them.{nl}{speed:1400}The children, and the one{nl}{page}precious to me.{end}",
    "status": "done"
   },
   {
@@ -66432,7 +66432,7 @@
     "main:3413"
    ],
    "jp": "まさかヤツら{nl}{speed:1400}{color:0400}密偵衆{color:0700}じゃねえだろうな……{end}",
-   "en": "Surely they aren't{nl}{speed:1400}{color:0400}Spies{color:0700}, are they...{end}",
+   "en": "Wait... They ain't{nl}{speed:1400}{color:0400}Spies{color:0700}, are they...?{end}",
    "status": "done"
   },
   {
@@ -66913,7 +66913,7 @@
     "main:5456"
    ],
    "jp": "{color:0400}モコナ{color:0700}も幽霊を見たり感じたりは{nl}できないの？{end}",
-   "en": "Can't {color:0400}Mokona{color:0700} see or sense{nl}ghosts too?{end}",
+   "en": "Can't you see or sense{nl}ghosts either, {color:0400}Mokona{color:0700}?{end}",
    "status": "done"
   },
   {
@@ -67056,7 +67056,7 @@
     "main:4230"
    ],
    "jp": "あーあ、{wait:0400}ったく{wait:0600}{nl}{speed:1400}あれだけ歩いてムダ足かよ{end}",
-   "en": "Aw, {wait:0400}geez.{wait:0600}{nl}{speed:1400}All that walking for nothing?{end}",
+   "en": "Tch, {wait:0400}damn it.{wait:0600}{nl}{speed:1400}All that walking for nothing?{end}",
    "status": "done"
   },
   {
@@ -67316,7 +67316,7 @@
     "main:5767"
    ],
    "jp": "書物や歴史が真実のみを{nl}語っているとは限りませんから{end}",
-   "en": "books and histories don't{nl}always tell only the truth.{end}",
+   "en": "Books and histories don't{nl}always tell only the truth.{end}",
    "status": "done"
   },
   {
@@ -68993,7 +68993,7 @@
     "main:633"
    ],
    "jp": "{color:0500}遺跡{color:0700}の地下で見たこともない{nl}被害が発見されたんだ{end}",
-   "en": "Down beneath the {color:0500}ruins{color:0700}, we{nl}found damage like none before.{end}",
+   "en": "Beneath the {color:0500}ruins{color:0700}, we found{nl}an emblem never seen before.{end}",
    "status": "done"
   },
   {
@@ -69058,7 +69058,7 @@
     "main:712"
    ],
    "jp": "{color:0500}遺跡{color:0700}の地下で見たこともない{nl}被害が発見されたんだ{end}",
-   "en": "Down beneath the {color:0500}ruins{color:0700}, we{nl}found damage like none before.{end}",
+   "en": "Beneath the {color:0500}ruins{color:0700}, we found{nl}an emblem never seen before.{end}",
    "status": "done"
   },
   {
@@ -69279,7 +69279,7 @@
     "main:1700"
    ],
    "jp": "例のガキやら{color:0400}黒いの{color:0700}やらは{nl}こっちの言いなりっスよ{end}",
-   "en": "that brat and the {color:0400}black one{color:0700}{nl}gotta do whatever we say!{end}",
+   "en": "that brat and the {color:0400}guy in black{color:0700}{nl}gotta do whatever we say!{end}",
    "status": "done"
   },
   {
@@ -69630,7 +69630,7 @@
     "main:4631"
    ],
    "jp": "{wait:0700}{color:0200}羽根{color:0700}、{speed:1400}またひとつ{nl}{speed:1400}…取りもどせた{wait:0600}{end}",
-   "en": "{wait:0700}Another {color:0200}feather{color:0700}, {speed:1400}at last{nl}{speed:1400}...recovered.{wait:0600}{end}",
+   "en": "{wait:0700}Another {color:0200}feather{color:0700}... {speed:1400}one more{nl}{speed:1400}...recovered.{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -69708,7 +69708,7 @@
     "main:4765"
    ],
    "jp": "{wait:0700}{color:0200}羽根{color:0700}、{speed:1400}またひとつ{nl}{speed:1400}…取りもどせた{wait:0600}{end}",
-   "en": "{wait:0700}Another {color:0200}feather{color:0700}, {speed:1400}at last{nl}{speed:1400}...recovered.{wait:0600}{end}",
+   "en": "{wait:0700}Another {color:0200}feather{color:0700}... {speed:1400}one more{nl}{speed:1400}...recovered.{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -69877,7 +69877,7 @@
     "main:5038"
    ],
    "jp": "な〜んて、{speed:1400}悪者の決めゼリフ{nl}言われたらお手上げでしょー{end}",
-   "en": "...or so the bad guy says~{nl}{speed:1400}Then we'd be stuck, right?{end}",
+   "en": "...If he pulls a classic{nl}{speed:1400}villain line like that,{nl}{page}we'd be stuck, right~?{end}",
    "status": "done"
   },
   {
@@ -69903,7 +69903,7 @@
     "main:5111"
    ],
    "jp": "な〜んて、{speed:1400}悪者の決めゼリフ{nl}言われたらお手上げでしょー{end}",
-   "en": "...or so the bad guy says~{nl}{speed:1400}Then we'd be stuck, right?{end}",
+   "en": "...If he pulls a classic{nl}{speed:1400}villain line like that,{nl}{page}we'd be stuck, right~?{end}",
    "status": "done"
   },
   {
@@ -70592,7 +70592,7 @@
     "main:5720"
    ],
    "jp": "子どもたちがなぜ{nl}{speed:1400}そして、どこへ消えたのか{nl}{page}それに…{end}",
-   "en": "For why the children{nl}{speed:1400}vanished, and where to.{nl}{page}And...{end}",
+   "en": "For the reason the children{nl}{speed:1400}vanished, and where they are.{nl}{page}And...{end}",
    "status": "done"
   },
   {
@@ -70631,7 +70631,7 @@
     "main:5745"
    ],
    "jp": "子どもたちがなぜ{nl}{speed:1400}そして、どこへ消えたのか{nl}{page}それに…{end}",
-   "en": "For why the children{nl}{speed:1400}vanished, and where to.{nl}{page}And...{end}",
+   "en": "For the reason the children{nl}{speed:1400}vanished, and where they are.{nl}{page}And...{end}",
    "status": "done"
   },
   {
@@ -71073,7 +71073,7 @@
     "main:3773"
    ],
    "jp": "ったく、{speed:0A00}好きなんだから{nl}{speed:1E00}やってみなよ、{color:0400}サクラ{color:0700}{end}",
-   "en": "Geez,{speed:0A00} you're dying to, huh?{nl}{speed:1E00}Go on, {color:0400}Sakura{color:0700}.{end}",
+   "en": "Geez,{speed:0A00} he sure loves this.{nl}{speed:1E00}Go on, try it, {color:0400}Sakura{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -71190,7 +71190,7 @@
     "main:1238"
    ],
    "jp": "…で、{speed:1400}{wait:0500}そっちの{color:0400}黒いの{color:0700}は{nl}なんて呼ぼうかー{wait:0600}{end}",
-   "en": "...So,{speed:1400}{wait:0500} what should we call{nl}{color:0400}Blackie{color:0700} over there~?{wait:0600}{end}",
+   "en": "...So,{speed:1400}{wait:0500} what should we call{nl}{color:0400}Mr. Black{color:0700} over there~?{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -71281,7 +71281,7 @@
     "main:1408"
    ],
    "jp": "…で、{speed:1400}{wait:0500}そっちの{color:0400}黒いの{color:0700}は{nl}なんて呼ぼうかー{wait:0600}{end}",
-   "en": "...So,{speed:1400}{wait:0500} what should we call{nl}{color:0400}Blackie{color:0700} over there~?{wait:0600}{end}",
+   "en": "...So,{speed:1400}{wait:0500} what should we call{nl}{color:0400}Mr. Black{color:0700} over there~?{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -72074,7 +72074,7 @@
     "main:833"
    ],
    "jp": "捕まったら{nl}お城に連れもどされちゃう{speed:1E00}{wait:0600}{nl}{page}どうしよう……{end}",
-   "en": "If they catch me, they'll{nl}take me back to the castle{speed:1E00}{wait:0600}{nl}{page}What should I do......{end}",
+   "en": "If they catch me, they'll{nl}take me back to the castle.{speed:1E00}{wait:0600}{nl}{page}What should I do......{end}",
    "status": "done"
   },
   {
@@ -72087,7 +72087,7 @@
     "main:892"
    ],
    "jp": "捕まったら{nl}お城に連れもどされちゃう{speed:1E00}{wait:0600}{nl}{page}どうしよう……{end}",
-   "en": "If they catch me, they'll{nl}take me back to the castle{speed:1E00}{wait:0600}{nl}{page}What should I do......{end}",
+   "en": "If they catch me, they'll{nl}take me back to the castle.{speed:1E00}{wait:0600}{nl}{page}What should I do......{end}",
    "status": "done"
   },
   {
@@ -72763,7 +72763,7 @@
     "main:5231"
    ],
    "jp": "{wait:0600}子どもたちを見つけるための{nl}手がかりがあるかもしれないんです{end}",
-   "en": "{wait:0600}It might hold clues to{nl}finding the children.{end}",
+   "en": "{wait:0600}There might be clues there{nl}to finding the children.{end}",
    "status": "done"
   },
   {
@@ -72893,7 +72893,7 @@
     "main:3858"
    ],
    "jp": "{wait:0300}{color:0500}食べ物市場{color:0700}のほう{eff_on}だ！{eff_off}{nl}{speed:1400}行ってみる{eff_on}ぞ！{eff_off}{wait:0600}{end}",
-   "en": "{wait:0300}It's the {color:0500}Food Market{color:0700}{eff_on}!{eff_off}{nl}{speed:1400}Let's g{eff_on}o!{eff_off}{wait:0600}{end}",
+   "en": "{wait:0300}Over by the {color:0500}Food Market{color:0700}{eff_on}!{eff_off}{nl}{speed:1400}Let's g{eff_on}o!{eff_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -73660,7 +73660,7 @@
     "main:4308"
    ],
    "jp": "撮りつぶされるか溶かされるか…{nl}{speed:1400}どっちにしてもオダブツだろうな{end}",
-   "en": "Crushed or melted...{nl}{speed:1400}either way, we're dead meat.{end}",
+   "en": "Crushed or dissolved...{nl}{speed:1400}either way, we're dead meat.{end}",
    "status": "done"
   },
   {
@@ -73673,7 +73673,7 @@
     "main:4325"
    ],
    "jp": "{modeA_on}く{eff_on}っ！{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}あの{color:0400}キィシム{color:0700}が敗れるとは…！！{wait:0600}{end}",
-   "en": "{modeA_on}Ng{eff_on}h!{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}That {color:0400}Kiishim{color:0700}, beaten...!!{wait:0600}{end}",
+   "en": "{modeA_on}Ng{eff_on}h!{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}Even {color:0400}Kiishim{color:0700}, beaten...!!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -73738,7 +73738,7 @@
     "main:4395"
    ],
    "jp": "撮りつぶされるか溶かされるか…{nl}{speed:1400}どっちにしてもオダブツだろうな{end}",
-   "en": "Crushed or melted...{nl}{speed:1400}either way, we're dead meat.{end}",
+   "en": "Crushed or dissolved...{nl}{speed:1400}either way, we're dead meat.{end}",
    "status": "done"
   },
   {
@@ -73751,7 +73751,7 @@
     "main:4412"
    ],
    "jp": "{modeA_on}く{eff_on}っ！{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}あの{color:0400}キィシム{color:0700}が敗れるとは…！！{wait:0600}{end}",
-   "en": "{modeA_on}Ng{eff_on}h!{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}That {color:0400}Kiishim{color:0700}, beaten...!!{wait:0600}{end}",
+   "en": "{modeA_on}Ng{eff_on}h!{eff_off}{modeA_off}{nl}{speed:1E00}{wait:0400}Even {color:0400}Kiishim{color:0700}, beaten...!!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -74141,7 +74141,7 @@
     "main:340"
    ],
    "jp": "ルールを説明する{eff_on}？{opt_begin:0000}説明して！{opt_end:7805}{nl}{opt_begin:0100}ゲームを始めたい！{opt_end:9507}{eff_off}{end}",
-   "en": "Explain{eff_on}?{opt_begin:0000}Yes, please!{opt_end:7805}{nl}{opt_begin:0100}I want to play!{opt_end:9507}{eff_off}{end}",
+   "en": "Want me to explain the rules{eff_on}?{opt_begin:0000}Yes, please!{opt_end:7805}{nl}{opt_begin:0100}I want to play!{opt_end:9507}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -74258,7 +74258,7 @@
     "main:867"
    ],
    "jp": "もう1度説明する{eff_on}？{opt_begin:0000}説明して！{opt_end:B903}{nl}{opt_begin:0100}ゲームを始めよう！{opt_end:F103}{eff_off}{end}",
-   "en": "Again{eff_on}?{opt_begin:0000}Explain!{opt_end:B903}{nl}{opt_begin:0100}Let's play!{opt_end:F103}{eff_off}{end}",
+   "en": "Explain it again{eff_on}?{opt_begin:0000}Explain!{opt_end:B903}{nl}{opt_begin:0100}Let's play!{opt_end:F103}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -74323,7 +74323,7 @@
     "main:1239"
    ],
    "jp": "{wait:0300}{color:0400}黒いの{color:0700}じゃね{eff_on}ぇ！{eff_off}{nl}{speed:1400}{modeA_on}{color:0400}黒鋼{color:0700}だ{eff_on}ッ！{eff_off}{modeA_off}{wait:0600}{end}",
-   "en": "{wait:0300}I ain't \"{color:0400}Blackie{color:0700}\"{eff_on}!{eff_off}{nl}{speed:1400}{modeA_on}It's {color:0400}Kurogane{color:0700}{eff_on}!{eff_off}{modeA_off}{wait:0600}{end}",
+   "en": "{wait:0300}I ain't \"{color:0400}Mr. Black{color:0700}\"{eff_on}!{eff_off}{nl}{speed:1400}{modeA_on}It's {color:0400}Kurogane{color:0700}{eff_on}!{eff_off}{modeA_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -74349,7 +74349,7 @@
     "main:1409"
    ],
    "jp": "{wait:0300}{color:0400}黒いの{color:0700}じゃね{eff_on}ぇ！{eff_off}{nl}{speed:1400}{modeA_on}{color:0400}黒鋼{color:0700}だ{eff_on}ッ！{eff_off}{modeA_off}{wait:0600}{end}",
-   "en": "{wait:0300}I ain't \"{color:0400}Blackie{color:0700}\"{eff_on}!{eff_off}{nl}{speed:1400}{modeA_on}It's {color:0400}Kurogane{color:0700}{eff_on}!{eff_off}{modeA_off}{wait:0600}{end}",
+   "en": "{wait:0300}I ain't \"{color:0400}Mr. Black{color:0700}\"{eff_on}!{eff_off}{nl}{speed:1400}{modeA_on}It's {color:0400}Kurogane{color:0700}{eff_on}!{eff_off}{modeA_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -74362,7 +74362,7 @@
     "main:5487"
    ],
    "jp": "先生が催眠術をかけた子は{nl}{page}町の自警団の人たちが{nl}守ってくれています{end}",
-   "en": "The children you hypnotized{nl}{page}are being guarded by{nl}the town watch.{end}",
+   "en": "The child you hypnotized{nl}{page}is being guarded by{nl}the town watch.{end}",
    "status": "done"
   },
   {
@@ -74713,7 +74713,7 @@
     "main:3884"
    ],
    "jp": "だ…{speed:1400}{wait:0400}大丈夫だよ{eff_on}な！{eff_off}{nl}{speed:1400}親父様の秘術は無敵だよ{eff_on}な！{eff_off}{wait:0600}{end}",
-   "en": "W-{speed:1400}{wait:0400}we'll be fine, righ{eff_on}t?!{eff_off}{nl}{speed:1400}Father's sorcery wins, righ{eff_on}t?!{eff_off}{wait:0600}{end}",
+   "en": "W-{speed:1400}{wait:0400}we'll be fine, righ{eff_on}t?!{eff_off}{nl}{page}{speed:1400}Father's sorcery is{nl}invincible, righ{eff_on}t?!{eff_off}{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -75064,7 +75064,7 @@
     "main:493"
    ],
    "jp": "{wait:0600}だったら、説明してみろ{eff_on}よ{opt_begin:0000}説明する！{opt_end:5303}{nl}{opt_begin:0100}説明しない！{opt_end:3803}{eff_off}{end}",
-   "en": "{wait:0600}Then explain{eff_on}!{opt_begin:0000}Fine!{opt_end:5303}{nl}{opt_begin:0100}No need!{opt_end:3803}{eff_off}{end}",
+   "en": "{wait:0600}Then explain{eff_on}!{opt_begin:0000}Fine!{opt_end:5303}{nl}{opt_begin:0100}I won't!{opt_end:3803}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -75194,7 +75194,7 @@
     "main:1069"
    ],
    "jp": "目的はちがうけど手段は一緒{nl}{page}要はちがう次元……{nl}{speed:1400}異世界へ行きたいの{end}",
-   "en": "Different goals, same means.{nl}{page}In short, other dimensions...{nl}{speed:1400}You all want other worlds.{end}",
+   "en": "Different goals, same means.{nl}{page}In short, other dimensions...{nl}{speed:1400}You all want to cross worlds.{end}",
    "status": "done"
   },
   {
@@ -75493,7 +75493,7 @@
     "main:3249"
    ],
    "jp": "{wait:0500}だれかれかまわず{nl}チョッカイ出す{eff_on}な！{eff_off}{nl}{page}この{speed:1E00}{modeA_on}バカ息{eff_on}子！{eff_off}{modeA_off}{end}",
-   "en": "{wait:0500}Quit picking fights{nl}with everyone you s{eff_on}ee!{eff_off}{nl}{page}You{speed:1E00} {modeA_on}stupid little br{eff_on}at!{eff_off}{modeA_off}{end}",
+   "en": "{wait:0500}Quit messing with{nl}everyone you s{eff_on}ee!{eff_off}{nl}{page}You{speed:1E00} {modeA_on}idiot daddy's b{eff_on}oy!{eff_off}{modeA_off}{end}",
    "status": "done"
   },
   {
@@ -75506,7 +75506,7 @@
     "main:3313"
    ],
    "jp": "{wait:0500}だれかれかまわず{nl}チョッカイ出す{eff_on}な！{eff_off}{nl}{page}この{speed:1E00}{modeA_on}バカ息{eff_on}子！{eff_off}{modeA_off}{end}",
-   "en": "{wait:0500}Quit picking fights{nl}with everyone you s{eff_on}ee!{eff_off}{nl}{page}You{speed:1E00} {modeA_on}stupid little br{eff_on}at!{eff_off}{modeA_off}{end}",
+   "en": "{wait:0500}Quit messing with{nl}everyone you s{eff_on}ee!{eff_off}{nl}{page}You{speed:1E00} {modeA_on}idiot daddy's b{eff_on}oy!{eff_off}{modeA_off}{end}",
    "status": "done"
   },
   {
@@ -75558,7 +75558,7 @@
     "main:435"
    ],
    "jp": "だから、あのガキも{nl}{modeA_on}{speed:1400}まだ{speed:0F00}まだ{speed:0F00}まだ{speed:0F00}まだ{modeA_off}{speed:1400}忙しい…{speed:1400}と{end}",
-   "en": "So that brat's going to be{nl}{modeA_on}{speed:1400}busy,{speed:0F00} busy,{speed:0F00} busy,{speed:0F00} busy{modeA_off}{speed:1400}...{speed:1400} huh?{end}",
+   "en": "So that brat's going to be{nl}{modeA_on}{speed:1400}busy,{speed:0F00} busy,{speed:0F00} busy,{speed:0F00} busy{modeA_off}{speed:1400}...{speed:1400} heh.{end}",
    "status": "done"
   },
   {
@@ -75597,7 +75597,7 @@
     "main:540"
    ],
    "jp": "だから、あのガキも{nl}{modeA_on}{speed:1400}まだ{speed:0F00}まだ{speed:0F00}まだ{speed:0F00}まだ{modeA_off}{speed:1400}忙しい…{speed:1400}と{end}",
-   "en": "So that brat's going to be{nl}{modeA_on}{speed:1400}busy,{speed:0F00} busy,{speed:0F00} busy,{speed:0F00} busy{modeA_off}{speed:1400}...{speed:1400} huh?{end}",
+   "en": "So that brat's going to be{nl}{modeA_on}{speed:1400}busy,{speed:0F00} busy,{speed:0F00} busy,{speed:0F00} busy{modeA_off}{speed:1400}...{speed:1400} heh.{end}",
    "status": "done"
   },
   {
@@ -75805,7 +75805,7 @@
     "main:5550"
    ],
    "jp": "{wait:0600}あれとは{eff_on}…{opt_begin:0000}たこ焼き{opt_end:710F}{nl}{opt_begin:0100}サクラの羽根{opt_end:970F}{nl}{opt_begin:0200}秘術の鏡{opt_end:C00F}{eff_off}{end}",
-   "en": "{wait:0600}It's{eff_on}... {opt_begin:0000}takoyaki{opt_end:710F}{nl}{opt_begin:0100}Sakura's feather{opt_end:970F}{nl}{opt_begin:0200}the sorcery mirror{opt_end:C00F}{eff_off}{end}",
+   "en": "{wait:0600}It's{eff_on}... {opt_begin:0000}takoyaki{opt_end:710F}{nl}{opt_begin:0100}Sakura's feather{opt_end:970F}{nl}{opt_begin:0200}Mirror of Sorcery{opt_end:C00F}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -76195,7 +76195,7 @@
     "main:5559"
    ],
    "jp": "それは{eff_on}…{opt_begin:0000}顔が怪しかった{opt_end:0510}{nl}{opt_begin:0100}自分で言った{opt_end:3C10}{nl}{opt_begin:0200}モコナの勘{opt_end:6510}{eff_off}{end}",
-   "en": "Because{eff_on}... {opt_begin:0000}your face{opt_end:0510}{nl}{opt_begin:0100}you told us yourself{opt_end:3C10}{nl}{opt_begin:0200}Mokona's hunch{opt_end:6510}{eff_off}{end}",
+   "en": "It's{eff_on}... {opt_begin:0000}your shady face{opt_end:0510}{nl}{opt_begin:0100}you told us yourself{opt_end:3C10}{nl}{opt_begin:0200}Mokona's hunch{opt_end:6510}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -76377,7 +76377,7 @@
     "main:356"
    ],
    "jp": "もう1度説明を聞く{eff_on}？{opt_begin:0000}もう1度説明して！{opt_end:5507}{nl}{opt_begin:0100}ゲームを始めたい！{opt_end:7E07}{eff_off}{end}",
-   "en": "Again{eff_on}?{opt_begin:0000}Explain again!{opt_end:5507}{nl}{opt_begin:0100}I want to play!{opt_end:7E07}{eff_off}{end}",
+   "en": "Want to hear it again{eff_on}?{opt_begin:0000}Explain again!{opt_end:5507}{nl}{opt_begin:0100}I want to play!{opt_end:7E07}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -76689,7 +76689,7 @@
     "main:3150"
    ],
    "jp": "{wait:0500}私は{color:0400}小狼たち{color:0700}や町のみんなのように{speed:0A00}{color:0500}綿主の城{color:0700}に行きたいんだ！{end}",
-   "en": "{wait:0500}I want to go to the{nl}{color:0500}Ryanban's Castle{color:0700}{nl}{page}like {color:0400}Syaoran and co.{color:0700} and{nl}{speed:0A00}everyone in town!{end}",
+   "en": "{wait:0500}I want to go to the{nl}{color:0500}Ryanban's Castle{color:0700}{nl}{page}like {color:0400}Syaoran and the others{color:0700}{nl}{speed:0A00}and everyone in town!{end}",
    "status": "done"
   },
   {
@@ -76780,7 +76780,7 @@
     "main:3660"
    ],
    "jp": "{wait:0500}で、{speed:1400}対価になるような{color:0200}酒{color:0700}って{nl}{speed:1400}いったいどんな{color:0200}酒{color:0700}だよ{wait:0600}{end}",
-   "en": "{wait:0500}So{speed:1400} a {color:0200}sake{color:0700} worth a price...{nl}{speed:1400}what kinda {color:0200}sake{color:0700} is that?{wait:0600}{end}",
+   "en": "{wait:0500}So{speed:1400} {color:0200}sake{color:0700} fit to be a price...{nl}{speed:1400}what kinda {color:0200}sake{color:0700} is that?{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -76897,7 +76897,7 @@
     "main:6118"
    ],
    "jp": "{wait:0500}先生はおれが止めます{nl}{page}その間に右の道を！{nl}{speed:1400}遠回りですが外に出られます！{end}",
-   "en": "{wait:0500}I'll hold off the doctor.{nl}{page}Take the right path!{nl}{speed:1400}It's longer, but it leads out!{end}",
+   "en": "{wait:0500}I'll hold off the doctor.{nl}{page}Take the path to the right!{nl}{speed:1400}It's longer, but it leads out!{end}",
    "status": "done"
   },
   {
@@ -76949,7 +76949,7 @@
     "main:5473"
    ],
    "jp": "{wait:0700}そりゃー、おどろくよねぇ{nl}{page}{wait:0600}覚えもないのに{nl}川の流れが止まってるんだから{end}",
-   "en": "{wait:0700}Well, sure, it's a surprise~{nl}{page}{wait:0600}The river stopped flowing{nl}and we didn't do a thing.{end}",
+   "en": "{wait:0700}Well, sure, you're surprised~{nl}{page}{wait:0600}The river stopped flowing{nl}and you didn't touch a thing.{end}",
    "status": "done"
   },
   {
@@ -76988,7 +76988,7 @@
     "main:6188"
    ],
    "jp": "{wait:0500}先生はおれが止めます{nl}{page}その間に右の道を！{nl}{speed:1400}遠回りですが外に出られます！{end}",
-   "en": "{wait:0500}I'll hold off the doctor.{nl}{page}Take the right path!{nl}{speed:1400}It's longer, but it leads out!{end}",
+   "en": "{wait:0500}I'll hold off the doctor.{nl}{page}Take the path to the right!{nl}{speed:1400}It's longer, but it leads out!{end}",
    "status": "done"
   },
   {
@@ -77079,7 +77079,7 @@
     "main:5944"
    ],
    "jp": "{color:0400}グロサムさん{color:0700}は伝説に登場する{nl}{color:0200}サクラさんの羽根{color:0700}を{speed:1E00}狙っていると…{end}",
-   "en": "They say {color:0400}Grosam-san{color:0700} is{nl}after the legend's{nl}{page}{color:0200}Sakura-san's feather{color:0700}...{speed:1E00}{end}",
+   "en": "They say {color:0400}Grosam-san{color:0700} is{nl}{speed:1E00}after {color:0200}Sakura-san's feather{color:0700}{nl}{page}from the legend...{end}",
    "status": "done"
   },
   {
@@ -77404,7 +77404,7 @@
     "main:851"
    ],
    "jp": "{color:0600}ダブルアタック{color:0700}の説明する{eff_on}？{opt_begin:0000}説明して！{opt_end:FA01}{nl}{opt_begin:0100}ゲームを始めよう！{opt_end:F103}{eff_off}{end}",
-   "en": "{color:0600}Double Attack{color:0700}{eff_on}?{opt_begin:0000}Yes!{opt_end:FA01}{nl}{opt_begin:0100}Let's play!{opt_end:F103}{eff_off}{end}",
+   "en": "Explain {color:0600}Double Attack{color:0700}{eff_on}?{opt_begin:0000}Explain!{opt_end:FA01}{nl}{opt_begin:0100}Let's play!{opt_end:F103}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -77495,7 +77495,7 @@
     "main:5440"
    ],
    "jp": "でも…{nl}{page}{color:0400}サクラちゃん{color:0700}が見たっていう{nl}{color:0400}エメロード姫{color:0700}は何だったんだろ？{end}",
-   "en": "But...{nl}{page}who was this {color:0400}Emeraude-hime{color:0700}{nl}that {color:0400}Sakura-chan{color:0700} saw~?{end}",
+   "en": "But...{nl}{page}what was the {color:0400}Emeraude-hime{color:0700}{nl}that {color:0400}Sakura-chan{color:0700} saw~?{end}",
    "status": "done"
   },
   {
@@ -77560,7 +77560,7 @@
     "main:4620"
    ],
    "jp": "{wait:0400}兄様、{speed:0A00}ウソついてるんだよ！{nl}{speed:1400}こんなに食べられないの！{nl}{page}ほんとだよ！{wait:0600}{end}",
-   "en": "{wait:0400}Brother, {speed:0A00}you're lying!{nl}{speed:1400}I can't eat this much!{nl}{page}Really!{wait:0600}{end}",
+   "en": "{wait:0400}My brother's {speed:0A00}lying!{nl}{speed:1400}I can't eat this much!{nl}{page}Really!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -77599,7 +77599,7 @@
     "main:4754"
    ],
    "jp": "{wait:0400}兄様、{speed:0A00}ウソついてるんだよ！{nl}{speed:1400}こんなに食べられないの！{nl}{page}ほんとだよ！{wait:0600}{end}",
-   "en": "{wait:0400}Brother, {speed:0A00}you're lying!{nl}{speed:1400}I can't eat this much!{nl}{page}Really!{wait:0600}{end}",
+   "en": "{wait:0400}My brother's {speed:0A00}lying!{nl}{speed:1400}I can't eat this much!{nl}{page}Really!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -77651,7 +77651,7 @@
     "main:1063"
    ],
    "jp": "その願い、{speed:1400}あなたたちが持つ{nl}もっとも価値のあるものでも{nl}{page}払いきれるものではないわ{end}",
-   "en": "That wish,{speed:1400} even with the most{nl}precious thing you own,{nl}{page}is more than you can pay.{end}",
+   "en": "That wish,{speed:1400} even with the most{nl}precious thing you own,{nl}{page}is more than you can pay for.{end}",
    "status": "done"
   },
   {
@@ -77677,7 +77677,7 @@
     "main:3998"
    ],
    "jp": "{wait:0700}おぞましき姿に{nl}成り果てた者たちに{nl}{page}ためらいもなく触れることのできるあなたこそ…{end}",
-   "en": "{wait:0700}Those who have become{nl}such hideous things...{nl}{page}you who can touch them without{nl}a moment's hesitation...{end}",
+   "en": "{wait:0700}You, who can touch without{nl}hesitation those reduced{nl}{page}to such hideous forms...{end}",
    "status": "done"
   },
   {
@@ -78119,7 +78119,7 @@
     "main:1834"
    ],
    "jp": "たしか街のどこかに{nl}地図があるはずや{nl}{page}あれを見れば{nl}{color:0500}ハンシン城{color:0700}の場所がわかるで！{end}",
-   "en": "There oughta be a map{nl}somewhere in town.{nl}{page}Take a look at that and ya'll{nl}find {color:0500}Hanshin Castle{color:0700}!{end}",
+   "en": "There oughta be a map{nl}somewhere in town.{nl}{page}Check that out and you'll{nl}find {color:0500}Hanshin Castle{color:0700}!{end}",
    "status": "done"
   },
   {
@@ -78353,7 +78353,7 @@
     "main:5651"
    ],
    "jp": "{eff_on}{opt_begin:0000}城へ行く道を隠すため{opt_end:0606}{nl}{opt_begin:0100}水門に何か隠していた{opt_end:6606}{nl}{opt_begin:0200}犯人も水門を知らない{opt_end:A906}{eff_off}{end}",
-   "en": "{eff_on}{opt_begin:0000}Hide the castle path{opt_end:0606}{nl}{opt_begin:0100}Something's hidden{opt_end:6606}{nl}{opt_begin:0200}Culprit doesn't know{opt_end:A906}{eff_off}{end}",
+   "en": "{eff_on}{opt_begin:0000}Hide the castle path{opt_end:0606}{nl}{opt_begin:0100}Hid something there{opt_end:6606}{nl}{opt_begin:0200}Culprit doesn't know{opt_end:A906}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -78561,7 +78561,7 @@
     "main:5856"
    ],
    "jp": "{wait:0700}この寒空の下、{speed:1400}今ごろ子どもたちはどこで何をしているのか…{nl}{page}それを思うと胸がいたみます…{end}",
-   "en": "{wait:0700}Out in this cold sky,{speed:1400} where{nl}are the children now...{nl}{page}It breaks my heart...{end}",
+   "en": "{wait:0700}Out in this freezing cold,{nl}{speed:1400}where are the children now...{nl}{page}It breaks my heart...{end}",
    "status": "done"
   },
   {
@@ -78730,7 +78730,7 @@
     "main:4586"
    ],
    "jp": "それで、気が済むならいい{nl}{speed:2800}けれど……{nl}{page}{speed:0A00}{color:0400}チュニャン{color:0700}が手をかける{nl}価値がある男か？{end}",
-   "en": "If that would settle it, fine.{nl}{speed:2800}But......{nl}{page}{speed:0A00}is he worth {color:0400}Chun Hyang{color:0700}{nl}getting her hands dirty?{end}",
+   "en": "If that would settle it, fine.{nl}{speed:2800}But......{nl}{page}{speed:0A00}{color:0400}Chun Hyang{color:0700}, is he worth{nl}getting your hands dirty for?{end}",
    "status": "done"
   },
   {
@@ -78743,7 +78743,7 @@
     "main:4720"
    ],
    "jp": "それで、気が済むならいい{nl}{speed:2800}けれど……{nl}{page}{speed:0A00}{color:0400}チュニャン{color:0700}が手をかける{nl}価値がある男か？{end}",
-   "en": "If that would settle it, fine.{nl}{speed:2800}But......{nl}{page}{speed:0A00}is he worth {color:0400}Chun Hyang{color:0700}{nl}getting her hands dirty?{end}",
+   "en": "If that would settle it, fine.{nl}{speed:2800}But......{nl}{page}{speed:0A00}{color:0400}Chun Hyang{color:0700}, is he worth{nl}getting your hands dirty for?{end}",
    "status": "done"
   },
   {
@@ -78990,7 +78990,7 @@
     "main:1103"
    ],
    "jp": "けれど{speed:1400}世の中に偶然はない…{nl}{page}あるのは必然だけ{nl}{page}あなたたちが出会ったのも{nl}{speed:1400}また、{speed:1400}必然{end}",
-   "en": "But{speed:1400} there's no such thing{nl}as coincidence...{nl}{page}There is only the inevitable.{nl}{page}That you all met{nl}{speed:1400}was,{speed:1400} too, inevitable.{end}",
+   "en": "But{speed:1400} there's no such thing{nl}as coincidence...{nl}{page}There is only the inevitable.{nl}{page}That you all met{nl}{speed:1400}was{speed:1400} inevitable, too.{end}",
    "status": "done"
   },
   {
@@ -79263,7 +79263,7 @@
     "main:4815"
    ],
    "jp": "ある日のこと、{speed:0A00}その姫のもとに{nl}{speed:0A00}一羽の鳥が飛んできて{nl}{page}輝く羽根を一枚渡して{nl}こう言ったそうだ…{end}",
-   "en": "One day, {speed:0A00}to that princess{nl}{speed:0A00}there flew a single bird,{nl}{page}which gave her a shining{nl}feather and spoke thus, eh...{end}",
+   "en": "One day, {speed:0A00}to that princess{nl}{speed:0A00}there flew a single bird,{nl}{page}which gave her a shining{nl}feather and spoke thus...{end}",
    "status": "done"
   },
   {
@@ -79393,7 +79393,7 @@
     "main:4248"
    ],
    "jp": "あれは、この国でも{nl}最強の妖かしの女{nl}{page}名高き秘術師であった{nl}{color:0400}チュニャン{color:0700}の母でも倒せなかった者{end}",
-   "en": "That one is the mightiest{nl}enchantress in all the land.{nl}{page}Even the famed sorceress who{nl}was {color:0400}Chun Hyang{color:0700}'s mother{nl}{page}could not defeat her.{end}",
+   "en": "That one is the mightiest{nl}demoness in all the land.{nl}{page}Even the famed sorceress who{nl}was {color:0400}Chun Hyang{color:0700}'s mother{nl}{page}could not defeat her.{end}",
    "status": "done"
   },
   {
@@ -79419,7 +79419,7 @@
     "main:4335"
    ],
    "jp": "あれは、この国でも{nl}最強の妖かしの女{nl}{page}名高き秘術師であった{nl}{color:0400}チュニャン{color:0700}の母でも倒せなかった者{end}",
-   "en": "That one is the mightiest{nl}enchantress in all the land.{nl}{page}Even the famed sorceress who{nl}was {color:0400}Chun Hyang{color:0700}'s mother{nl}{page}could not defeat her.{end}",
+   "en": "That one is the mightiest{nl}demoness in all the land.{nl}{page}Even the famed sorceress who{nl}was {color:0400}Chun Hyang{color:0700}'s mother{nl}{page}could not defeat her.{end}",
    "status": "done"
   },
   {
@@ -79510,7 +79510,7 @@
     "main:3044"
    ],
    "jp": "あの城の秘術が解けなかったら{nl}{speed:0A00}ずっと綿主には近づけなかった{nl}{page}だから、{speed:0A00}{color:0400}小狼たち{color:0700}のおかげだ{end}",
-   "en": "If the castle's sorcery hadn't{nl}{speed:0A00}been broken, we never could've{nl}{page}gotten near the Ryanban.{nl}{page}So{speed:0A00} it's all thanks to{nl}{color:0400}Syaoran and co.{color:0700}{end}",
+   "en": "If the castle's sorcery hadn't{nl}{speed:0A00}been broken, we never could've{nl}{page}gotten near the Ryanban.{nl}{page}So{speed:0A00} it's all thanks to{nl}{color:0400}Syaoran and the others{color:0700}.{end}",
    "status": "done"
   },
   {
@@ -79523,7 +79523,7 @@
     "main:520"
    ],
    "jp": "わかったか、{color:0400}サクラ{color:0700}{eff_on}？{opt_begin:0000}わかった！{opt_end:7406}{nl}{opt_begin:0100}兄様の説明を聞く！{opt_end:7005}{opt_begin:0200}最初から説明する！{opt_end:4A06}{eff_off}{end}",
-   "en": "Get it, {color:0400}Sakura{color:0700}{eff_on}?{opt_begin:0000}Yes!{opt_end:7406}{nl}{opt_begin:0100}Explain!{opt_end:7005}{opt_begin:0200}Let me redo!{opt_end:4A06}{eff_off}{end}",
+   "en": "Get it, {color:0400}Sakura{color:0700}{eff_on}?{opt_begin:0000}Yes!{opt_end:7406}{nl}{opt_begin:0100}Tell me!{opt_end:7005}{opt_begin:0200}I'll retry!{opt_end:4A06}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -79601,7 +79601,7 @@
     "main:4825"
    ],
    "jp": "不思議な力を持った{color:0200}羽根{color:0700}だもん{nl}{page}それって{color:0400}サクラちゃん{color:0700}の{nl}{color:0200}記憶のカケラ{color:0700}っぽいじゃない？{end}",
-   "en": "A {color:0200}feather{color:0700} with strange powers~{nl}{page}Sounds like {color:0400}Sakura-chan{color:0700}'s{nl}{color:0200}memory fragments{color:0700}, no?{end}",
+   "en": "A {color:0200}feather{color:0700} with strange power~{nl}{page}Sounds like {color:0400}Sakura-chan{color:0700}'s{nl}{color:0200}memory fragment{color:0700}, right~?{end}",
    "status": "done"
   },
   {
@@ -79653,7 +79653,7 @@
     "main:3484"
    ],
    "jp": "ヤツらは前の綿主様を追い出して{nl}町を支配してしまった{nl}{page}苦しむ町の人たちを助けるために{nl}母様は綿主と戦って…{end}",
-   "en": "They ousted old Ryanban-sama{nl}and took control of the town.{nl}{page}To help the suffering people,{nl}Mother fought the Ryanban...{end}",
+   "en": "They drove out the old{nl}Ryanban-sama and took over.{nl}{page}To help the suffering people,{nl}Mother fought the Ryanban...{end}",
    "status": "done"
   },
   {
@@ -79666,7 +79666,7 @@
     "main:3532"
    ],
    "jp": "ヤツらは前の綿主様を追い出して{nl}町を支配してしまった{nl}{page}苦しむ町の人たちを助けるために{nl}母様は綿主と戦って…{end}",
-   "en": "They ousted old Ryanban-sama{nl}and took control of the town.{nl}{page}To help the suffering people,{nl}Mother fought the Ryanban...{end}",
+   "en": "They drove out the old{nl}Ryanban-sama and took over.{nl}{page}To help the suffering people,{nl}Mother fought the Ryanban...{end}",
    "status": "done"
   },
   {
@@ -80368,7 +80368,7 @@
     "main:5847"
    ],
    "jp": "今のが{color:0400}町長{color:0700}と、{color:0400}グロサムさん{color:0700}です{nl}{page}{color:0400}グロサムさん{color:0700}は、町のほとんどの{nl}土地を所有している実力者なんです{end}",
-   "en": "That was the {color:0400}Mayor{color:0700} and{nl}{color:0400}Grosam-san{color:0700}.{nl}{page}{color:0400}Grosam-san{color:0700} is powerful;{nl}he owns most land in town.{end}",
+   "en": "That was the {color:0400}mayor{color:0700} and{nl}{color:0400}Grosam-san{color:0700}.{nl}{page}{color:0400}Grosam-san{color:0700} is powerful;{nl}he owns nearly all the land.{end}",
    "status": "done"
   },
   {
@@ -80667,7 +80667,7 @@
     "main:3716"
    ],
    "jp": "いずれ{color:0400}チュニャン{color:0700}には{nl}母と同じく死を与えることになろう{nl}{page}親子仲良く{nl}{speed:0A00}あの世で暮らすがいい{nl}{page}{speed:1E00}{wait:0700}フフフフフ…{wait:0600}{end}",
-   "en": "In time, {color:0400}Chun Hyang{color:0700} shall{nl}die, just as her mother did.{nl}{page}Let mother and daughter{nl}{speed:0A00}be happy in the next world.{nl}{page}{speed:1E00}{wait:0700}Heh heh heh heh heh...{wait:0600}{end}",
+   "en": "In time, I'll deal {color:0400}Chun Hyang{color:0700}{nl}the same death as her mother.{nl}{page}Let mother and daughter{nl}{speed:0A00}be happy in the next world.{nl}{page}{speed:1E00}{wait:0700}Heh heh heh heh heh...{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -80745,7 +80745,7 @@
     "main:4316"
    ],
    "jp": "{color:0400}白マンジュウ{color:0700}は、{speed:0A00}あの姫の{color:0200}羽根{color:0700}が{nl}見つかるまでは移動しねぇだろ？{nl}{page}だったら、{speed:1400}さっさと済ませて{nl}次の世界へ行く{end}",
-   "en": "{color:0400}Meat bun{color:0700} won't budge {speed:0A00}till{nl}the princess's {color:0200}feather{color:0700} turns{nl}{page}up, right? Then {speed:1400}we finish it{nl}fast and go to the next world.{end}",
+   "en": "The {color:0400}white meat bun{color:0700} won't{nl}budge {speed:0A00}till the princess's{nl}{page}{color:0200}feather{color:0700} turns up, right?{nl}Then {speed:1400}we finish this fast{nl}{page}and go to the next world.{end}",
    "status": "done"
   },
   {
@@ -80758,7 +80758,7 @@
     "main:4403"
    ],
    "jp": "{color:0400}白マンジュウ{color:0700}は、{speed:0A00}あの姫の{color:0200}羽根{color:0700}が{nl}見つかるまでは移動しねぇだろ？{nl}{page}だったら、{speed:1400}さっさと済ませて{nl}次の世界へ行く{end}",
-   "en": "{color:0400}Meat bun{color:0700} won't budge {speed:0A00}till{nl}the princess's {color:0200}feather{color:0700} turns{nl}{page}up, right? Then {speed:1400}we finish it{nl}fast and go to the next world.{end}",
+   "en": "The {color:0400}white meat bun{color:0700} won't{nl}budge {speed:0A00}till the princess's{nl}{page}{color:0200}feather{color:0700} turns up, right?{nl}Then {speed:1400}we finish this fast{nl}{page}and go to the next world.{end}",
    "status": "done"
   },
   {
@@ -80797,7 +80797,7 @@
     "main:6013"
    ],
    "jp": "{color:0400}小狼くん{color:0700}も{color:0400}黒ぽん{color:0700}も{nl}{color:0400}伝説のお姫様{color:0700}がよみがえって{nl}{page}{color:0400}サクラちゃん{color:0700}や子どもたちを{nl}さらったと思ってるのー？{end}",
-   "en": "Do {color:0400}Syaoran-kun{color:0700} and {color:0400}Kuro-pon{color:0700}{nl}both think the{nl}{page}{color:0400}legendary princess{color:0700} came back{nl}and took {color:0400}Sakura-chan{color:0700}{nl}{page}and the kids~?{end}",
+   "en": "{color:0400}Syaoran-kun{color:0700}, {color:0400}Kuro-pon{color:0700},{nl}do you both think the{nl}{page}{color:0400}legendary princess{color:0700} came back{nl}and took {color:0400}Sakura-chan{color:0700}{nl}{page}and the kids~?{end}",
    "status": "done"
   },
   {
@@ -80901,7 +80901,7 @@
     "main:3850"
    ],
    "jp": "兄様がね、{speed:1400}特別になかよしの人は{nl}{speed:1400}名前でよびあうんだって言ってたの{nl}{page}だから、{speed:1400}わたしのことも{nl}{speed:1400}「{color:0400}サクラ{color:0700}」{speed:1400}ってよんで{end}",
-   "en": "Brother said,{speed:1400} people who are{nl}{speed:1400}very close friends use names.{nl}{page}So{speed:1400} you should call me{nl}{speed:1400}\"{color:0400}Sakura{color:0700}\"{speed:1400} too.{end}",
+   "en": "Brother said{speed:1400} best friends{nl}{speed:1400}just use each other's names.{nl}{page}So{speed:1400} you should call me{nl}{speed:1400}\"{color:0400}Sakura{color:0700}\"{speed:1400} too.{end}",
    "status": "done"
   },
   {
@@ -81044,7 +81044,7 @@
     "main:4579"
    ],
    "jp": "だが、{speed:0A00}わ…{speed:0A00}わしを倒せば{nl}{speed:0A00}それもかなわぬ夢となる{nl}{page}どうだ、{speed:1400}{color:0400}チュニャン{color:0700}よ{nl}{page}{wait:0400}母が恋しかろう！{nl}{speed:1E00}母に会いたかろう！{wait:0600}{end}",
-   "en": "But, {speed:0A00}i...{speed:0A00}if you defeat me,{nl}{speed:0A00}that dream dies with me.{nl}{page}What say you, {speed:1400}{color:0400}Chun Hyang{color:0700}?{nl}{page}{wait:0400}You miss your mother, eh!{nl}{speed:1E00}You long to see her, eh!{wait:0600}{end}",
+   "en": "But, {speed:0A00}i...{speed:0A00}if you defeat me,{nl}{speed:0A00}that dream dies with me.{nl}{page}What say you, {speed:1400}{color:0400}Chun Hyang{color:0700}?{nl}{page}{wait:0400}Don't you miss your mother?!{nl}{speed:1E00}Don't you long to see her?!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -81057,7 +81057,7 @@
     "main:4713"
    ],
    "jp": "だが、{speed:0A00}わ…{speed:0A00}わしを倒せば{nl}{speed:0A00}それもかなわぬ夢となる{nl}{page}どうだ、{speed:1400}{color:0400}チュニャン{color:0700}よ{nl}{page}{wait:0400}母が恋しかろう！{nl}{speed:1E00}母に会いたかろう！{wait:0600}{end}",
-   "en": "But, {speed:0A00}i...{speed:0A00}if you defeat me,{nl}{speed:0A00}that dream dies with me.{nl}{page}What say you, {speed:1400}{color:0400}Chun Hyang{color:0700}?{nl}{page}{wait:0400}You miss your mother, eh!{nl}{speed:1E00}You long to see her, eh!{wait:0600}{end}",
+   "en": "But, {speed:0A00}i...{speed:0A00}if you defeat me,{nl}{speed:0A00}that dream dies with me.{nl}{page}What say you, {speed:1400}{color:0400}Chun Hyang{color:0700}?{nl}{page}{wait:0400}Don't you miss your mother?!{nl}{speed:1E00}Don't you long to see her?!{wait:0600}{end}",
    "status": "done"
   },
   {
@@ -81161,7 +81161,7 @@
     "main:3622"
    ],
    "jp": "{color:0400}チュニャンちゃん{color:0700}が言ってたよねえ{nl}{page}ここの綿主は一年前に{nl}急に強くなったって{nl}{page}それって、{speed:1400}{color:0200}サクラちゃんの羽根{color:0700}を{nl}手に入れたからだと思うよー{end}",
-   "en": "{color:0400}Chun Hyang-chan{color:0700} said so, yeah~{nl}{page}The Ryanban here suddenly{nl}got strong a year ago.{nl}{page}I think that's because{speed:1400}{nl}he got {color:0200}Sakura-chan's feather{color:0700}~{end}",
+   "en": "{color:0400}Chun Hyang-chan{color:0700} told us,{nl}remember~?{nl}{page}That the Ryanban here suddenly{nl}got strong a year ago.{nl}{page}I think that's because{speed:1400}{nl}he got {color:0200}Sakura-chan's feather{color:0700}~{end}",
    "status": "done"
   },
   {
@@ -81174,7 +81174,7 @@
     "main:5531"
    ],
    "jp": "何で{color:0400}カイル先生{color:0700}は{color:0200}歴史書{color:0700}のことで{nl}あんなにおどろいているんだ{eff_on}？{opt_begin:0000}勝手に持ち出したから{opt_end:340B}{nl}{opt_begin:0100}なくしたから{opt_end:5D0B}{nl}{opt_begin:0200}ページを破ったから{opt_end:860B}{eff_off}{end}",
-   "en": "Why's {color:0400}Dr. Kyle{color:0700} so shocked by{nl}{color:0200}the book{color:0700}{eff_on}? {opt_begin:0000}He took it{opt_end:340B}{nl}{opt_begin:0100}He lost it{opt_end:5D0B}{nl}{opt_begin:0200}He tore pages out{opt_end:860B}{eff_off}{end}",
+   "en": "Why's {color:0400}Dr. Kyle{color:0700} so shocked by{nl}{color:0200}the book{color:0700}{eff_on}? {opt_begin:0000}He stole it{opt_end:340B}{nl}{opt_begin:0100}He lost it{opt_end:5D0B}{nl}{opt_begin:0200}He tore pages out{opt_end:860B}{eff_off}{end}",
    "status": "done"
   },
   {
@@ -81551,7 +81551,7 @@
     "main:6017"
    ],
    "jp": "この{color:0200}歴史書{color:0700}には{nl}三百年前の{color:0400}エメロード姫{color:0700}のこと以外{nl}{page}それらしい不思議な現象は{nl}記されていません{nl}{page}もし本当に{color:0400}エメロード姫{color:0700}が{nl}よみがえって起こしている事件なら{nl}{page}この窓から見えるくらいの距離に{nl}{color:0400}金の髪の姫{color:0700}が来て{nl}{page}{color:0400}モコナ{color:0700}が何も感じないというのは…{end}",
-   "en": "Apart from {color:0400}Emeraude-hime{color:0700}{nl}300 years ago,{nl}{page}this {color:0200}history book{color:0700} records{nl}no strange events like that.{nl}{page}If {color:0400}Emeraude-hime{color:0700}{nl}really came back to do this,{nl}{page}then the {color:0400}golden-haired{nl}princess{color:0700} came close enough{nl}{page}to see from this window, yet{nl}{color:0400}Mokona{color:0700} sensed nothing...{end}",
+   "en": "Apart from {color:0400}Emeraude-hime{color:0700}{nl}300 years ago,{nl}{page}this {color:0200}history book{color:0700} records{nl}no strange events like that.{nl}{page}If {color:0400}Emeraude-hime{color:0700}{nl}really came back to do this,{nl}{page}how could the {color:0400}golden-haired{nl}princess{color:0700} appear right outside{nl}{page}this window, yet {color:0400}Mokona{color:0700}{nl}sense nothing...?{end}",
    "status": "done"
   }
  ]

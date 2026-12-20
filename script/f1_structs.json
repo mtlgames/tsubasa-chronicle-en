@@ -2825,7 +2825,7 @@
     "struct:19529C"
    ],
    "jp": "オレこんな所で{end}",
-   "en": "Me... in a place like this?{end}",
+   "en": "I can't die in a place{end}",
    "status": "done"
   },
   {
@@ -2903,7 +2903,7 @@
     "struct:1952A0"
    ],
    "jp": "死ねないんだよね{end}",
-   "en": "I can't die, y'know~{end}",
+   "en": "like this, y'know~{end}",
    "status": "done"
   },
   {
@@ -3098,7 +3098,7 @@
     "struct:195284"
    ],
    "jp": "俺は誰よりも強くなりてぇ{end}",
-   "en": "Wanna be the strongest. Tch.{end}",
+   "en": "I wanna be the strongest!{end}",
    "status": "done"
   },
   {

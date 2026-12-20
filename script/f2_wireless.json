@@ -13,7 +13,7 @@
     "tbl102:55"
    ],
    "jp": "闘{end}",
-   "en": "Battle{end}",
+   "en": "Arashi{end}",
    "status": "done"
   },
   {
@@ -26,7 +26,7 @@
     "tbl102:25"
    ],
    "jp": "闘{end}",
-   "en": "Battle{end}",
+   "en": "Arashi{end}",
    "status": "done"
   },
   {
@@ -491,7 +491,7 @@
     "tbl102:59"
    ],
    "jp": "若者{end}",
-   "en": "Young Man{end}",
+   "en": "Author{end}",
    "status": "done"
   },
   {
@@ -1034,7 +1034,7 @@
     "tbl102:33"
    ],
    "jp": "災の巧断{end}",
-   "en": "Calamity Kudan{end}",
+   "en": "Fire Kudan{end}",
    "status": "done"
   },
   {
@@ -1538,7 +1538,7 @@
     "code:077FBC"
    ],
    "jp": "もう一度やりますか？{end}",
-   "en": "Play again?{end}",
+   "en": "Do it again?{end}",
    "status": "done"
   },
   {
