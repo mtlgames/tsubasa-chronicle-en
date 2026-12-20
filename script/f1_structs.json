@@ -194,7 +194,7 @@
    "sources": [
     "struct:19AEE0"
    ],
-   "jp": "小娘{end}",
+   "jp": "小狼{end}",
    "en": "",
    "status": "untranslated"
   },
@@ -207,7 +207,7 @@
    "sources": [
     "struct:19B1F8"
    ],
-   "jp": "小娘{end}",
+   "jp": "小狼{end}",
    "en": "",
    "status": "untranslated"
   },
@@ -272,7 +272,7 @@
    "sources": [
     "struct:19B240"
    ],
-   "jp": "雪菜{end}",
+   "jp": "雪兎{end}",
    "en": "",
    "status": "untranslated"
   },
@@ -389,7 +389,7 @@
    "sources": [
     "struct:19B408"
    ],
-   "jp": "小娘{end}",
+   "jp": "小狼{end}",
    "en": "",
    "status": "untranslated"
   },
@@ -467,7 +467,7 @@
    "sources": [
     "struct:19B360"
    ],
-   "jp": "小娘{end}",
+   "jp": "小狼{end}",
    "en": "",
    "status": "untranslated"
   },
@@ -3467,7 +3467,7 @@
    ],
    "jp": "探そうとして{nl}{page}{color:0500}綿主の城{color:0700}に行ったんだろうねー{end}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   }
  ]
 }

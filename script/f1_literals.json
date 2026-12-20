@@ -744,7 +744,7 @@
    ],
    "jp": " 0123456789／{end}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   },
   {
    "id": "f1_158B84",
@@ -1107,7 +1107,7 @@
    ],
    "jp": "6、{speed:1400}{color:0400}サクラ{color:0700}を診てく{eff_on}れ！{eff_off}{wait:0600}{end}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   },
   {
    "id": "f1_1783F8",
@@ -1150,7 +1150,7 @@
    ],
    "jp": "あいうえおさしすせそなにぬねのまかきくけこたちつてとはひふへほやさしすせそなにぬねのまみむめもらたちつてとはひふへほらりるれろわ{end}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   },
   {
    "id": "f1_184024",
@@ -1174,7 +1174,7 @@
    "sources": [
     "code:0630B8"
    ],
-   "jp": "   「ツバサクロニクル」{nl}{nl}{nl}■原作{nl}{nl}  CLAMP{nl}{nl}  いがらし寒月{nl}{nl}  大川緋芭{nl}{nl}  猫井 椿{nl}{nl}  もこな{nl}{nl}{nl}■声の出演{nl}{nl} 小娘  ：入野 自由{nl}{nl} サクラ ：牧野 由依{nl}{nl} 黒鋼  ：稲田 徹{nl}{nl} ファイ ：浪川 大輔{nl}{nl} モコナ ：菊地 美香{nl}{nl}{nl}■プロデューサー{nl}{nl} 尾形 雅治{nl}{nl}{nl}■ディレクター{nl}{nl} 有働 康夫{nl}{nl} 吉田 千恵{nl}{nl} 原田 真幸{nl}{nl}{nl}■プランナー{nl}{nl} 金 民守{nl}{nl} 江部 智香{nl}{nl} 石田 修也{nl}{nl}{nl}■プログラム制作{nl}{nl} 竹内 久徳{nl}{nl} 新谷 祐樹{nl}{nl} 吉川 勉{nl}{nl} 石指 武{nl}{nl} 西野 貴裕{nl}{nl}{nl}■グラフィック制作{nl}{nl} 細羽 淳{nl}{nl} 笹原 理恵{nl}{nl} 八代 大作{nl}{nl} 金田 理沙{nl}{nl} ●バトル OP・ED演出{nl}{nl}  森野 あるじ{nl}{nl} ●バトル 背景グラフィック{nl}{nl}  ぼんで{nl}{nl} ●アイコンデザイン{nl}{nl}  有限会社ツェナワークス{nl}{nl}{nl}■サウンド制作{nl}{nl} ●BGM{nl}{nl}  川島・×・志保{nl}{nl} ●SE{nl}{nl}  mota♪{nl}{nl}{nl}■テクニカルサポート{nl}{nl} 堀 崇真{nl}{nl} 細羽 淳{nl}{nl}{nl}■パッケージイラスト{nl}{nl} CLAMP{nl}{nl}{nl}■パッケージマニュアル{nl}    ＆アートワーク{nl}{nl} 小林 圭子{nl}{nl} 藤本 敦{nl}{nl}{nl}■制作協力{nl}{nl} 株式会社NHKエンタープライズ{nl}{nl} 株式会社講談社{nl}{nl} 株式会社ビィートレイン{nl}{nl} 株式会社パイロテクニスト{nl}{nl} ビクターエンタテインメント{nl}          株式会社{nl}{nl} 株式会社{nl} HALF H・P STUDIO{nl}{nl} 有限会社エーエムファクトリー{nl}{nl} 株式会社アフェクト{nl}{nl} 有限会社ノーマッド{nl}{nl} 有限会社ツェナワークス{nl}{nl}{nl}■スペシャルサンクス{nl}{nl} 押田 敦{nl}{nl} 中川 香織{nl}{nl}{nl} 伴 隆文{nl}{nl} 菅原 喜一郎{nl}{nl}{nl} 守岡 博{nl}{nl} 松下 富美{nl}{nl}{nl} 大川 のぶよ{nl}{nl} 藤本 清和{nl}{nl} 鹿野 都︀子{nl}{nl}{nl} 佐々木 史朗{nl}{nl}{nl} 島崎 加奈子{nl}{nl}{nl} 小野 達矢{nl}{nl} 山崎 光恵{nl}{nl}{nl} 川野 忠仁{nl}{nl} 山本 浩{nl}{nl}{nl} 染野 正道{nl}{nl} 岩崎 拓矢{nl}{nl}{nl} 小菅 暁{nl}{nl} 近藤 勝裕{nl}{nl} 北川 直樹{nl}{nl}{nl} 澤田 五郎{nl}{nl} 矢永 拓{nl}{nl} 川村 孝介{nl}{nl} 阿井 慶太{nl}{nl}{nl}■制作総指揮{nl}{nl} 三原 一郎{nl}{nl}{nl}■エグゼクティブ プロデューサー{nl}{nl} 中山 重︀雄{nl}{nl} 西谷 亮{nl}{nl}{nl}■制作{nl}{nl} アリカ＆キャビア{nl}{nl}{end}",
+   "jp": "   「ツバサクロニクル」{nl}{nl}{nl}■原作{nl}{nl}  CLAMP{nl}{nl}  いがらし寒月{nl}{nl}  大川緋芭{nl}{nl}  猫井 椿{nl}{nl}  もこな{nl}{nl}{nl}■声の出演{nl}{nl} 小狼  ：入野 自由{nl}{nl} サクラ ：牧野 由依{nl}{nl} 黒鋼  ：稲田 徹{nl}{nl} ファイ ：浪川 大輔{nl}{nl} モコナ ：菊地 美香{nl}{nl}{nl}■プロデューサー{nl}{nl} 尾形 雅治{nl}{nl}{nl}■ディレクター{nl}{nl} 有働 康夫{nl}{nl} 吉田 千恵{nl}{nl} 原田 真幸{nl}{nl}{nl}■プランナー{nl}{nl} 金 民守{nl}{nl} 江部 智香{nl}{nl} 石田 修也{nl}{nl}{nl}■プログラム制作{nl}{nl} 竹内 久徳{nl}{nl} 新谷 祐樹{nl}{nl} 吉川 勉{nl}{nl} 石指 武{nl}{nl} 西野 貴裕{nl}{nl}{nl}■グラフィック制作{nl}{nl} 細羽 淳{nl}{nl} 笹原 理恵{nl}{nl} 八代 大作{nl}{nl} 金田 理沙{nl}{nl} ●バトル OP・ED演出{nl}{nl}  森野 あるじ{nl}{nl} ●バトル 背景グラフィック{nl}{nl}  ぼんで{nl}{nl} ●アイコンデザイン{nl}{nl}  有限会社ツェナワークス{nl}{nl}{nl}■サウンド制作{nl}{nl} ●BGM{nl}{nl}  川島・×・志保{nl}{nl} ●SE{nl}{nl}  mota♪{nl}{nl}{nl}■テクニカルサポート{nl}{nl} 堀 崇真{nl}{nl} 細羽 淳{nl}{nl}{nl}■パッケージイラスト{nl}{nl} CLAMP{nl}{nl}{nl}■パッケージマニュアル{nl}    ＆アートワーク{nl}{nl} 小林 圭子{nl}{nl} 藤本 敦{nl}{nl}{nl}■制作協力{nl}{nl} 株式会社NHKエンタープライズ{nl}{nl} 株式会社講談社{nl}{nl} 株式会社ビィートレイン{nl}{nl} 株式会社パイロテクニスト{nl}{nl} ビクターエンタテインメント{nl}          株式会社{nl}{nl} 株式会社{nl} HALF H・P STUDIO{nl}{nl} 有限会社エーエムファクトリー{nl}{nl} 株式会社アフェクト{nl}{nl} 有限会社ノーマッド{nl}{nl} 有限会社ツェナワークス{nl}{nl}{nl}■スペシャルサンクス{nl}{nl} 押田 敦{nl}{nl} 中川 香織{nl}{nl}{nl} 伴 隆文{nl}{nl} 菅原 喜一郎{nl}{nl}{nl} 守岡 博{nl}{nl} 松下 富美{nl}{nl}{nl} 大川 のぶよ{nl}{nl} 藤本 清和{nl}{nl} 鹿野 都︀子{nl}{nl}{nl} 佐々木 史朗{nl}{nl}{nl} 島崎 加奈子{nl}{nl}{nl} 小野 達矢{nl}{nl} 山崎 光恵{nl}{nl}{nl} 川野 忠仁{nl}{nl} 山本 浩{nl}{nl}{nl} 染野 正道{nl}{nl} 岩崎 拓矢{nl}{nl}{nl} 小菅 暁{nl}{nl} 近藤 勝裕{nl}{nl} 北川 直樹{nl}{nl}{nl} 澤田 五郎{nl}{nl} 矢永 拓{nl}{nl} 川村 孝介{nl}{nl} 阿井 慶太{nl}{nl}{nl}■制作総指揮{nl}{nl} 三原 一郎{nl}{nl}{nl}■エグゼクティブ プロデューサー{nl}{nl} 中山 重︀雄{nl}{nl} 西谷 亮{nl}{nl}{nl}■制作{nl}{nl} アリカ＆キャビア{nl}{nl}{end}",
    "en": "",
    "status": "untranslated"
   }

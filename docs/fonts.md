@@ -5,5 +5,5 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `tools/font_en.py` | Drawn from scratch for this project (5×10 / 6×11 bitmap glyphs with native Font 1 vertical gradient and 1 px outline) | MIT (same as repo) | yes | Font 1 English single-char (`0x000C..0x007F`) and 2-char digraph (`0x0080..0x14E1`) 16×16 4bpp OBJ sprites | — |
+| Built-in ARM9 `0x0E7C5C` | Original game's own 6×12 1bpp ASCII font (already in retail ROM, unmodified) | Original ROM asset (not redistributed; patch contains only hook instructions referencing it) | yes (not copied into patch) | Font 2 wireless / card-trade English text via `0x020671C0` | — |

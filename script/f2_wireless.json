@@ -1009,7 +1009,7 @@
    ],
    "jp": "＝　〜｜{end_alt}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   },
   {
    "id": "f2_1A2800",
@@ -1052,7 +1052,7 @@
    ],
    "jp": "＝　〜。{end_alt}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   },
   {
    "id": "f2_1A2824",
@@ -2097,7 +2097,7 @@
    ],
    "jp": "；　　　{end}",
    "en": "",
-   "status": "untranslated"
+   "status": "data"
   }
  ]
 }

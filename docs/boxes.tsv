@@ -1,0 +1,39 @@
+# Tsubasa Chronicle (NDS) measured box table (Phase 5 width gate).
+# Columns: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# Units: cells (boxes.py: ASCII/halfwidth = 1 cell, JP fullwidth = 2 cells).
+#   Font 1 English digraph engine: 1 cell = 7 px (2 cells = one 16x16 digraph sprite, +14 px pitch; single tail +7 px).
+#   Font 2 English digraph engine: 1 cell = 6 px (2 cells = one 12x12 digraph cell, +12 px pitch).
+# Every line_max below was measured directly from zoomed cold-boot ruler/marker shots in work/qa/boxes/.
+
+ability_desc	self	26	work/qa/boxes/ability_detail.png	Card Detail blue box; auto-wraps at 26 cells (182 px), max 2 lines (pre-wrap EN <=26)
+ability_trigger	none	15	work/qa/boxes/ability_detail.png	Card Detail yellow trigger box; 1 line, 15 cells (105 px) fits cleanly inside inner border
+battle_banner	none	30	work/qa/boxes/battle_pre.png	Direct-glyph +14px battle/level-up banner strings (0x0203F25C..0x02060DDC); 1 line <=30 cells
+battle_quote	none	28	work/qa/boxes/battle_win.png	Battle Win/taunt top-screen gold box; ruler fits 28 cells (196 px), char 29 hits border
+boot_date_sep	none	6	work/qa/boxes/boot_lucky.png	Special 3-glyph boot date array (f1_14DFB0); encoded as '/', '/', ' ' -> 2026/12/20
+boot_lucky_char	none	14	work/qa/boxes/boot_lucky.png	Boot bubble line 2 after label; bubble total 30 cells (label <=16 + char <=14)
+boot_lucky_color	none	8	work/qa/boxes/boot_lucky.png	Boot bubble line 1 after label; bubble total 30 cells (label <=22 + color <=8)
+boot_lucky_label	none	22	work/qa/boxes/boot_lucky.png	Boot bubble prefix labels; line 1 <=22 + color <=8 = 30, line 2 <=16 + char <=14 = 30
+card_name	none	16	work/qa/boxes/battle_pre.png	Concatenated obtain & battle level-up/ability banners (Deck Edit uses graphic obj_443..508)
+center_popup	none	20	work/qa/boxes/center_popup.png	Narrow centered blue/gold popup on top screen (f1_15623C); 19-20 cells (140 px) inside border
+choice_opt	none	20	work/qa/boxes/dialogue_choice.png	Dialogue choice gold bar; ruler char 21 hits inner border, 20 cells (140 px) cleanly inside
+concat_frag	none	14	work/qa/boxes/camp_items.png	Item/card obtain/use/sell sentence fragments concatenated around item/card name
+config_label	none	16	work/qa/boxes/camp_config.png	Config row label (left of ON/OFF toggle); ruler touches toggle at cell 18 -> max 16 cells
+config_toggle	none	6	work/qa/boxes/camp_config.png	Config ON/OFF toggle at right edge of row (x=182..256); 6 cells (42 px) cleanly inside
+credits	stored	32	work/qa/boxes/credits.png	Scrolling staff credits on bottom screen; ruler hits right screen edge at 34 -> max 32 cells
+debug_flash	none	24	work/qa/boxes/wireless_menu.png	Unused debug Flash Player labels (0x0207C4F4); Font 2 12x12 digraphs <=24 cells
+dialogue	self	30	work/qa/boxes/dialogue.png	Top-screen dialogue box; 2 lines per {page} (NOT 4!), 30 cells/line (210 px) incl. page orb; auto-wraps at 32 -> pre-wrap EN <=30
+ending_line	none	28	work/qa/boxes/ending_event.png	Ending/title motto line (f1_15B924); centered full-screen line <=28 cells
+f2_card_name	none	14	work/qa/boxes/wireless_host.png	Wireless card/character name list (Font 2 12x12 digraphs, 6px/cell)
+f2_prompt	none	32	work/qa/boxes/wireless_menu.png	Full-width Wireless Font 2 message box (16 Font 2 cells = 32 EN chars, 192 px)
+f2_prompt_mokona	none	20	work/qa/boxes/wireless_host.png	Mokona Wireless Font 2 message box (mov r1,#10 -> exactly 10 cells = 20 EN chars, 120 px)
+f2_sjis_prompt	none	30	work/qa/boxes/wireless_menu.png	Wireless confirmation prompts via 0x02066B64 (tagged 0x7F -> Font 2 digraphs, <=30 EN chars)
+gallery_bgm	none	22	work/qa/boxes/camp_gallery_bgm.png	Gallery BGM list row; same gold bar as gallery_char -> 22 cells (154 px)
+gallery_cat	none	20	work/qa/boxes/shop_card.png	Gallery Shop category row (with icon); same width as camp menu row -> 20 cells (140 px)
+gallery_char	none	22	work/qa/boxes/camp_gallery_char.png	Gallery Character list row (no icon); ruler fits 22 cells (154 px), char 23 crosses border
+item_desc	self	18	work/qa/boxes/camp_items.png	Top-screen item description beside sword icon; auto-wraps at 18 cells (x=0x68..0xE0 = 126 px); pre-wrap EN <=18
+item_name	none	17	work/qa/boxes/camp_items.png	Item list row (Camp & Shop); ruler cell 18 touches quantity digit -> max 17 cells (119 px)
+map_name	none	12	work/qa/boxes/camp_menu.png	Bottom-left location box (centered, 84 px interior); ruler fits 12 cells (JP max 12)
+menu_desc	self	28	work/qa/boxes/title_newgame_warn.png	Multi-line camp/config/gallery description box (x=0x20..0xE0); auto-wraps at 28 cells; pre-wrap EN <=28
+menu_header	none	12	work/qa/boxes/camp_menu.png	Camp/shop labels shown in both menu row (20) and bottom-left box (12); takes smaller budget = 12 cells
+popup_msg	self	28	work/qa/boxes/title_newgame_warn.png	Multi-line warning/save popup (x=0x20..0xE0); auto-wraps at 28 cells (196 px); pre-wrap EN <=28
+ui_prompt	none	28	work/qa/boxes/shop_item.png	1-line top gold prompt bar (Shop / Battle Pre / Title); auto-wraps onto border at 29 -> max 28 cells
