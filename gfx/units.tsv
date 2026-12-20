@@ -1,0 +1,259 @@
+# graphics-text units (docs/re/graphics.md); tools/gfx.py
+unit	kind	ref	group	jp
+bgd_eyecatch01	bgd	graph/#01.bgd	title	ツバサクロニクル logo
+bgd_eyecatch03	bgd	graph/#03.bgd	title	ツバサクロニクル logo
+bgd_eyecatch04	bgd	graph/#04.bgd	title	ツバサクロニクル logo
+bgd_eyecatch05	bgd	graph/#05.bgd	title	ツバサクロニクル logo
+bgd_eyecatch06	bgd	graph/#06.bgd	title	ツバサクロニクル logo
+bgd_btl_point_bg0	bgd	graph/btl_point_bg0.bgd	screens	Level / 攻撃力 / 防御力 / 残りポイント
+bgd_mes_deck	bgd	graph/mes_deck.bgd	screens	注意！ / デッキ内のカードの枚数が１６枚ありません。 / デッキ内のカードの枚数は１６枚になるようにしてください。
+bgd_mes_gomi	bgd	graph/mes_gomi.bgd	screens	注意！ / ごみ箱にカードが入っています。 / このまま編集を終了すると、ごみ箱内のカードはなくなります。 / 編集を終了しますか？
+bgd_t_double01	bgd	graph/t_double01.bgd	tutorial	決定 button
+bgd_t_double02	bgd	graph/t_double02.bgd	tutorial	決定 button
+bgd_t_double03	bgd	graph/t_double03.bgd	tutorial	決定 button
+bgd_t_double04	bgd	graph/t_double04.bgd	tutorial	決定 button
+bgd_t_hensyu01	bgd	graph/t_hensyu01.bgd	tutorial	バトル開始 / デッキ編集
+bgd_t_hensyu02	bgd	graph/t_hensyu02.bgd	tutorial	バトル開始 / デッキ編集
+bgd_t_hensyu03	bgd	graph/t_hensyu03.bgd	tutorial	持ち物 / デッキ / 攻順 / 小狼 / サクラ / 桃矢 / 雪兎 / 編集終了
+bgd_t_hensyu04	bgd	graph/t_hensyu04.bgd	tutorial	持ち物 / デッキ / 攻順 / 小狼 / サクラ / 桃矢 / 雪兎 / 編集終了
+bgd_t_hensyu05	bgd	graph/t_hensyu05.bgd	tutorial	持ち物 / デッキ / 攻順 / 小狼 / サクラ / 桃矢 / 雪兎 / 編集終了
+bgd_t_hensyu06	bgd	graph/t_hensyu06.bgd	tutorial	持ち物 / デッキ / 攻順 / 小狼 / サクラ / 桃矢 / 雪兎 / 編集終了
+bgd_t_sitagamen05	bgd	graph/t_sitagamen05.bgd	tutorial	決定 button
+bgd_t_tokusyu01	bgd	graph/t_tokusyu01.bgd	tutorial	桃矢 / クロウ国 / 攻撃力 / 防御力 / 発動条件 / 引いた時 / 特殊能力 / HP20回復
+bgd_t_tokusyu02	bgd	graph/t_tokusyu02.bgd	tutorial	桃矢 / クロウ国 / 攻撃力 / 防御力 / 発動条件 / 引いた時 / 特殊能力 / HP20回復
+bgd_t_tokusyu03	bgd	graph/t_tokusyu03.bgd	tutorial	桃矢 / クロウ国 / 攻撃力 / 防御力 / 発動条件 / 引いた時 / 特殊能力 / HP20回復
+obj_017	obj	17	title	ちゃぷたー1
+obj_135	obj	135	buttons	もどる
+obj_136	obj	136	buttons	もどる
+obj_137	obj	137	buttons	終了
+obj_138	obj	138	buttons	終了
+obj_139	obj	139	buttons	買う
+obj_140	obj	140	buttons	買う
+obj_141	obj	141	buttons	決定
+obj_142	obj	142	buttons	決定
+obj_143	obj	143	buttons	購入
+obj_144	obj	144	buttons	購入
+obj_145	obj	145	buttons	セーブ
+obj_146	obj	146	buttons	セーブ
+obj_147	obj	147	buttons	売る
+obj_148	obj	148	buttons	売る
+obj_149	obj	149	buttons	やめる
+obj_150	obj	150	buttons	やめる
+obj_151	obj	151	buttons	決定
+obj_152	obj	152	buttons	決定
+obj_166	obj	166	buttons	はじめから
+obj_167	obj	167	buttons	はじめから
+obj_168	obj	168	buttons	ヘルプカード
+obj_169	obj	169	buttons	ヘルプカード
+obj_170	obj	170	buttons	もらう
+obj_171	obj	171	buttons	もらう
+obj_172	obj	172	buttons	次へ
+obj_173	obj	173	buttons	次へ
+obj_174	obj	174	buttons	再選択
+obj_175	obj	175	buttons	再選択
+obj_176	obj	176	buttons	通信対戦
+obj_177	obj	177	buttons	通信対戦
+obj_178	obj	178	buttons	カードトレード
+obj_179	obj	179	buttons	カードトレード
+obj_180	obj	180	buttons	続ける
+obj_181	obj	181	buttons	続ける
+obj_182	obj	182	buttons	つづきから
+obj_183	obj	183	buttons	つづきから
+obj_184	obj	184	buttons	つづきから
+obj_185	obj	185	buttons	ストーリーモード
+obj_187	obj	187	buttons	ストーリーモード
+obj_186	obj	186	buttons	通信モード
+obj_192	obj	192	buttons	注意！
+obj_262	obj	262	buttons	決定
+obj_263	obj	263	buttons	決定
+obj_195	obj	195	title	©CLAMP・講談社/NHK・NEP / ©ARIKA / 開発：アリカ＆キャビア
+obj_196	obj	196	title	ツバサクロニクル logo
+obj_283	obj	283	battle	カードを選択してください
+obj_284	obj	284	battle	次へ
+obj_285	obj	285	battle	捨て札がありません
+obj_286	obj	286	battle	デッキがありません
+obj_289	obj	289	battle	延長戦に入ります！
+obj_295	obj	295	battle	バトル開始
+obj_296	obj	296	battle	バトル開始
+obj_297	obj	297	battle	デッキ編集
+obj_298	obj	298	battle	デッキ編集
+obj_303	obj	303	battle	編集終了
+obj_304	obj	304	battle	編集終了
+obj_305	obj	305	battle	決定
+obj_306	obj	306	battle	決定
+obj_315	obj	315	battle	持ち物
+obj_318	obj	318	battle	持ち物
+obj_316	obj	316	battle	デッキ
+obj_319	obj	319	battle	デッキ
+obj_317	obj	317	battle	ごみ箱
+obj_320	obj	320	battle	ごみ箱
+obj_321	obj	321	battle	攻順
+obj_327	obj	327	battle	攻順
+obj_322	obj	322	battle	防順
+obj_328	obj	328	battle	防順
+obj_323	obj	323	battle	LV順
+obj_329	obj	329	battle	LV順
+obj_324	obj	324	battle	国順
+obj_330	obj	330	battle	国順
+obj_325	obj	325	battle	名順
+obj_331	obj	331	battle	名順
+obj_326	obj	326	battle	☆順
+obj_332	obj	332	battle	☆順
+obj_337	obj	337	battle	攻撃力
+obj_341	obj	341	battle	攻撃力
+obj_338	obj	338	battle	防御力
+obj_342	obj	342	battle	防御力
+obj_519	obj	519	battle	ジャッジ
+obj_520	obj	520	battle	Ｖカードマッチ
+obj_532	obj	532	battle	ターン
+obj_549	obj	549	battle	攻撃力
+obj_550	obj	550	battle	防御力
+obj_554	obj	554	battle	回復
+obj_555	obj	555	battle	特殊能力 無効化
+obj_556	obj	556	battle	カード並び替え
+obj_563	obj	563	battle	発動条件
+obj_564	obj	564	battle	特殊能力
+obj_443	obj	443	names	小狼
+obj_444	obj	444	names	サクラ
+obj_445	obj	445	names	桃矢
+obj_446	obj	446	names	雪兎
+obj_447	obj	447	names	藤隆
+obj_448	obj	448	names	サクラの父
+obj_449	obj	449	names	女主人
+obj_450	obj	450	names	遺跡調査員
+obj_451	obj	451	names	国民
+obj_452	obj	452	names	警備兵
+obj_453	obj	453	names	飛王兵
+obj_454	obj	454	names	黒鋼
+obj_455	obj	455	names	知世
+obj_456	obj	456	names	蘇摩
+obj_457	obj	457	names	刺客
+obj_458	obj	458	names	次元の魔女
+obj_459	obj	459	names	四月一日
+obj_460	obj	460	names	マル
+obj_461	obj	461	names	モロ
+obj_462	obj	462	names	モコナ(白)
+obj_463	obj	463	names	モコナ(黒)
+obj_464	obj	464	names	ファイ
+obj_465	obj	465	names	チィ
+obj_466	obj	466	names	アシュラ王
+obj_467	obj	467	names	空汰
+obj_468	obj	468	names	嵐
+obj_469	obj	469	names	笙悟
+obj_470	obj	470	names	蟹夫
+obj_471	obj	471	names	正義
+obj_472	obj	472	names	蟹夫の手下
+obj_473	obj	473	names	蟹夫の手下
+obj_474	obj	474	names	親衛隊
+obj_475	obj	475	names	プリメーラ
+obj_476	obj	476	names2	炎の巧断
+obj_477	obj	477	names2	水の巧断
+obj_478	obj	478	names2	中華巧断
+obj_479	obj	479	names2	竜の巧断
+obj_480	obj	480	names2	甲殻巧断
+obj_481	obj	481	names2	風の巧断
+obj_482	obj	482	names2	翼竜巧断
+obj_483	obj	483	names2	声の巧断
+obj_484	obj	484	names2	チュニャン
+obj_485	obj	485	names2	タンバル
+obj_486	obj	486	names2	ブルガル
+obj_487	obj	487	names2	キィシム
+obj_488	obj	488	names2	チェニャン
+obj_489	obj	489	names2	密偵衆
+obj_490	obj	490	names2	密偵衆
+obj_491	obj	491	names2	密偵衆
+obj_492	obj	492	names2	おやじさん
+obj_493	obj	493	names2	秘術兵
+obj_494	obj	494	names2	町の勇士
+obj_495	obj	495	names2	兵士
+obj_496	obj	496	names2	怪物
+obj_497	obj	497	names2	カイル
+obj_498	obj	498	names2	グロサム
+obj_499	obj	499	names2	エメロード姫
+obj_500	obj	500	names2	若者
+obj_501	obj	501	names2	町長
+obj_502	obj	502	names2	店主
+obj_503	obj	503	names2	女の子
+obj_504	obj	504	names2	母親
+obj_505	obj	505	names2	町の人
+obj_506	obj	506	names2	男の子
+obj_507	obj	507	names2	飛王
+obj_508	obj	508	names2	星火
+obj_509	obj	509	worlds	クロウ国
+obj_510	obj	510	worlds	ニホン国
+obj_511	obj	511	worlds	日本
+obj_512	obj	512	worlds	セレス国
+obj_513	obj	513	worlds	ハンシン共和国
+obj_514	obj	514	worlds	ナユタヤ国
+obj_515	obj	515	worlds	ジェイド国
+obj_516	obj	516	worlds	？？？
+obj_658	obj	658	worlds	クロウ国
+obj_720	obj	720	worlds	ニホン国
+obj_730	obj	730	worlds	セレス国
+obj_752	obj	752	worlds	ハンシン共和国
+obj_847	obj	847	worlds	ナユタヤ国
+obj_894	obj	894	worlds	ジェイド国
+w4_1A196C	w4	0x1A196C:1536:0x1A18AC	wireless	ルームを作る
+w4_1A1F6C	w4	0x1A1F6C:1536:0x1A18CC	wireless	ルームを探す
+w4_1A3550	w4	0x1A3550:1024:0x1A18AC	wireless	決定
+w4_1A3950	w4	0x1A3950:1280:0x1A18AC	wireless	もどる
+w4_1A3E50	w4	0x1A3E50:1280:0x1A18AC	wireless	終了
+w4_1A4350	w4	0x1A4350:1280:0x1A18AC	wireless	やめる
+w4_1A4850	w4	0x1A4850:1280:0x1A18AC	wireless	もらう
+w4_1A4D50	w4	0x1A4D50:1280:0x1A18AC	wireless	再選択
+w4_1A5250	w4	0x1A5250:1280:0x1A18AC	wireless	続ける
+w4_1A5750	w4	0x1A5750:1536:0x1A2DB4	wireless	通信対戦
+w4_1A5D50	w4	0x1A5D50:1536:0x1A2DD4	wireless	カードトレード
+w4_1A6350	w4	0x1A6350:1536:0x1A2DF4	wireless	ヘルプカード
+swf_289	swf	289	swf_battle	攻
+swf_290	swf	290	swf_battle	撃
+swf_291	swf	291	swf_battle	力
+swf_292	swf	292	swf_battle	防
+swf_293	swf	293	swf_battle	御
+swf_325	swf	325	swf_battle	回
+swf_326	swf	326	swf_battle	復
+swf_375	swf	375	swf_battle	ターン
+swf_294	swf	294	swf_attacks	・
+swf_295	swf	295	swf_attacks	地
+swf_296	swf	296	swf_attacks	竜
+swf_297	swf	297	swf_attacks	陣
+swf_298	swf	298	swf_attacks	円
+swf_299	swf	299	swf_attacks	舞
+swf_300	swf	300	swf_attacks	天
+swf_301	swf	301	swf_attacks	魔
+swf_302	swf	302	swf_attacks	昇
+swf_303	swf	303	swf_attacks	龍
+swf_304	swf	304	swf_attacks	閃
+swf_305	swf	305	swf_attacks	破
+swf_306	swf	306	swf_attacks	魔
+swf_307	swf	307	swf_attacks	竜
+swf_308	swf	308	swf_attacks	王
+swf_309	swf	309	swf_attacks	刃
+swf_310	swf	310	swf_attacks	蟹
+swf_311	swf	311	swf_attacks	鍋
+swf_312	swf	312	swf_attacks	旋
+swf_313	swf	313	swf_attacks	回
+swf_314	swf	314	swf_attacks	動
+swf_315	swf	315	swf_attacks	落
+swf_316	swf	316	swf_attacks	喰
+swf_317	swf	317	swf_attacks	砲
+swf_318	swf	318	swf_attacks	台
+swf_327	swf	327	swf_battle	特
+swf_328	swf	328	swf_battle	殊
+swf_329	swf	329	swf_battle	能
+swf_330	swf	330	swf_battle	力
+swf_331	swf	331	swf_battle	無
+swf_332	swf	332	swf_battle	効
+swf_333	swf	333	swf_battle	化
+swf_334	swf	334	swf_battle	カ
+swf_335	swf	335	swf_battle	ー
+swf_336	swf	336	swf_battle	ド
+swf_337	swf	337	swf_battle	並
+swf_338	swf	338	swf_battle	び
+swf_339	swf	339	swf_battle	替
+swf_340	swf	340	swf_battle	え
+swf_341	swf	341	swf_battle	使
+swf_342	swf	342	swf_battle	用
+swf_343	swf	343	swf_battle	禁
+swf_344	swf	344	swf_battle	止
+swf_725	swf	725	title	ツバサクロニクル logo

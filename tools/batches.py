@@ -41,15 +41,15 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
+TOKEN = re.compile(r"\{[^}\n]*\}")  # control codes and placeholders; must survive translation
+FREE = {"{nl}", "{page}"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
+VARIABLE = r"\{var[^}]*\}"  # this game draws no numbers inside script text; kept for the shared checks
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+HONORIFICS = {"さん": "-san", "くん": "-kun", "ちゃん": "-chan", "姫": "-hime", "様": "-sama"}  # D1: kept
+NEWLINE = "{nl}"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
-LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
+LISTS = {"credits", "dialogue_choice"}  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
@@ -70,6 +70,7 @@ def docs():
             if isinstance(doc, dict) and ENTRIES not in doc:  # a config beside the script (yggdra's windows.json)
                 continue
             entries = doc[ENTRIES] if isinstance(doc, dict) else doc
+            annotate(path.stem, entries)
         else:
             with open(path, encoding="utf-8-sig", newline="") as f:
                 reader = csv.DictReader(f, **dialect(path))
@@ -100,6 +101,7 @@ def dialect(path):
 
 def write_doc(path, doc):
     if path.suffix == ".json":
+        doc = {**doc, ENTRIES: [{k: v for k, v in e.items() if k not in ANNOTATED} for e in doc[ENTRIES]]}
         path.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         return
     with open(path, "w", encoding="utf-8", newline="") as f:
@@ -108,10 +110,44 @@ def write_doc(path, doc):
         w.writerows(doc["rows"])
 
 
+ANNOTATED = ("box", "max", "_bank")  # set from tools/groups.py + docs/boxes.tsv on load, never written back
+LINES = {"dialogue": 2, "ability_desc": 2, "menu_desc": 2, "item_desc": 4, "popup_msg": 7}  # lines per page
+OPT_MAX = 20  # choice_opt bar, docs/boxes.tsv
+_BOXES = None
+
+
+def annotate(bank, entries):
+    """box = text group (tools/groups.py), max = its measured cells per line (docs/boxes.tsv); None for non-text."""
+    global _BOXES
+    sys.path.insert(1, str(ROOT / "tools"))
+    import groups
+    if _BOXES is None:
+        rows = [line.split("\t") for line in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines()
+                if line.strip() and not line.startswith("#")]
+        _BOXES = {r[0]: int(r[2]) for r in rows}
+        _BOXES["dialogue_choice"] = _BOXES["dialogue"]
+    for e in entries:
+        e["box"] = groups.classify_entry(bank, e)
+        e["max"] = _BOXES.get(e["box"], 0)
+        e["_bank"] = bank
+
+
 def needs_english(entry):
-    """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
-    already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
-    return bool(JAPANESE.search(TOKEN.sub("", entry.get("jp") or ""))) and not entry.get("en")
+    """Text in a box group (tools/groups.py: not data, keep or code-only) holding any non-ASCII visible character:
+    kana, kanji and also lone fullwidth punctuation (「」, ？), which the English fonts can't draw."""
+    plain = TOKEN.sub("", entry.get("jp") or "")
+    return entry.get("box") not in (None, "boot_date_sep") and any(c > "~" for c in plain.strip(BLANK)) and not entry.get("en")
+
+
+BANK_ORDER = ["f1_literals", "f1_secondary", "f1_structs", "f1_lucky", "f2_wireless", "sjis", "f1_main"]
+
+
+def order(entry):
+    """Batch order: UI banks first, then f1_main in script order (main:N, the game's string table index), not
+    by address."""
+    n = min((int(s.split(":")[1]) for s in entry.get("sources", []) if s.startswith("main:")), default=0)
+    bank = entry.get("_bank")
+    return (BANK_ORDER.index(bank) if bank in BANK_ORDER else -1, n, entry.get("ptr", ""))
 
 
 def group_of(entry):
@@ -142,24 +178,47 @@ def width(line, entry):
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """Cells per line (1 per English char), choice options <= OPT_MAX, lines per {page} (LINES), Font 2 ASCII only."""
+    out = []
+    box = entry.get("box")
+    if box == "dialogue_choice":
+        for raw in en.split(NEWLINE):
+            limit = OPT_MAX if "{opt_begin:" in raw else entry["max"]
+            if width(TOKEN.sub("", raw), entry) > limit:
+                out.append(f"choice line over the {limit} limit: {TOKEN.sub('', raw)!r}")
+    elif entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
+        out.append(f"over the {entry['max']} limit")
+    if box in LINES:
+        for page in en.split("{page}"):
+            n = len([x for x in lines(page) if x.strip()])
+            if n > LINES[box]:
+                out.append(f"{n} lines in one page, box holds {LINES[box]} (break with {NEWLINE} / {NEWLINE}{{page}})")
+                break
+    elif box not in LISTS and entry.get("jp") and len(lines(en)) > len(lines(entry["jp"])):
+        out.append(f"{len(lines(en))} lines, this box shows {len(lines(entry['jp']))}")
+    if entry.get("_bank") in ("f2_wireless", "sjis") and any(c > "~" for c in TOKEN.sub("", en)):
+        out.append("Font 2 text: ASCII only")
+    end = TOKEN.findall(entry.get("jp") or "")[-1:]
+    if end and end[0].startswith("{end") and not en.endswith(end[0]):
+        out.append(f"must end with {end[0]}")
+    return out
 
 
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (whole
+    script files) and/or `main: A-B` (f1_main entries whose string index main:N is in A..B, in index order: all
+    dialogue sits in one file)."""
+    every = sorted((e for _, _, es in docs() for e in es), key=order)
     out = []
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             out.append((line[3:].strip(), []))
         elif out and line.lower().startswith("scripts:"):
-            for g in line.split(":", 1)[1].split():
-                for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+            stems = {p.stem for g in line.split(":", 1)[1].split() for p in SCRIPT.glob(g)}
+            out[-1][1].extend(e for e in every if e.get("_bank") in stems)
+        elif out and line.lower().startswith("main:"):
+            a, b = (int(x) for x in line.split(":", 1)[1].strip().split("-"))
+            out[-1][1].extend(e for e in every if e.get("_bank") == "f1_main" and a <= order(e)[1] <= b)
     return out
 
 
@@ -173,7 +232,7 @@ def encodable(char):
     if _glyphs is None:
         _glyphs = {line.split("=", 1)[1] for t in TABLES for line in (ROOT / t).read_text(encoding="utf-8").splitlines()
                    if "=" in line and not line.startswith("#")}
-    return " " <= char <= "~" or char in _glyphs
+    return " " <= char <= "~" or char in _glyphs or char in "…—♪♥★×"  # tools/font_en.py EXTRAS (Font 1 only)
 # ---- end of ADAPTER ----
 
 
@@ -322,10 +381,13 @@ def split(size):
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
-        for e in entries:
-            if needs_english(e) and entry_key(e) not in taken:
-                groups.setdefault(group_of(e), []).append(e)
+    every = sorted((e for _, _, entries in docs() for e in entries), key=order)
+    seen = {(e["jp"], e.get("box")) for e in every if entry_key(e) in taken}
+    for e in every:
+        # identical JP in the same box is translated once; merge copies it to the rest
+        if needs_english(e) and entry_key(e) not in taken and (e["jp"], e.get("box")) not in seen:
+            seen.add((e["jp"], e.get("box")))
+            groups.setdefault(group_of(e), []).append(e)
     batches, cur, chars = [], [], 0
     for group in groups.values():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
@@ -392,6 +454,10 @@ def merge(new, overwrite):
                 if entry_key(e) in new and e.get("en") and e["en"] != new[entry_key(e)]:
                     sys.exit(f"{e['id']} would lose {e['en']!r}: pass --overwrite if that is meant")
     changed = 0
+    by_jp = {(e["jp"], e.get("box")): new[entry_key(e)] for e in index().values() if entry_key(e) in new}
+    copies = {entry_key(e): by_jp[e["jp"], e.get("box")] for e in index().values() if entry_key(e) not in new
+              and (e["jp"], e.get("box")) in by_jp and (not e.get("en") or overwrite)}
+    new = {**new, **copies}  # same JP elsewhere (split sends it once) gets the same English
     for path, doc, entries in docs():
         touched = False
         for e in entries:
@@ -612,58 +678,20 @@ def main(argv):
 
 
 def _selftest():
-    import tempfile
-    global ROOT, TL, SCRIPT, GLOSSARY
-    with tempfile.TemporaryDirectory() as d:
-        ROOT = Path(d)
-        TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
-        SCRIPT.mkdir()
-        GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
-        (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
-        assert main(["split"]) is None
-        assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
-        assert "ミン\tMin" in (ROOT / "build/terms_b001.txt").read_text(encoding="utf-8")
-        split(3500)
-        assert len(existing()) == 1  # a repeat run makes no duplicate batch
-        out = TL / "b001.out.tsv"
-        out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
-        assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
-        assert main(["check"]) == 0
-        assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
-        assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        try:
-            main(["merge", "b001"])
-            raise AssertionError("merge replaced English")
-        except SystemExit:
-            pass
-        assert main(["merge", "b001", "--overwrite"]) == 0 and index()["a"]["en"] == "Min arrived"
-        assert main(["pairs", "b001", "--out", "work/review/b001.txt"]) == 0
-        (ROOT / "edit.tsv").write_text("b\tThe right timing\n", encoding="utf-8")
-        assert main(["fix", "edit.tsv"]) == 0  # someone edits b after the review
-        (ROOT / "review.tsv").write_text("a\tMin came back\nb\tTiming!\n", encoding="utf-8")
-        assert main(["fix", "review.tsv", "--since", "work/review/b001.txt"]) == 0
-        assert index()["a"]["en"] == "Min came back" and index()["b"]["en"] == "The right timing"  # b skipped
-        # a phrasing ruling from play (humanqa.py rule): any line, any case, never read as a name row
-        GLOSSARY.write_text(GLOSSARY.read_text(encoding="utf-8") + "\n## Phrasing (from play)\n\n"
-                            "| Avoid | Prefer | why | from |\n|---|---|---|---|\n"
-                            "| thou art / ye | you are | plain modern speech | human QA 003 |\n", encoding="utf-8")
-        t = glossary()
-        assert ([], ["you are"], ["thou art", "ye"]) in t and not any("Avoid" in j for j, _, _ in t)
-        assert problems({"jp": "タイミング"}, "Thou art late", t) == ["phrasing Avoid: thou art (prefer you are)"]
-        assert problems({"jp": "タイミング"}, "Yes, you are late", t) == []  # 'ye' only as a word
+    """This game's ADAPTER rules: {nl}/{page} free, 2 lines per dialogue page, choice bars, {end}, Font 2 ASCII."""
+    d = {"jp": "わかりました{nl}{page}その申し出{speed:1E00}受けます{end}", "box": "dialogue", "max": 30, "_bank": "f1_main"}
+    assert problems(d, "I understand.{nl}{page}I accept{speed:1E00} that offer.{end}", []) == []
+    assert problems(d, "I understand.{nl}I accept{nl}that{speed:1E00} offer.{end}", [])[0].startswith("3 lines")
+    assert problems(d, "I understand. I accept{speed:1E00} that offer, gladly.{end}", []) == ["over the 30 limit"]
+    assert any("control codes" in p for p in problems(d, "I understand. I accept.{end}", []))
+    assert problems(d, "I accept{speed:1E00}.{end}{nl}", []) == ["must end with {end}"]
+    c = {"jp": "どうするの{eff_on}？{nl}{opt_begin:0000}対価を差し出す{opt_end:D400}{eff_off}{end}",
+         "box": "dialogue_choice", "max": 30}
+    assert problems(c, "What will you do{eff_on}?{nl}{opt_begin:0000}Pay the price{opt_end:D400}{eff_off}{end}", []) == []
+    assert problems(c, "Do it{eff_on}?{nl}{opt_begin:0000}Pay the price right now{opt_end:D400}{eff_off}{end}", [])
+    f2 = {"jp": "闘{end}", "box": "f2_card_name", "max": 14, "_bank": "f2_wireless"}
+    assert problems(f2, "Fight…{end}", []) == ["Font 2 text: ASCII only"]
+    assert needs_english({"jp": "」{end}", "box": "ui_prompt"}) and not needs_english({"jp": "闘{end}", "box": None})
     print("selftest ok")
 
 

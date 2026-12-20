@@ -13,8 +13,8 @@
     "code:00CD6C"
    ],
    "jp": "」{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "\"{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D104",
@@ -26,8 +26,8 @@
     "code:00CD54"
    ],
    "jp": "」{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "\"{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1B0",
@@ -39,8 +39,8 @@
     "code:03192C"
    ],
    "jp": "オン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "On{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D330",
@@ -52,8 +52,8 @@
     "code:031928"
    ],
    "jp": "オフ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Off{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4F0",
@@ -67,8 +67,8 @@
     "code:03098C"
    ],
    "jp": "設定{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Settings{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D598",
@@ -80,8 +80,8 @@
     "code:03F474"
    ],
    "jp": "枚を{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "x{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D838",
@@ -93,8 +93,8 @@
     "code:029B70"
    ],
    "jp": "カード{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cards{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DC20",
@@ -108,8 +108,8 @@
     "code:030118"
    ],
    "jp": "セーブ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DF80",
@@ -121,8 +121,8 @@
     "code:03F460"
    ],
    "jp": "コイン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Coins{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DFB0",
@@ -147,8 +147,8 @@
     "code:060E1C"
    ],
    "jp": "HPが{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "HP is now{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F098",
@@ -160,8 +160,8 @@
     "code:05F550"
    ],
    "jp": "カードは{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cards:{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FBD8",
@@ -175,8 +175,8 @@
     "code:023930"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FCD4",
@@ -188,8 +188,8 @@
     "code:060E08"
    ],
    "jp": "レベルが{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Level rose to{end}",
+   "status": "done"
   },
   {
    "id": "f1_150BF8",
@@ -203,8 +203,8 @@
     "code:02CF94"
    ],
    "jp": "アイテム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Items{end}",
+   "status": "done"
   },
   {
    "id": "f1_151450",
@@ -218,8 +218,8 @@
     "code:0608F4"
    ],
    "jp": "カードが{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cards now{end}",
+   "status": "done"
   },
   {
    "id": "f1_15157C",
@@ -231,8 +231,8 @@
     "code:029B58"
    ],
    "jp": "メニュー{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Menu{end}",
+   "status": "done"
   },
   {
    "id": "f1_151A44",
@@ -246,8 +246,8 @@
     "code:02F090"
    ],
    "jp": "ギャラリー{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Gallery{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D68",
@@ -259,8 +259,8 @@
     "code:02CF78"
    ],
    "jp": "を使った。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " was used.{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D8C",
@@ -272,8 +272,8 @@
     "code:03096C"
    ],
    "jp": "バトル演出{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Battle Effects{end}",
+   "status": "done"
   },
   {
    "id": "f1_15223C",
@@ -285,8 +285,8 @@
     "code:028AE4"
    ],
    "jp": "を売った。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " was sold.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15273C",
@@ -298,8 +298,8 @@
     "code:00CD58"
    ],
    "jp": "を手に入れた{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " obtained{end}",
+   "status": "done"
   },
   {
    "id": "f1_15297C",
@@ -311,8 +311,8 @@
     "code:00CD68"
    ],
    "jp": "カード{color:0600}「{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Card {color:0600}\"{end}",
+   "status": "done"
   },
   {
    "id": "f1_15298C",
@@ -324,8 +324,8 @@
     "code:00CD70"
    ],
    "jp": "を手に入れた{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " obtained{end}",
+   "status": "done"
   },
   {
    "id": "f1_15299C",
@@ -337,8 +337,8 @@
     "code:011DDC"
    ],
    "jp": "エンディング{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ending{end}",
+   "status": "done"
   },
   {
    "id": "f1_152B0C",
@@ -350,8 +350,8 @@
     "code:03F478"
    ],
    "jp": "手に入れた。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "obtained.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15394C",
@@ -363,8 +363,8 @@
     "code:060E24"
    ],
    "jp": "になりました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": ".{end}",
+   "status": "done"
   },
   {
    "id": "f1_153A7C",
@@ -376,8 +376,8 @@
     "code:02294C"
    ],
    "jp": "を手に入れた。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " obtained.{end}",
+   "status": "done"
   },
   {
    "id": "f1_153C0C",
@@ -389,8 +389,8 @@
     "code:00CD4C"
    ],
    "jp": "アイテム{color:0200}「{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Item {color:0200}\"{end}",
+   "status": "done"
   },
   {
    "id": "f1_153C4C",
@@ -402,8 +402,8 @@
     "code:05DC18"
    ],
    "jp": "してください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": ", please.{end}",
+   "status": "done"
   },
   {
    "id": "f1_153EEC",
@@ -415,8 +415,8 @@
     "code:0269F0"
    ],
    "jp": "を手に入れた！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " obtained!{end}",
+   "status": "done"
   },
   {
    "id": "f1_154298",
@@ -428,8 +428,8 @@
     "code:017498"
    ],
    "jp": "ラッキーキャラは{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lucky character is{end}",
+   "status": "done"
   },
   {
    "id": "f1_15434C",
@@ -441,8 +441,8 @@
     "code:029B8C"
    ],
    "jp": "設定を行います。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Change the settings.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1544A0",
@@ -454,8 +454,8 @@
     "code:027C98"
    ],
    "jp": "何個売りますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sell how many?{end}",
+   "status": "done"
   },
   {
    "id": "f1_1544B4",
@@ -467,8 +467,8 @@
     "code:021810"
    ],
    "jp": "どれにしますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Which one?{end}",
+   "status": "done"
   },
   {
    "id": "f1_1544C8",
@@ -480,8 +480,8 @@
     "code:01953C"
    ],
    "jp": "ロードしました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Load complete.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1544DC",
@@ -493,8 +493,8 @@
     "code:02CF90"
    ],
    "jp": "を使用しますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": ": Use it?{end}",
+   "status": "done"
   },
   {
    "id": "f1_154C34",
@@ -506,8 +506,8 @@
     "code:060E18"
    ],
    "jp": "に上がりました！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "!{end}",
+   "status": "done"
   },
   {
    "id": "f1_154DC4",
@@ -519,8 +519,8 @@
     "code:025A14"
    ],
    "jp": "何個買いますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Buy how many?{end}",
+   "status": "done"
   },
   {
    "id": "f1_1550D0",
@@ -536,8 +536,8 @@
     "code:02F0AC"
    ],
    "jp": "セーブしています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save in progress...{end}",
+   "status": "done"
   },
   {
    "id": "f1_155238",
@@ -549,8 +549,8 @@
     "code:019534"
    ],
    "jp": "ロードしています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Loading...{end}",
+   "status": "done"
   },
   {
    "id": "f1_15574C",
@@ -562,8 +562,8 @@
     "code:021814"
    ],
    "jp": "商品がありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "No items for sale.{end}",
+   "status": "done"
   },
   {
    "id": "f1_155828",
@@ -575,8 +575,8 @@
     "code:05F554"
    ],
    "jp": "特殊能力を覚えた！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Learned a special ability!{end}",
+   "status": "done"
   },
   {
    "id": "f1_155A80",
@@ -590,8 +590,8 @@
     "code:02395C"
    ],
    "jp": "お金が足りません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Not enough money.{end}",
+   "status": "done"
   },
   {
    "id": "f1_155E90",
@@ -603,8 +603,8 @@
     "code:041274"
    ],
    "jp": "延長戦に入ります！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Going into overtime!{end}",
+   "status": "done"
   },
   {
    "id": "f1_1561F4",
@@ -616,8 +616,8 @@
     "code:030988"
    ],
    "jp": "設定を変更しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Settings changed.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15623C",
@@ -633,8 +633,8 @@
     "code:01B4C0"
    ],
    "jp": "画面をタッチしてね。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touch the screen!{end}",
+   "status": "done"
   },
   {
    "id": "f1_15710C",
@@ -646,8 +646,8 @@
     "code:02181C"
    ],
    "jp": "すでに持っています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You already have this.{end}",
+   "status": "done"
   },
   {
    "id": "f1_157334",
@@ -663,8 +663,8 @@
     "code:03010C"
    ],
    "jp": "セーブが終わりました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save complete.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1575EC",
@@ -676,8 +676,8 @@
     "code:017494"
    ],
    "jp": "今日のラッキーカラーは{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Today's lucky color is{end}",
+   "status": "done"
   },
   {
    "id": "f1_15761C",
@@ -689,8 +689,8 @@
     "code:029B7C"
    ],
    "jp": "アイテムを使用します。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Use an item.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15764C",
@@ -702,8 +702,8 @@
     "code:02BEA8"
    ],
    "jp": "アイテムがありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You have no items.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15848C",
@@ -717,8 +717,8 @@
     "code:0608F8"
    ],
    "jp": "レベルアップしました！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Level up!{end}",
+   "status": "done"
   },
   {
    "id": "f1_158AA4",
@@ -730,8 +730,8 @@
     "code:033164"
    ],
    "jp": "しばらくお待ちください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please wait a moment.{end}",
+   "status": "done"
   },
   {
    "id": "f1_158B4C",
@@ -756,8 +756,8 @@
     "code:01B510"
    ],
    "jp": "モードを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please select a mode.{end}",
+   "status": "done"
   },
   {
    "id": "f1_159620",
@@ -769,8 +769,8 @@
     "code:023960"
    ],
    "jp": "これ以上購入できません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You can't buy any more.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A0BC",
@@ -782,8 +782,8 @@
     "code:01C644"
    ],
    "jp": "メニューを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please choose from the menu.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A0D8",
@@ -795,8 +795,8 @@
     "code:029B84"
    ],
    "jp": "カードデッキを編集します。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Edit your card deck.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A0F4",
@@ -812,8 +812,8 @@
     "code:02F0B0"
    ],
    "jp": "電源を切らないでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Do not turn off the power.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A110",
@@ -825,8 +825,8 @@
     "code:023958"
    ],
    "jp": "アイテムを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please select an item.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A12C",
@@ -838,8 +838,8 @@
     "code:0269F8"
    ],
    "jp": "アイテムを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please select an item.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A1B8",
@@ -851,8 +851,8 @@
     "code:01A4D0"
    ],
    "jp": "画面をタッチしてください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please touch the screen.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A6A4",
@@ -864,8 +864,8 @@
     "code:05E404"
    ],
    "jp": "カードバトルをはじめます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "The card battle begins!{end}",
+   "status": "done"
   },
   {
    "id": "f1_15ACC4",
@@ -877,8 +877,8 @@
     "code:020278"
    ],
    "jp": "欲しい物を選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Choose what you'd like.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15ACE0",
@@ -890,8 +890,8 @@
     "code:041F00"
    ],
    "jp": "カードを選択してください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please choose a card.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15B8C4",
@@ -903,8 +903,8 @@
     "code:029B88"
    ],
    "jp": "ゲームの内容をセーブします。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save your game progress.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15B8E4",
@@ -918,8 +918,8 @@
     "code:030110"
    ],
    "jp": "このままゲームを続けますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Continue the game as is?{end}",
+   "status": "done"
   },
   {
    "id": "f1_15B924",
@@ -933,8 +933,8 @@
     "code:0630E8"
    ],
    "jp": "サクラの羽根は絶対に取り戻す{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "I'll find Sakura's feathers!{end}",
+   "status": "done"
   },
   {
    "id": "f1_15B944",
@@ -946,8 +946,8 @@
     "code:02F08C"
    ],
    "jp": "表示できるものがありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nothing to display.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15BE44",
@@ -959,8 +959,8 @@
     "code:05E408"
    ],
    "jp": "バトル開始を選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please select Start Battle.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15BFA4",
@@ -972,8 +972,8 @@
     "code:05DC14"
    ],
    "jp": "デッキ編集画面でデッキを編集{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Edit your deck on the{nl}Deck Edit screen{end}",
+   "status": "done"
   },
   {
    "id": "f1_15C4A4",
@@ -985,8 +985,8 @@
     "code:0269FC"
    ],
    "jp": "売れるアイテムがありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "No items you can sell.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15D124",
@@ -998,8 +998,8 @@
     "code:019544"
    ],
    "jp": "セーブデータが破損しています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save data is corrupted.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15D6A4",
@@ -1011,8 +1011,8 @@
     "code:05DC10"
    ],
    "jp": "デッキ枚数が16枚ありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Your deck needs 16 cards.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15E2E4",
@@ -1026,8 +1026,8 @@
     "code:0608FC"
    ],
    "jp": "ポイントを割り振ってください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please allot your points.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15E824",
@@ -1039,8 +1039,8 @@
     "code:029B80"
    ],
    "jp": "ギャラリーを見ることができます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "View the gallery.{end}",
+   "status": "done"
   },
   {
    "id": "f1_162AE4",
@@ -1054,8 +1054,8 @@
     "code:02F0A8"
    ],
    "jp": "セーブしてゲームの内容を保存しますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save your game progress?{end}",
+   "status": "done"
   },
   {
    "id": "f1_165E5C",
@@ -1067,8 +1067,8 @@
     "code:01A4CC"
    ],
    "jp": "データをセーブしてタイトル画面に戻ります。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save data and return to the{nl}title screen.{end}",
+   "status": "done"
   },
   {
    "id": "f1_16BF78",
@@ -1080,8 +1080,8 @@
     "code:030128"
    ],
    "jp": "バトル演出のオン、オフを切り替えることができます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turn Battle Effects{nl}on or off.{end}",
+   "status": "done"
   },
   {
    "id": "f1_16D49C",
@@ -1093,8 +1093,8 @@
     "code:03012C"
    ],
    "jp": "バックライトのオン、オフを切り替えることができます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Turn the backlight{nl}on or off.{end}",
+   "status": "done"
   },
   {
    "id": "f1_170216",
@@ -1123,8 +1123,8 @@
     "code:030114"
    ],
    "jp": "データを書けませんでした。{nl}電源を切って、カードを差し込み直してください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Could not write data.{nl}Turn the power off and{nl}reinsert the Game Card.{end}",
+   "status": "done"
   },
   {
    "id": "f1_178444",
@@ -1136,8 +1136,8 @@
     "code:019540"
    ],
    "jp": "データを読めませんでした。{nl}電源を切って、カードを差し込み直してください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Could not read data.{nl}Turn the power off and{nl}reinsert the Game Card.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1814F8",
@@ -1162,8 +1162,8 @@
     "code:01C654"
    ],
    "jp": "はじめから遊ぶ場合はセーブデータが上書きされます。セーブデータが上書きされると今まで持っていたカードのデータが全て消えてしまいます。はじめから遊ぶ場合は{color:0200}STARTボタン{color:0700}を押してください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Starting a new game will{nl}overwrite your save data.{nl}Once it is overwritten, all{nl}the card data you have so{nl}far will be erased. To start{nl}a new game, press the{nl}{color:0200}START Button{color:0700}.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1844D4",
@@ -1175,8 +1175,8 @@
     "code:0630B8"
    ],
    "jp": "   「ツバサクロニクル」{nl}{nl}{nl}■原作{nl}{nl}  CLAMP{nl}{nl}  いがらし寒月{nl}{nl}  大川緋芭{nl}{nl}  猫井 椿{nl}{nl}  もこな{nl}{nl}{nl}■声の出演{nl}{nl} 小狼  ：入野 自由{nl}{nl} サクラ ：牧野 由依{nl}{nl} 黒鋼  ：稲田 徹{nl}{nl} ファイ ：浪川 大輔{nl}{nl} モコナ ：菊地 美香{nl}{nl}{nl}■プロデューサー{nl}{nl} 尾形 雅治{nl}{nl}{nl}■ディレクター{nl}{nl} 有働 康夫{nl}{nl} 吉田 千恵{nl}{nl} 原田 真幸{nl}{nl}{nl}■プランナー{nl}{nl} 金 民守{nl}{nl} 江部 智香{nl}{nl} 石田 修也{nl}{nl}{nl}■プログラム制作{nl}{nl} 竹内 久徳{nl}{nl} 新谷 祐樹{nl}{nl} 吉川 勉{nl}{nl} 石指 武{nl}{nl} 西野 貴裕{nl}{nl}{nl}■グラフィック制作{nl}{nl} 細羽 淳{nl}{nl} 笹原 理恵{nl}{nl} 八代 大作{nl}{nl} 金田 理沙{nl}{nl} ●バトル OP・ED演出{nl}{nl}  森野 あるじ{nl}{nl} ●バトル 背景グラフィック{nl}{nl}  ぼんで{nl}{nl} ●アイコンデザイン{nl}{nl}  有限会社ツェナワークス{nl}{nl}{nl}■サウンド制作{nl}{nl} ●BGM{nl}{nl}  川島・×・志保{nl}{nl} ●SE{nl}{nl}  mota♪{nl}{nl}{nl}■テクニカルサポート{nl}{nl} 堀 崇真{nl}{nl} 細羽 淳{nl}{nl}{nl}■パッケージイラスト{nl}{nl} CLAMP{nl}{nl}{nl}■パッケージマニュアル{nl}    ＆アートワーク{nl}{nl} 小林 圭子{nl}{nl} 藤本 敦{nl}{nl}{nl}■制作協力{nl}{nl} 株式会社NHKエンタープライズ{nl}{nl} 株式会社講談社{nl}{nl} 株式会社ビィートレイン{nl}{nl} 株式会社パイロテクニスト{nl}{nl} ビクターエンタテインメント{nl}          株式会社{nl}{nl} 株式会社{nl} HALF H・P STUDIO{nl}{nl} 有限会社エーエムファクトリー{nl}{nl} 株式会社アフェクト{nl}{nl} 有限会社ノーマッド{nl}{nl} 有限会社ツェナワークス{nl}{nl}{nl}■スペシャルサンクス{nl}{nl} 押田 敦{nl}{nl} 中川 香織{nl}{nl}{nl} 伴 隆文{nl}{nl} 菅原 喜一郎{nl}{nl}{nl} 守岡 博{nl}{nl} 松下 富美{nl}{nl}{nl} 大川 のぶよ{nl}{nl} 藤本 清和{nl}{nl} 鹿野 都︀子{nl}{nl}{nl} 佐々木 史朗{nl}{nl}{nl} 島崎 加奈子{nl}{nl}{nl} 小野 達矢{nl}{nl} 山崎 光恵{nl}{nl}{nl} 川野 忠仁{nl}{nl} 山本 浩{nl}{nl}{nl} 染野 正道{nl}{nl} 岩崎 拓矢{nl}{nl}{nl} 小菅 暁{nl}{nl} 近藤 勝裕{nl}{nl} 北川 直樹{nl}{nl}{nl} 澤田 五郎{nl}{nl} 矢永 拓{nl}{nl} 川村 孝介{nl}{nl} 阿井 慶太{nl}{nl}{nl}■制作総指揮{nl}{nl} 三原 一郎{nl}{nl}{nl}■エグゼクティブ プロデューサー{nl}{nl} 中山 重︀雄{nl}{nl} 西谷 亮{nl}{nl}{nl}■制作{nl}{nl} アリカ＆キャビア{nl}{nl}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "   \"Tsubasa Chronicle\"{nl}{nl}{nl}* Original Story{nl}{nl}  CLAMP{nl}{nl}  Satsuki Igarashi{nl}{nl}  Ageha Ohkawa{nl}{nl}  Tsubaki Nekoi{nl}{nl}  Mokona{nl}{nl}{nl}* Voice Cast{nl}{nl} Syaoran : Miyu Irino{nl}{nl} Sakura  : Yui Makino{nl}{nl} Kurogane: Tetsu Inada{nl}{nl} Fai     : Daisuke Namikawa{nl}{nl} Mokona  : Mika Kikuchi{nl}{nl}{nl}* Producer{nl}{nl} Masaharu Ogata{nl}{nl}{nl}* Directors{nl}{nl} Yasuo Udo{nl}{nl} Chie Yoshida{nl}{nl} Masayuki Harada{nl}{nl}{nl}* Planners{nl}{nl} Minsu Kim{nl}{nl} Tomoka Ebe{nl}{nl} Shuya Ishida{nl}{nl}{nl}* Programming{nl}{nl} Hisanori Takeuchi{nl}{nl} Yuki Shintani{nl}{nl} Tsutomu Yoshikawa{nl}{nl} Takeshi Ishizashi{nl}{nl} Takahiro Nishino{nl}{nl}{nl}* Graphics{nl}{nl} Jun Hosoba{nl}{nl} Rie Sasahara{nl}{nl} Daisaku Yashiro{nl}{nl} Risa Kaneda{nl}{nl} - Battle OP/ED Direction{nl}{nl}  Aruji Morino{nl}{nl} - Battle Backgrounds{nl}{nl}  Bonde{nl}{nl} - Icon Design{nl}{nl}  Zena Works Co., Ltd.{nl}{nl}{nl}* Sound{nl}{nl} - BGM{nl}{nl}  Kawashima x Shiho{nl}{nl} - SE{nl}{nl}  mota♪{nl}{nl}{nl}* Technical Support{nl}{nl} Takamasa Hori{nl}{nl} Jun Hosoba{nl}{nl}{nl}* Package Illustration{nl}{nl} CLAMP{nl}{nl}{nl}* Package, Manual{nl}    & Artwork{nl}{nl} Keiko Kobayashi{nl}{nl} Atsushi Fujimoto{nl}{nl}{nl}* In Cooperation With{nl}{nl} NHK Enterprises, Inc.{nl}{nl} Kodansha Ltd.{nl}{nl} Bee Train Inc.{nl}{nl} Pyrotechnist Co., Ltd.{nl}{nl} Victor Entertainment,{nl}          Inc.{nl}{nl} HALF H.P STUDIO,{nl} Inc.{nl}{nl} AM Factory Co., Ltd.{nl}{nl} Affect Co., Ltd.{nl}{nl} Nomad Co., Ltd.{nl}{nl} Zena Works Co., Ltd.{nl}{nl}{nl}* Special Thanks{nl}{nl} Atsushi Oshida{nl}{nl} Kaori Nakagawa{nl}{nl}{nl} Takafumi Ban{nl}{nl} Kiichiro Sugawara{nl}{nl}{nl} Hiroshi Morioka{nl}{nl} Fumi Matsushita{nl}{nl}{nl} Nobuyo Okawa{nl}{nl} Kiyokazu Fujimoto{nl}{nl} Miyako Kano{nl}{nl}{nl} Shiro Sasaki{nl}{nl}{nl} Kanako Shimazaki{nl}{nl}{nl} Tatsuya Ono{nl}{nl} Mitsue Yamazaki{nl}{nl}{nl} Tadahito Kawano{nl}{nl} Hiroshi Yamamoto{nl}{nl}{nl} Masamichi Someno{nl}{nl} Takuya Iwasaki{nl}{nl}{nl} Akira Kosuge{nl}{nl} Katsuhiro Kondo{nl}{nl} Naoki Kitagawa{nl}{nl}{nl} Goro Sawada{nl}{nl} Taku Yanaga{nl}{nl} Kosuke Kawamura{nl}{nl} Keita Ai{nl}{nl}{nl}* General Supervisor{nl}{nl} Ichiro Mihara{nl}{nl}{nl}* Executive Producers{nl}{nl} Shigeo Nakayama{nl}{nl} Ryo Nishitani{nl}{nl}{nl}* Produced by{nl}{nl} ARIKA & cavia{nl}{nl}{end}",
+   "status": "done"
   }
  ]
 }

@@ -130,8 +130,8 @@
     "sjis:06E4D8"
    ],
    "jp": "このデータをもらいますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Receive this data?{end}",
+   "status": "done"
   },
   {
    "id": "sjis_1AA36C",
@@ -143,8 +143,8 @@
     "sjis:07378C"
    ],
    "jp": "このカードでトレードしますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trade with this card?{end}",
+   "status": "done"
   },
   {
    "id": "sjis_1AA38C",
@@ -156,8 +156,8 @@
     "sjis:073790"
    ],
    "jp": "このカードでトレードしますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trade with this card?{end}",
+   "status": "done"
   },
   {
    "id": "sjis_1B5CA0",
@@ -169,8 +169,8 @@
     "sjis:07C6F8"
    ],
    "jp": "ＦＬＡＳＨ　ＰＬＡＹＥＲ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "FLASH PLAYER{end}",
+   "status": "done"
   },
   {
    "id": "sjis_1B5CD8",
@@ -182,8 +182,8 @@
     "sjis:07C700"
    ],
    "jp": "れんぞく：{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Repeat:{end}",
+   "status": "done"
   }
  ]
 }

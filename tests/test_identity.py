@@ -89,12 +89,13 @@ def test_repack_byte_identical(orig, rebuilt):
 
 
 def test_build_produces_identical_rom(orig):
+    # --identity: once script/ holds English, a plain build inserts it
+    out = ROOT / "build" / "identity.nds"
     result = subprocess.run(
-        [sys.executable, "-X", "utf8", str(ROOT / "build.py")],
+        [sys.executable, "-X", "utf8", str(ROOT / "build.py"), "--identity", "--out", str(out)],
         cwd=ROOT, capture_output=True, text=True,
     )
     assert result.returncode == 0, result.stdout + result.stderr
-    out = ROOT / "build" / "tsubasa_en.nds"
     assert out.is_file()
     built = out.read_bytes()
     assert len(built) == ROM_SIZE

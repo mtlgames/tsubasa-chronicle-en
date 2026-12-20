@@ -52,8 +52,8 @@
     "tbl122:61"
    ],
    "jp": "港{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Harbor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D0F4",
@@ -78,8 +78,8 @@
     "tbl122:39"
    ],
    "jp": "丘{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hill{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D100",
@@ -104,8 +104,8 @@
     "tbl122:48"
    ],
    "jp": "庭{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Garden{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D114",
@@ -143,8 +143,8 @@
     "tbl122:38"
    ],
    "jp": "城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Castle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D124",
@@ -182,8 +182,8 @@
     "tbl122:71"
    ],
    "jp": "橋{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bridge{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D13C",
@@ -247,8 +247,8 @@
     "tbl122:114"
    ],
    "jp": "食堂{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dining Hall{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D198",
@@ -260,8 +260,8 @@
     "tbl122:84"
    ],
    "jp": "回廊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Corridor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1A0",
@@ -273,8 +273,8 @@
     "tbl122:102"
    ],
    "jp": "住宅{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Residences{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1C0",
@@ -286,8 +286,8 @@
     "tbl122:11"
    ],
    "jp": "秘薬{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Elixir{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1E8",
@@ -299,8 +299,8 @@
     "tbl122:97"
    ],
    "jp": "街道{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Main Road{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D208",
@@ -312,8 +312,8 @@
     "tbl122:52"
    ],
    "jp": "下宿{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lodgings{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D250",
@@ -325,8 +325,8 @@
     "tbl122:120"
    ],
    "jp": "倉庫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Warehouse{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D290",
@@ -338,8 +338,8 @@
     "tbl122:115"
    ],
    "jp": "寝室{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bedroom{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D298",
@@ -351,8 +351,8 @@
     "tbl122:62"
    ],
    "jp": "倉庫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Warehouse{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D300",
@@ -364,8 +364,8 @@
     "tbl122:41"
    ],
    "jp": "市場{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Market{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D3A8",
@@ -377,8 +377,8 @@
     "tbl122:76"
    ],
    "jp": "城内{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Inner Castle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D3D0",
@@ -390,8 +390,8 @@
     "tbl122:65"
    ],
    "jp": "石垣{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stone Wall{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D440",
@@ -403,8 +403,8 @@
     "tbl122:66"
    ],
    "jp": "石垣{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Stone Wall{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D478",
@@ -416,8 +416,8 @@
     "tbl122:99"
    ],
    "jp": "広場{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Plaza{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4C8",
@@ -429,8 +429,8 @@
     "tbl122:72"
    ],
    "jp": "城門{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Castle Gate{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4F8",
@@ -442,8 +442,8 @@
     "tbl122:40"
    ],
    "jp": "遺跡{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ruins{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D500",
@@ -455,8 +455,8 @@
     "tbl122:108"
    ],
    "jp": "水門{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Floodgate{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D558",
@@ -468,8 +468,8 @@
     "tbl122:116"
    ],
    "jp": "出口{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Exit{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D560",
@@ -481,8 +481,8 @@
     "tbl122:113"
    ],
    "jp": "広間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hall{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D568",
@@ -494,8 +494,8 @@
     "tbl122:88"
    ],
    "jp": "回廊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Corridor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D580",
@@ -507,8 +507,8 @@
     "tbl122:80"
    ],
    "jp": "回廊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Corridor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D5A0",
@@ -520,8 +520,8 @@
     "tbl122:107"
    ],
    "jp": "川岸{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Riverbank{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D670",
@@ -533,8 +533,8 @@
     "tbl122:47"
    ],
    "jp": "日本{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nihon{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D6B0",
@@ -546,8 +546,8 @@
     "tbl122:9"
    ],
    "jp": "傷薬{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Salve{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D700",
@@ -559,8 +559,8 @@
     "tbl122:12"
    ],
    "jp": "命の雫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Drop of Life{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DAB8",
@@ -572,8 +572,8 @@
     "tbl122:96"
    ],
    "jp": "大広間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Great Hall{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DB10",
@@ -585,8 +585,8 @@
     "tbl122:117"
    ],
    "jp": "北の城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "North Castle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DB58",
@@ -598,8 +598,8 @@
     "tbl122:17"
    ],
    "jp": "リンゴ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Apple{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DBA8",
@@ -611,8 +611,8 @@
     "tbl122:106"
    ],
    "jp": "北の森{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "North Forest{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DC08",
@@ -624,8 +624,8 @@
     "tbl122:10"
    ],
    "jp": "万能薬{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Panacea{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DDD8",
@@ -637,8 +637,8 @@
     "tbl122:64"
    ],
    "jp": "天守閣{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Castle Keep{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DDF8",
@@ -650,8 +650,8 @@
     "tbl122:111"
    ],
    "jp": "北の城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "North Castle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E148",
@@ -663,8 +663,8 @@
     "tbl122:74"
    ],
    "jp": "隠れ家{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hideout{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E168",
@@ -676,8 +676,8 @@
     "tbl122:119"
    ],
    "jp": "地下牢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dungeon{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E390",
@@ -689,8 +689,8 @@
     "tbl122:73"
    ],
    "jp": "町外れ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Outskirts{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E398",
@@ -702,8 +702,8 @@
     "tbl122:0"
    ],
    "jp": "力の証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Power{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E4C0",
@@ -715,8 +715,8 @@
     "tbl122:44"
    ],
    "jp": "白鷺城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shirasagi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E4D8",
@@ -728,8 +728,8 @@
     "tbl122:46"
    ],
    "jp": "王の間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Throne Room{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E530",
@@ -741,8 +741,8 @@
     "tbl122:50"
    ],
    "jp": "市街地{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Downtown{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E698",
@@ -754,8 +754,8 @@
     "tbl122:49"
    ],
    "jp": "異空間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Other Realm{end}",
+   "status": "done"
   },
   {
    "id": "f1_14ED08",
@@ -767,8 +767,8 @@
     "tbl122:37"
    ],
    "jp": "小狼の家{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran's{end}",
+   "status": "done"
   },
   {
    "id": "f1_14ED80",
@@ -780,8 +780,8 @@
     "tbl122:7"
    ],
    "jp": "力の秘宝{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Treasure of Power{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F038",
@@ -793,8 +793,8 @@
     "tbl122:6"
    ],
    "jp": "神の秘宝{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Treasure of Gods{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F5C0",
@@ -806,8 +806,8 @@
     "tbl122:43"
    ],
    "jp": "ニホン国{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nihon{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F5CC",
@@ -819,8 +819,8 @@
     "tbl122:45"
    ],
    "jp": "セレス国{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Celes{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F6C8",
@@ -832,8 +832,8 @@
     "tbl122:36"
    ],
    "jp": "クロウ国{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clow Country{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F860",
@@ -845,8 +845,8 @@
     "tbl122:69"
    ],
    "jp": "春香の家{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chun Hyang's{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F8D8",
@@ -858,8 +858,8 @@
     "tbl122:101"
    ],
    "jp": "町長の家{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mayor's Home{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F950",
@@ -871,8 +871,8 @@
     "tbl122:105"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FAB8",
@@ -884,8 +884,8 @@
     "tbl122:58"
    ],
    "jp": "臨海地区{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Waterfront{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FD04",
@@ -897,8 +897,8 @@
     "tbl122:94"
    ],
    "jp": "第一の間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "1st Chamber{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FDB8",
@@ -910,8 +910,8 @@
     "tbl122:95"
    ],
    "jp": "第二の間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "2nd Chamber{end}",
+   "status": "done"
   },
   {
    "id": "f1_150034",
@@ -923,8 +923,8 @@
     "tbl122:5"
    ],
    "jp": "守護の証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Warding{end}",
+   "status": "done"
   },
   {
    "id": "f1_15019C",
@@ -936,8 +936,8 @@
     "tbl122:51"
    ],
    "jp": "ナンパ橋{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nanpa Bridge{end}",
+   "status": "done"
   },
   {
    "id": "f1_1501D8",
@@ -949,8 +949,8 @@
     "tbl122:3"
    ],
    "jp": "守りの証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Defense{end}",
+   "status": "done"
   },
   {
    "id": "f1_150244",
@@ -962,8 +962,8 @@
     "tbl122:4"
    ],
    "jp": "鉄壁の証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Fortress{end}",
+   "status": "done"
   },
   {
    "id": "f1_150454",
@@ -975,8 +975,8 @@
     "tbl122:110"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_150538",
@@ -988,8 +988,8 @@
     "tbl122:2"
    ],
    "jp": "必殺の証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Deathblow{end}",
+   "status": "done"
   },
   {
    "id": "f1_15061C",
@@ -1001,8 +1001,8 @@
     "tbl122:1"
    ],
    "jp": "怪力の証{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mark of Might{end}",
+   "status": "done"
   },
   {
    "id": "f1_150694",
@@ -1014,8 +1014,8 @@
     "tbl122:60"
    ],
    "jp": "臨海地区{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Waterfront{end}",
+   "status": "done"
   },
   {
    "id": "f1_150A84",
@@ -1027,8 +1027,8 @@
     "tbl122:75"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_150CB8",
@@ -1040,8 +1040,8 @@
     "tbl122:59"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D6C",
@@ -1053,8 +1053,8 @@
     "tbl122:112"
    ],
    "jp": "カイル卿{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lord Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_150E38",
@@ -1066,8 +1066,8 @@
     "tbl122:103"
    ],
    "jp": "カイル卿{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lord Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_150E50",
@@ -1079,8 +1079,8 @@
     "tbl122:42"
    ],
    "jp": "ショップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_1510CC",
@@ -1092,8 +1092,8 @@
     "tbl122:104"
    ],
    "jp": "森への道{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Forest Road{end}",
+   "status": "done"
   },
   {
    "id": "f1_151438",
@@ -1105,8 +1105,8 @@
     "tbl122:93"
    ],
    "jp": "綿主の城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ryanban Cstl{end}",
+   "status": "done"
   },
   {
    "id": "f1_1514F8",
@@ -1118,8 +1118,8 @@
     "tbl122:77"
    ],
    "jp": "回廊入口{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "To Corridor{end}",
+   "status": "done"
   },
   {
    "id": "f1_1517F8",
@@ -1131,8 +1131,8 @@
     "tbl122:56"
    ],
    "jp": "街の地図{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Town Map{end}",
+   "status": "done"
   },
   {
    "id": "f1_151AA4",
@@ -1144,8 +1144,8 @@
     "tbl122:98"
    ],
    "jp": "スピリット{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spirit{end}",
+   "status": "done"
   },
   {
    "id": "f1_151BF4",
@@ -1157,8 +1157,8 @@
     "tbl122:100"
    ],
    "jp": "グロサム卿{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lord Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f1_151C24",
@@ -1170,8 +1170,8 @@
     "tbl122:67"
    ],
    "jp": "ナユタヤ国{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Nayutaya{end}",
+   "status": "done"
   },
   {
    "id": "f1_151DC8",
@@ -1183,8 +1183,8 @@
     "tbl122:55"
    ],
    "jp": "たこ焼き屋{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Takoyaki Hut{end}",
+   "status": "done"
   },
   {
    "id": "f1_151DD4",
@@ -1196,8 +1196,8 @@
     "tbl122:57"
    ],
    "jp": "ハンシン城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hanshin Cstl{end}",
+   "status": "done"
   },
   {
    "id": "f1_151DE0",
@@ -1209,8 +1209,8 @@
     "tbl122:63"
    ],
    "jp": "ハンシン城{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Hanshin Cstl{end}",
+   "status": "done"
   },
   {
    "id": "f1_151DEC",
@@ -1222,8 +1222,8 @@
     "tbl122:68"
    ],
    "jp": "食べ物市場{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Food Market{end}",
+   "status": "done"
   },
   {
    "id": "f1_151DF8",
@@ -1235,8 +1235,8 @@
     "tbl122:70"
    ],
    "jp": "衣料品市場{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clothes Mart{end}",
+   "status": "done"
   },
   {
    "id": "f1_151F60",
@@ -1248,8 +1248,8 @@
     "tbl122:54"
    ],
    "jp": "アーケード{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcade{end}",
+   "status": "done"
   },
   {
    "id": "f1_152164",
@@ -1261,8 +1261,8 @@
     "tbl122:53"
    ],
    "jp": "お好み焼屋{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Okonomi Shop{end}",
+   "status": "done"
   },
   {
    "id": "f1_15241C",
@@ -1274,8 +1274,8 @@
     "tbl122:121"
    ],
    "jp": "地下礼拝堂{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Crypt Chapel{end}",
+   "status": "done"
   },
   {
    "id": "f1_152470",
@@ -1287,8 +1287,8 @@
     "tbl122:109"
    ],
    "jp": "スピリット{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spirit{end}",
+   "status": "done"
   },
   {
    "id": "f1_152554",
@@ -1300,8 +1300,8 @@
     "tbl122:8"
    ],
    "jp": "守りの秘宝{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Treasure of Guard{end}",
+   "status": "done"
   },
   {
    "id": "f1_152590",
@@ -1313,8 +1313,8 @@
     "tbl122:13"
    ],
    "jp": "旅人の羽根{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Feather of Travel{end}",
+   "status": "done"
   },
   {
    "id": "f1_1529DC",
@@ -1326,8 +1326,8 @@
     "tbl122:118"
    ],
    "jp": "巨大子供部屋{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Huge Nursery{end}",
+   "status": "done"
   },
   {
    "id": "f1_15330C",
@@ -1339,8 +1339,8 @@
     "tbl122:14"
    ],
    "jp": "転生の書グー{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rebirth: Rock{end}",
+   "status": "done"
   },
   {
    "id": "f1_15331C",
@@ -1352,8 +1352,8 @@
     "tbl122:16"
    ],
    "jp": "転生の書パー{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rebirth: Paper{end}",
+   "status": "done"
   },
   {
    "id": "f1_15393C",
@@ -1365,8 +1365,8 @@
     "tbl122:15"
    ],
    "jp": "転生の書チョキ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Rebirth: Scissors{end}",
+   "status": "done"
   },
   {
    "id": "f1_15836C",
@@ -1378,8 +1378,8 @@
     "tbl122:18"
    ],
    "jp": "攻撃力が1上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}attack by 1.{end}",
+   "status": "done"
   },
   {
    "id": "f1_158384",
@@ -1391,8 +1391,8 @@
     "tbl122:19"
    ],
    "jp": "攻撃力が3上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}attack by 3.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1583B4",
@@ -1404,8 +1404,8 @@
     "tbl122:20"
    ],
    "jp": "攻撃力が5上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}attack by 5.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1583CC",
@@ -1417,8 +1417,8 @@
     "tbl122:21"
    ],
    "jp": "防御力が1上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}defense by 1.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1583E4",
@@ -1430,8 +1430,8 @@
     "tbl122:22"
    ],
    "jp": "防御力が3上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}defense by 3.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15842C",
@@ -1443,8 +1443,8 @@
     "tbl122:23"
    ],
    "jp": "防御力が5上昇する証。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A mark that raises{nl}defense by 5.{end}",
+   "status": "done"
   },
   {
    "id": "f1_163E94",
@@ -1456,8 +1456,8 @@
     "tbl122:24"
    ],
    "jp": "攻撃力、防御力がそれぞれ10上昇する。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack and defense{nl}each rise by 10.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1671F4",
@@ -1469,8 +1469,8 @@
     "tbl122:32"
    ],
    "jp": "対象のカードの属性を「グー」に変更する書。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A book that turns{nl}the target card's{nl}type into \"Rock\".{end}",
+   "status": "done"
   },
   {
    "id": "f1_167220",
@@ -1482,8 +1482,8 @@
     "tbl122:34"
    ],
    "jp": "対象のカードの属性を「パー」に変更する書。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A book that turns{nl}the target card's{nl}type into \"Paper\".{end}",
+   "status": "done"
   },
   {
    "id": "f1_16857C",
@@ -1495,8 +1495,8 @@
     "tbl122:33"
    ],
    "jp": "対象のカードの属性を「チョキ」に変更する書。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A book that turns{nl}the target card's{nl}type into{nl}\"Scissors\".{end}",
+   "status": "done"
   },
   {
    "id": "f1_16E30C",
@@ -1508,8 +1508,8 @@
     "tbl122:25"
    ],
    "jp": "攻撃力が20上昇するかわりに、防御力が20減少する。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Raises attack by{nl}20, but lowers{nl}defense by 20.{end}",
+   "status": "done"
   },
   {
    "id": "f1_16E37C",
@@ -1521,8 +1521,8 @@
     "tbl122:26"
    ],
    "jp": "攻撃力が20減少するかわりに、防御力が20上昇する。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Lowers attack by{nl}20, but raises{nl}defense by 20.{end}",
+   "status": "done"
   },
   {
    "id": "f1_16F844",
@@ -1534,8 +1534,8 @@
     "tbl122:28"
    ],
    "jp": "HPが100回復する薬。戦いに疲れた体を休めてくれる。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Restores 100 HP.{nl}Rests a body worn{nl}out from battle.{end}",
+   "status": "done"
   },
   {
    "id": "f1_174084",
@@ -1547,8 +1547,8 @@
     "tbl122:29"
    ],
    "jp": "HPが最大値まで回復する薬。どんな怪我でもすぐに治してしまう。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fully restores HP.{nl}Heals any wound{nl}in an instant.{end}",
+   "status": "done"
   },
   {
    "id": "f1_1740C4",
@@ -1560,8 +1560,8 @@
     "tbl122:30"
    ],
    "jp": "最大HPが20上昇する雫。めったに手に入らない貴重なアイテム。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "A drop that raises{nl}max HP by 20. A{nl}precious item that{nl}is rarely found.{end}",
+   "status": "done"
   },
   {
    "id": "f1_174E40",
@@ -1573,8 +1573,8 @@
     "tbl122:27"
    ],
    "jp": "HPが50回復する薬。少しくらいの疲れならこれで十分回復できる。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Restores 50 HP.{nl}Plenty to recover{nl}from a little{nl}fatigue.{end}",
+   "status": "done"
   },
   {
    "id": "f1_177490",
@@ -1586,8 +1586,8 @@
     "tbl122:35"
    ],
    "jp": "クロウ国特産のリンゴ。食べるとHPを25回復する。とても美味しそうだ。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "An apple, a Clow{nl}Country specialty.{nl}Restores 25 HP.{nl}Looks delicious!{end}",
+   "status": "done"
   }
  ]
 }

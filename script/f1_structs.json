@@ -26,8 +26,8 @@
     "struct:19B140"
    ],
    "jp": "嵐{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arashi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D128",
@@ -39,8 +39,8 @@
     "struct:19ABE0"
    ],
    "jp": "嵐{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arashi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D134",
@@ -52,8 +52,8 @@
     "struct:19AEA0"
    ],
    "jp": "嵐{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arashi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D144",
@@ -65,8 +65,8 @@
     "struct:19B708"
    ],
    "jp": "嵐{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arashi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D150",
@@ -78,8 +78,8 @@
     "struct:19B438"
    ],
    "jp": "嵐{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arashi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D168",
@@ -91,8 +91,8 @@
     "struct:19AAC0"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D170",
@@ -104,8 +104,8 @@
     "struct:19AE00"
    ],
    "jp": "町長{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mayor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1B8",
@@ -117,8 +117,8 @@
     "struct:19B378"
    ],
    "jp": "マル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Maru{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1C8",
@@ -130,8 +130,8 @@
     "struct:19B900"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1D0",
@@ -143,8 +143,8 @@
     "struct:19AF40"
    ],
    "jp": "蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D1F0",
@@ -156,8 +156,8 @@
     "struct:19B780"
    ],
    "jp": "町長{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mayor{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D218",
@@ -169,8 +169,8 @@
     "struct:19B228"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D228",
@@ -182,8 +182,8 @@
     "struct:19AEC0"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D248",
@@ -195,8 +195,8 @@
     "struct:19AEE0"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D258",
@@ -208,8 +208,8 @@
     "struct:19B1F8"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D268",
@@ -221,8 +221,8 @@
     "struct:19B6D8"
    ],
    "jp": "怪物{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Monster{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D278",
@@ -234,8 +234,8 @@
     "struct:19B8B8"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D280",
@@ -247,8 +247,8 @@
     "struct:19B390"
    ],
    "jp": "モロ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Moro{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D2A0",
@@ -260,8 +260,8 @@
     "struct:19B870"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D2B0",
@@ -273,8 +273,8 @@
     "struct:19B240"
    ],
    "jp": "雪兎{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yukito{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D2B8",
@@ -286,8 +286,8 @@
     "struct:19AC20"
    ],
    "jp": "正義{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Masayoshi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D2F0",
@@ -299,8 +299,8 @@
     "struct:19B480"
    ],
    "jp": "正義{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Masayoshi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D2F8",
@@ -312,8 +312,8 @@
     "struct:19B6F0"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D310",
@@ -325,8 +325,8 @@
     "struct:19B468"
    ],
    "jp": "蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D338",
@@ -338,8 +338,8 @@
     "struct:19B100"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D340",
@@ -351,8 +351,8 @@
     "struct:19B450"
    ],
    "jp": "笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D350",
@@ -364,8 +364,8 @@
     "struct:19B2D0"
    ],
    "jp": "国民{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Citizen{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D358",
@@ -377,8 +377,8 @@
     "struct:19B8E8"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D360",
@@ -390,8 +390,8 @@
     "struct:19B408"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D368",
@@ -403,8 +403,8 @@
     "struct:19B8D0"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D378",
@@ -416,8 +416,8 @@
     "struct:19B1C0"
    ],
    "jp": "兵士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D3C0",
@@ -429,8 +429,8 @@
     "struct:19B948"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D410",
@@ -442,8 +442,8 @@
     "struct:19B3F0"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D430",
@@ -455,8 +455,8 @@
     "struct:19B990"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D448",
@@ -468,8 +468,8 @@
     "struct:19B360"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D450",
@@ -481,8 +481,8 @@
     "struct:19B288"
    ],
    "jp": "藤隆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fujitaka{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D490",
@@ -494,8 +494,8 @@
     "struct:19B918"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4B0",
@@ -507,8 +507,8 @@
     "struct:19B798"
    ],
    "jp": "店主{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shopkeeper{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4D0",
@@ -520,8 +520,8 @@
     "struct:19AC00"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4D8",
@@ -533,8 +533,8 @@
     "struct:19B060"
    ],
    "jp": "著者{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Author{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D4E8",
@@ -546,8 +546,8 @@
     "struct:19AB40"
    ],
    "jp": "蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D510",
@@ -559,8 +559,8 @@
     "struct:19B930"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D520",
@@ -572,8 +572,8 @@
     "struct:19AA60"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D528",
@@ -585,8 +585,8 @@
     "struct:19B318"
    ],
    "jp": "知世{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tomoyo{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D530",
@@ -598,8 +598,8 @@
     "struct:19B420"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D540",
@@ -611,8 +611,8 @@
     "struct:19B7E0"
    ],
    "jp": "母親{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mother{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D548",
@@ -624,8 +624,8 @@
     "struct:19B810"
    ],
    "jp": "飛王{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fei Wang{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D570",
@@ -637,8 +637,8 @@
     "struct:19B768"
    ],
    "jp": "著者{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Author{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D590",
@@ -650,8 +650,8 @@
     "struct:19B978"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D5D0",
@@ -663,8 +663,8 @@
     "struct:19B6C0"
    ],
    "jp": "兵士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D600",
@@ -676,8 +676,8 @@
     "struct:19B330"
    ],
    "jp": "蘇摩{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Souma{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D608",
@@ -689,8 +689,8 @@
     "struct:19AAA0"
    ],
    "jp": "蘇摩{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Souma{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D618",
@@ -702,8 +702,8 @@
     "struct:19AC60"
    ],
    "jp": "兵士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D628",
@@ -715,8 +715,8 @@
     "struct:19B120"
    ],
    "jp": "蘇摩{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Souma{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D640",
@@ -728,8 +728,8 @@
     "struct:19B8A0"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D650",
@@ -741,8 +741,8 @@
     "struct:19B9A8"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D658",
@@ -754,8 +754,8 @@
     "struct:19AE80"
    ],
    "jp": "蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D660",
@@ -767,8 +767,8 @@
     "struct:19B858"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D668",
@@ -780,8 +780,8 @@
     "struct:19B888"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D680",
@@ -793,8 +793,8 @@
     "struct:19B960"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D688",
@@ -806,8 +806,8 @@
     "struct:19B828"
    ],
    "jp": "星火{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Xing Huo{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D690",
@@ -819,8 +819,8 @@
     "struct:19AD80"
    ],
    "jp": "著者{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Author{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D6A8",
@@ -832,8 +832,8 @@
     "struct:19B300"
    ],
    "jp": "黒鋼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kurogane{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D6D8",
@@ -845,8 +845,8 @@
     "struct:19B648"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D720",
@@ -858,8 +858,8 @@
     "struct:19BAE0"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D7B0",
@@ -871,8 +871,8 @@
     "struct:19B210"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D810",
@@ -899,8 +899,8 @@
     "struct:19B7B0"
    ],
    "jp": "女の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Girl{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D8D8",
@@ -912,8 +912,8 @@
     "struct:19B0A0"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D928",
@@ -925,8 +925,8 @@
     "struct:19B720"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D990",
@@ -938,8 +938,8 @@
     "struct:19B4C8"
    ],
    "jp": "親衛隊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Royal Guard{end}",
+   "status": "done"
   },
   {
    "id": "f1_14D9E0",
@@ -951,8 +951,8 @@
     "struct:19AF00"
    ],
    "jp": "飛王兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fei Wang Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DA08",
@@ -964,8 +964,8 @@
     "struct:19AA80"
    ],
    "jp": "飛王兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fei Wang Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DA70",
@@ -977,8 +977,8 @@
     "struct:19B270"
    ],
    "jp": "飛王兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fei Wang Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DAF8",
@@ -990,8 +990,8 @@
     "struct:19B630"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DC28",
@@ -1003,8 +1003,8 @@
     "struct:19B1A0"
    ],
    "jp": "親衛隊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Royal Guard{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DC50",
@@ -1016,8 +1016,8 @@
     "struct:19B0C0"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DCC8",
@@ -1029,8 +1029,8 @@
     "struct:19B1E0"
    ],
    "jp": "秘術兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcane Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DDC0",
@@ -1042,8 +1042,8 @@
     "struct:19AC80"
    ],
    "jp": "秘術兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcane Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DDF0",
@@ -1055,8 +1055,8 @@
     "struct:19B678"
    ],
    "jp": "秘術兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcane Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14DF70",
@@ -1068,8 +1068,8 @@
     "struct:19B840"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E058",
@@ -1081,8 +1081,8 @@
     "struct:19ADE0"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E1B0",
@@ -1094,8 +1094,8 @@
     "struct:19AA40"
    ],
    "jp": "女主人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Landlady{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E1D8",
@@ -1107,8 +1107,8 @@
     "struct:19ACA0"
    ],
    "jp": "秘術兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcane Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E200",
@@ -1120,8 +1120,8 @@
     "struct:19B7F8"
    ],
    "jp": "町の人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Townsperson{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E238",
@@ -1133,8 +1133,8 @@
     "struct:19B258"
    ],
    "jp": "女主人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Landlady{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E2B8",
@@ -1146,8 +1146,8 @@
     "struct:19AB60"
    ],
    "jp": "親衛隊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Royal Guard{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E2D0",
@@ -1159,8 +1159,8 @@
     "struct:19B7C8"
    ],
    "jp": "男の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Boy{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E2F8",
@@ -1172,8 +1172,8 @@
     "struct:19AA20"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E3D0",
@@ -1185,8 +1185,8 @@
     "struct:19B660"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E558",
@@ -1198,8 +1198,8 @@
     "struct:19BAC8"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E660",
@@ -1211,8 +1211,8 @@
     "struct:19AD40"
    ],
    "jp": "女の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Girl{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E710",
@@ -1224,8 +1224,8 @@
     "struct:19B0E0"
    ],
    "jp": "女主人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Landlady{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E8B8",
@@ -1237,8 +1237,8 @@
     "struct:19B2E8"
    ],
    "jp": "警備兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E8F0",
@@ -1250,8 +1250,8 @@
     "struct:19AD60"
    ],
    "jp": "男の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Boy{end}",
+   "status": "done"
   },
   {
    "id": "f1_14E950",
@@ -1263,8 +1263,8 @@
     "struct:19B3D8"
    ],
    "jp": "ファイ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fai{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EA08",
@@ -1276,8 +1276,8 @@
     "struct:19EFF4"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EA74",
@@ -1289,8 +1289,8 @@
     "struct:19F0A8"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EBDC",
@@ -1302,8 +1302,8 @@
     "struct:19B020"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EC24",
@@ -1315,8 +1315,8 @@
     "struct:19EEDC"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14ECFC",
@@ -1328,8 +1328,8 @@
     "struct:19F0F8"
    ],
    "jp": "出した時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When played{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EE1C",
@@ -1341,8 +1341,8 @@
     "struct:19F0E4"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EE70",
@@ -1354,8 +1354,8 @@
     "struct:19AF20"
    ],
    "jp": "炎の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fire Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EF60",
@@ -1367,8 +1367,8 @@
     "struct:19F184"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EF78",
@@ -1380,8 +1380,8 @@
     "struct:19ABC0"
    ],
    "jp": "中華正義{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "China Masayoshi{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EFF0",
@@ -1393,8 +1393,8 @@
     "struct:19B588"
    ],
    "jp": "翼竜巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wyvern Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_14EFFC",
@@ -1406,8 +1406,8 @@
     "struct:19B6A8"
    ],
    "jp": "町の勇士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Town Hero{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F050",
@@ -1419,8 +1419,8 @@
     "struct:19ADA0"
    ],
    "jp": "街の仲間{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Town Comrade{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F08C",
@@ -1432,8 +1432,8 @@
     "struct:19F148"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F0D4",
@@ -1445,8 +1445,8 @@
     "struct:19EF40"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F1A0",
@@ -1458,8 +1458,8 @@
     "struct:19EF68"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F20C",
@@ -1471,8 +1471,8 @@
     "struct:19BA80"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F38C",
@@ -1484,8 +1484,8 @@
     "struct:19EF2C"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F3BC",
@@ -1497,8 +1497,8 @@
     "struct:19EFA4"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F464",
@@ -1510,8 +1510,8 @@
     "struct:19F01C"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F524",
@@ -1523,8 +1523,8 @@
     "struct:19F1AC"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F530",
@@ -1536,8 +1536,8 @@
     "struct:19B600"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F71C",
@@ -1549,8 +1549,8 @@
     "struct:19B510"
    ],
    "jp": "水の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Water Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F74C",
@@ -1562,8 +1562,8 @@
     "struct:19AFE0"
    ],
    "jp": "キイシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F7C4",
@@ -1575,8 +1575,8 @@
     "struct:19B5E8"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F7E8",
@@ -1588,8 +1588,8 @@
     "struct:19F15C"
    ],
    "jp": "出した時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When played{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F824",
@@ -1601,8 +1601,8 @@
     "struct:19EF90"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F830",
@@ -1614,8 +1614,8 @@
     "struct:19B000"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F89C",
@@ -1627,8 +1627,8 @@
     "struct:19F008"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14F998",
@@ -1640,8 +1640,8 @@
     "struct:19ACC0"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FA34",
@@ -1653,8 +1653,8 @@
     "struct:19EEB4"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FAF4",
@@ -1666,8 +1666,8 @@
     "struct:19EEA0"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FB48",
@@ -1679,8 +1679,8 @@
     "struct:19AD20"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FC14",
@@ -1692,8 +1692,8 @@
     "struct:19EF04"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FCC8",
@@ -1705,8 +1705,8 @@
     "struct:19F10C"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FCF8",
@@ -1718,8 +1718,8 @@
     "struct:19F134"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_14FD64",
@@ -1731,8 +1731,8 @@
     "struct:19F120"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_150028",
@@ -1744,8 +1744,8 @@
     "struct:19ACE0"
    ],
    "jp": "キイシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_15004C",
@@ -1757,8 +1757,8 @@
     "struct:19EF54"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_150058",
@@ -1770,8 +1770,8 @@
     "struct:19B9D8"
    ],
    "jp": "浅黄笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo Asagi{end}",
+   "status": "done"
   },
   {
    "id": "f1_1500D0",
@@ -1783,8 +1783,8 @@
     "struct:19B738"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f1_1501B4",
@@ -1796,8 +1796,8 @@
     "struct:19AFA0"
    ],
    "jp": "ショウゴ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo{end}",
+   "status": "done"
   },
   {
    "id": "f1_1501C0",
@@ -1809,8 +1809,8 @@
     "struct:19ADC0"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f1_15028C",
@@ -1822,8 +1822,8 @@
     "struct:19B570"
    ],
    "jp": "風の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wind Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_150424",
@@ -1835,8 +1835,8 @@
     "struct:19EFE0"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_150544",
@@ -1848,8 +1848,8 @@
     "struct:19B9C0"
    ],
    "jp": "浅黄笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo Asagi{end}",
+   "status": "done"
   },
   {
    "id": "f1_1505F8",
@@ -1861,8 +1861,8 @@
     "struct:19EEC8"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_150610",
@@ -1874,8 +1874,8 @@
     "struct:19F1C0"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_150640",
@@ -1887,8 +1887,8 @@
     "struct:19B5D0"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_15067C",
@@ -1900,8 +1900,8 @@
     "struct:19F0D0"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_1507CC",
@@ -1913,8 +1913,8 @@
     "struct:195254"
    ],
    "jp": "やった！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yes!{end}",
+   "status": "done"
   },
   {
    "id": "f1_1507E4",
@@ -1926,8 +1926,8 @@
     "struct:19B558"
    ],
    "jp": "甲殻巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Carapace Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_1509A0",
@@ -1939,8 +1939,8 @@
     "struct:19F1D4"
    ],
    "jp": "出した時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When played{end}",
+   "status": "done"
   },
   {
    "id": "f1_150A48",
@@ -1952,8 +1952,8 @@
     "struct:19BA50"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_150AF0",
@@ -1965,8 +1965,8 @@
     "struct:19F094"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_150C64",
@@ -1978,8 +1978,8 @@
     "struct:19F198"
    ],
    "jp": "引いた時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When drawn{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D00",
@@ -1991,8 +1991,8 @@
     "struct:19B4F8"
    ],
    "jp": "炎の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fire Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D18",
@@ -2004,8 +2004,8 @@
     "struct:19B5A0"
    ],
    "jp": "声の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Voice Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D54",
@@ -2017,8 +2017,8 @@
     "struct:19BA38"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D84",
@@ -2030,8 +2030,8 @@
     "struct:19B528"
    ],
    "jp": "中華巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "China Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D90",
@@ -2043,8 +2043,8 @@
     "struct:19AAE0"
    ],
    "jp": "炎の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fire Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_150D9C",
@@ -2056,8 +2056,8 @@
     "struct:19BAB0"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_150E2C",
@@ -2069,8 +2069,8 @@
     "struct:19BA68"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_15133C",
@@ -2082,8 +2082,8 @@
     "struct:19EEF0"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_151360",
@@ -2095,8 +2095,8 @@
     "struct:19BA98"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_1513D8",
@@ -2108,8 +2108,8 @@
     "struct:19B040"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_15142C",
@@ -2121,8 +2121,8 @@
     "struct:19AE60"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f1_151480",
@@ -2134,8 +2134,8 @@
     "struct:19AFC0"
    ],
    "jp": "中華正義{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "China Masayoshi{end}",
+   "status": "done"
   },
   {
    "id": "f1_15151C",
@@ -2147,8 +2147,8 @@
     "struct:19B080"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f1_151540",
@@ -2160,8 +2160,8 @@
     "struct:19AD00"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f1_1515C4",
@@ -2173,8 +2173,8 @@
     "struct:19BAF8"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f1_1515F4",
@@ -2186,8 +2186,8 @@
     "struct:19EF7C"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_1517B0",
@@ -2199,8 +2199,8 @@
     "struct:19EFB8"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_1517EC",
@@ -2212,8 +2212,8 @@
     "struct:19EFCC"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_151804",
@@ -2225,8 +2225,8 @@
     "struct:19EF18"
    ],
    "jp": "勝った時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "When you win{end}",
+   "status": "done"
   },
   {
    "id": "f1_151828",
@@ -2238,8 +2238,8 @@
     "struct:19ABA0"
    ],
    "jp": "ショウゴ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo{end}",
+   "status": "done"
   },
   {
    "id": "f1_151954",
@@ -2251,8 +2251,8 @@
     "struct:19AE40"
    ],
    "jp": "キイシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f1_1519B4",
@@ -2264,8 +2264,8 @@
     "struct:19B540"
    ],
    "jp": "竜の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dragon Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f1_151ABC",
@@ -2277,8 +2277,8 @@
     "struct:19F044"
    ],
    "jp": "アイコの時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "On a Draw{end}",
+   "status": "done"
   },
   {
    "id": "f1_151B1C",
@@ -2290,8 +2290,8 @@
     "struct:19F058"
    ],
    "jp": "アイコの時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "On a Draw{end}",
+   "status": "done"
   },
   {
    "id": "f1_151B4C",
@@ -2303,8 +2303,8 @@
     "struct:19F06C"
    ],
    "jp": "アイコの時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "On a Draw{end}",
+   "status": "done"
   },
   {
    "id": "f1_151C60",
@@ -2316,8 +2316,8 @@
     "struct:19B348"
    ],
    "jp": "次元の魔女{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dimension Witch{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D08",
@@ -2329,8 +2329,8 @@
     "struct:195294"
    ],
    "jp": "やったぁ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yaaay!{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D2C",
@@ -2342,8 +2342,8 @@
     "struct:19BA20"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D50",
@@ -2355,8 +2355,8 @@
     "struct:19B4B0"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_151D98",
@@ -2368,8 +2368,8 @@
     "struct:195250"
    ],
    "jp": "それだけだ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "That's all.{end}",
+   "status": "done"
   },
   {
    "id": "f1_151E1C",
@@ -2381,8 +2381,8 @@
     "struct:195280"
    ],
    "jp": "弱ぇ弱ぇ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Weak! Too weak!{end}",
+   "status": "done"
   },
   {
    "id": "f1_151EE8",
@@ -2394,8 +2394,8 @@
     "struct:19BA08"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_151F24",
@@ -2407,8 +2407,8 @@
     "struct:19B160"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_151F9C",
@@ -2420,8 +2420,8 @@
     "struct:19F080"
    ],
    "jp": "アイコの時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "On a Draw{end}",
+   "status": "done"
   },
   {
    "id": "f1_151FF0",
@@ -2433,8 +2433,8 @@
     "struct:19B9F0"
    ],
    "jp": "海老原蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio Ebihara{end}",
+   "status": "done"
   },
   {
    "id": "f1_152008",
@@ -2446,8 +2446,8 @@
     "struct:19AC40"
    ],
    "jp": "おやじさん{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pops{end}",
+   "status": "done"
   },
   {
    "id": "f1_1520BC",
@@ -2459,8 +2459,8 @@
     "struct:19B498"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_15220C",
@@ -2472,8 +2472,8 @@
     "struct:19B618"
    ],
    "jp": "チェニャン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chenyan{end}",
+   "status": "done"
   },
   {
    "id": "f1_1522CC",
@@ -2485,8 +2485,8 @@
     "struct:19B690"
    ],
    "jp": "おやじさん{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pops{end}",
+   "status": "done"
   },
   {
    "id": "f1_1522F0",
@@ -2498,8 +2498,8 @@
     "struct:195264"
    ],
    "jp": "やったぁ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yaaay!{end}",
+   "status": "done"
   },
   {
    "id": "f1_152308",
@@ -2511,8 +2511,8 @@
     "struct:19AB80"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_152350",
@@ -2524,8 +2524,8 @@
     "struct:19AE20"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_152494",
@@ -2537,8 +2537,8 @@
     "struct:19B2B8"
    ],
    "jp": "遺跡調査員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ruin Researcher{end}",
+   "status": "done"
   },
   {
    "id": "f1_1524DC",
@@ -2550,8 +2550,8 @@
     "struct:19B4E0"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_1524E8",
@@ -2563,8 +2563,8 @@
     "struct:19526C"
    ],
    "jp": "やったぁ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yaaay!{end}",
+   "status": "done"
   },
   {
    "id": "f1_1524F4",
@@ -2576,8 +2576,8 @@
     "struct:19B180"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_15250C",
@@ -2589,8 +2589,8 @@
     "struct:195290"
    ],
    "jp": "誉めてやる{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Not bad. I'll give you that.{end}",
+   "status": "done"
   },
   {
    "id": "f1_152584",
@@ -2602,8 +2602,8 @@
     "struct:19AB20"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_15259C",
@@ -2615,8 +2615,8 @@
     "struct:19B5B8"
    ],
    "jp": "チュニャン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chun Hyang{end}",
+   "status": "done"
   },
   {
    "id": "f1_1525CC",
@@ -2628,8 +2628,8 @@
     "struct:19B2A0"
    ],
    "jp": "サクラの父{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura's Father{end}",
+   "status": "done"
   },
   {
    "id": "f1_152638",
@@ -2641,8 +2641,8 @@
     "struct:19AB00"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f1_152650",
@@ -2654,8 +2654,8 @@
     "struct:19AF60"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_1526BC",
@@ -2667,8 +2667,8 @@
     "struct:19AF80"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f1_1527AC",
@@ -2680,8 +2680,8 @@
     "struct:19F030"
    ],
    "jp": "手札にある時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "While in hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_15284C",
@@ -2693,8 +2693,8 @@
     "struct:19F0D4"
    ],
    "jp": "HP20回復{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Restore 20 HP{end}",
+   "status": "done"
   },
   {
    "id": "f1_15285C",
@@ -2706,8 +2706,8 @@
     "struct:19B3C0"
    ],
    "jp": "モコナ（黒）{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Black Mokona{end}",
+   "status": "done"
   },
   {
    "id": "f1_15286C",
@@ -2719,8 +2719,8 @@
     "struct:19B750"
    ],
    "jp": "エメロード姫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Emeraude-hime{end}",
+   "status": "done"
   },
   {
    "id": "f1_1528CC",
@@ -2732,8 +2732,8 @@
     "struct:19F0BC"
    ],
    "jp": "手札にある時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "While in hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_1529FC",
@@ -2745,8 +2745,8 @@
     "struct:19F1D8"
    ],
    "jp": "ダメージ吸収{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Absorb damage{end}",
+   "status": "done"
   },
   {
    "id": "f1_152C1C",
@@ -2758,8 +2758,8 @@
     "struct:19B3A8"
    ],
    "jp": "モコナ（白）{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "White Mokona{end}",
+   "status": "done"
   },
   {
    "id": "f1_152D8C",
@@ -2773,8 +2773,8 @@
     "struct:1946CC"
    ],
    "jp": "キャラクター{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Characters{end}",
+   "status": "done"
   },
   {
    "id": "f1_152F8C",
@@ -2786,8 +2786,8 @@
     "struct:19F170"
    ],
    "jp": "手札にある時{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "While in hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_1536DC",
@@ -2799,8 +2799,8 @@
     "struct:19F0FC"
    ],
    "jp": "HP200回復{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Restore 200 HP{end}",
+   "status": "done"
   },
   {
    "id": "f1_15377C",
@@ -2812,8 +2812,8 @@
     "struct:19F188"
    ],
    "jp": "カード並び替え{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Reorder your cards{end}",
+   "status": "done"
   },
   {
    "id": "f1_153ADC",
@@ -2825,8 +2825,8 @@
     "struct:19529C"
    ],
    "jp": "オレこんな所で{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Me... in a place like this?{end}",
+   "status": "done"
   },
   {
    "id": "f1_153D9C",
@@ -2838,8 +2838,8 @@
     "struct:19F0E8"
    ],
    "jp": "HP100回復{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Restore 100 HP{end}",
+   "status": "done"
   },
   {
    "id": "f1_15425C",
@@ -2851,8 +2851,8 @@
     "struct:19F00C"
    ],
    "jp": "攻撃力30アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +30{end}",
+   "status": "done"
   },
   {
    "id": "f1_1542FC",
@@ -2864,8 +2864,8 @@
     "struct:19F034"
    ],
    "jp": "攻撃力50アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +50{end}",
+   "status": "done"
   },
   {
    "id": "f1_154694",
@@ -2877,8 +2877,8 @@
     "struct:19F110"
    ],
    "jp": "防御力50アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Defense +50{end}",
+   "status": "done"
   },
   {
    "id": "f1_154E3C",
@@ -2890,8 +2890,8 @@
     "struct:19527C"
    ],
    "jp": "はーははははっ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Ha-hahahahaha!{end}",
+   "status": "done"
   },
   {
    "id": "f1_154F04",
@@ -2903,8 +2903,8 @@
     "struct:1952A0"
    ],
    "jp": "死ねないんだよね{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't die, y'know~{end}",
+   "status": "done"
   },
   {
    "id": "f1_154FE0",
@@ -2916,8 +2916,8 @@
     "struct:19F020"
    ],
    "jp": "攻撃力100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100{end}",
+   "status": "done"
   },
   {
    "id": "f1_1550F8",
@@ -2929,8 +2929,8 @@
     "struct:19F124"
    ],
    "jp": "防御力100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Defense +100{end}",
+   "status": "done"
   },
   {
    "id": "f1_15510C",
@@ -2942,8 +2942,8 @@
     "struct:19F138"
    ],
    "jp": "防御力150アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Defense +150{end}",
+   "status": "done"
   },
   {
    "id": "f1_1561C4",
@@ -2955,8 +2955,8 @@
     "struct:19F19C"
    ],
    "jp": "相手のカード並び替え{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Reorder opponent's cards{end}",
+   "status": "done"
   },
   {
    "id": "f1_15689C",
@@ -2968,8 +2968,8 @@
     "struct:19525C"
    ],
    "jp": "おれは負けられない！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "I can't lose!{end}",
+   "status": "done"
   },
   {
    "id": "f1_156ADC",
@@ -2981,8 +2981,8 @@
     "struct:19528C"
    ],
    "jp": "俺を本気にさせたのは{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You made me get serious...{end}",
+   "status": "done"
   },
   {
    "id": "f1_15731C",
@@ -2994,8 +2994,8 @@
     "struct:19F098"
    ],
    "jp": "相手の防御力50ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent's defense -50{end}",
+   "status": "done"
   },
   {
    "id": "f1_157E8C",
@@ -3007,8 +3007,8 @@
     "struct:19524C"
    ],
    "jp": "やると決めたことはやる{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "What I decide to do, I do.{end}",
+   "status": "done"
   },
   {
    "id": "f1_15867C",
@@ -3020,8 +3020,8 @@
     "struct:195274"
    ],
    "jp": "私もがんばらなくっちゃ！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "I have to do my best too!{end}",
+   "status": "done"
   },
   {
    "id": "f1_158794",
@@ -3033,8 +3033,8 @@
     "struct:19F0C0"
    ],
    "jp": "既方の防御力200ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Your own defense -200{end}",
+   "status": "done"
   },
   {
    "id": "f1_158804",
@@ -3046,8 +3046,8 @@
     "struct:19F0AC"
    ],
    "jp": "相手の防御力200ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent's defense -200{end}",
+   "status": "done"
   },
   {
    "id": "f1_158900",
@@ -3059,8 +3059,8 @@
     "struct:19F160"
    ],
    "jp": "相手の攻撃力100ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent's attack -100{end}",
+   "status": "done"
   },
   {
    "id": "f1_158A34",
@@ -3072,8 +3072,8 @@
     "struct:19F14C"
    ],
    "jp": "相手の攻撃力100ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent's attack -100{end}",
+   "status": "done"
   },
   {
    "id": "f1_158B14",
@@ -3085,8 +3085,8 @@
     "struct:19F174"
    ],
    "jp": "相手の攻撃力100ダウン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent's attack -100{end}",
+   "status": "done"
   },
   {
    "id": "f1_158F90",
@@ -3098,8 +3098,8 @@
     "struct:195284"
    ],
    "jp": "俺は誰よりも強くなりてぇ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wanna be the strongest. Tch.{end}",
+   "status": "done"
   },
   {
    "id": "f1_159D90",
@@ -3111,8 +3111,8 @@
     "struct:19F048"
    ],
    "jp": "相手に100ダメージ与える{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "100 damage to opponent{end}",
+   "status": "done"
   },
   {
    "id": "f1_159E00",
@@ -3124,8 +3124,8 @@
     "struct:19F05C"
    ],
    "jp": "相手に150ダメージ与える{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "150 damage to opponent{end}",
+   "status": "done"
   },
   {
    "id": "f1_159E38",
@@ -3137,8 +3137,8 @@
     "struct:19F070"
    ],
    "jp": "相手に200ダメージ与える{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "200 damage to opponent{end}",
+   "status": "done"
   },
   {
    "id": "f1_159EA8",
@@ -3150,8 +3150,8 @@
     "struct:19F084"
    ],
    "jp": "相手に300ダメージ与える{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "300 damage to opponent{end}",
+   "status": "done"
   },
   {
    "id": "f1_15A084",
@@ -3163,8 +3163,8 @@
     "struct:1952A4"
    ],
    "jp": "なかなかマジなピンチだねぇ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Now this is a real pinch~{end}",
+   "status": "done"
   },
   {
    "id": "f1_15B5C4",
@@ -3178,8 +3178,8 @@
     "struct:1946F0"
    ],
    "jp": "BGMを聞くことができます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Listen to the BGM.{end}",
+   "status": "done"
   },
   {
    "id": "f1_16459C",
@@ -3191,8 +3191,8 @@
     "struct:19F1C4"
    ],
    "jp": "このターン相手の     特殊能力無効化{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Cancel opponent's special{nl}ability this turn{end}",
+   "status": "done"
   },
   {
    "id": "f1_165514",
@@ -3204,8 +3204,8 @@
     "struct:19EEA4"
    ],
    "jp": "攻撃力が手札の      グー✕5アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +5 per Rock{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_1655C4",
@@ -3217,8 +3217,8 @@
     "struct:19EECC"
    ],
    "jp": "攻撃力が手札の      パー✕5アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +5 per Paper{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_166E58",
@@ -3230,8 +3230,8 @@
     "struct:19EEB8"
    ],
    "jp": "攻撃力が手札の      チョキ✕5アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +5 per Scissors{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_166EDC",
@@ -3243,8 +3243,8 @@
     "struct:19EEE0"
    ],
    "jp": "攻撃力が捨て札の     グー✕20アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +20 per Rock{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_166F34",
@@ -3256,8 +3256,8 @@
     "struct:19EF08"
    ],
    "jp": "攻撃力が捨て札の     パー✕20アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +20 per Paper{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_166FB8",
@@ -3269,8 +3269,8 @@
     "struct:19EF1C"
    ],
    "jp": "攻撃力が手札の      グー✕30アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +30 per Rock{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_16703C",
@@ -3282,8 +3282,8 @@
     "struct:19EF44"
    ],
    "jp": "攻撃力が手札の      パー✕30アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +30 per Paper{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_1670C0",
@@ -3295,8 +3295,8 @@
     "struct:19EF58"
    ],
    "jp": "攻撃力が捨て札の     グー✕40アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +40 per Rock{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_167170",
@@ -3308,8 +3308,8 @@
     "struct:19EF80"
    ],
    "jp": "攻撃力が捨て札の     パー✕40アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +40 per Paper{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_1673DC",
@@ -3321,8 +3321,8 @@
     "struct:19EFF8"
    ],
    "jp": "攻撃力が捨て札の     パー✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Paper{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_1683CC",
@@ -3334,8 +3334,8 @@
     "struct:19EEF4"
    ],
    "jp": "攻撃力が捨て札の     チョキ✕20アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +20 per Scissors{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_1684BC",
@@ -3347,8 +3347,8 @@
     "struct:19EF30"
    ],
    "jp": "攻撃力が手札の      チョキ✕30アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +30 per Scissors{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_16851C",
@@ -3360,8 +3360,8 @@
     "struct:19EF6C"
    ],
    "jp": "攻撃力が捨て札の     チョキ✕40アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +40 per Scissors{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_16860C",
@@ -3373,8 +3373,8 @@
     "struct:19EF94"
    ],
    "jp": "攻撃力が手札の      グー✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Rock{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_1686FC",
@@ -3386,8 +3386,8 @@
     "struct:19EFBC"
    ],
    "jp": "攻撃力が手札の      パー✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Paper{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_16875C",
@@ -3399,8 +3399,8 @@
     "struct:19EFD0"
    ],
    "jp": "攻撃力が捨て札の     グー✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Rock{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_168AEC",
@@ -3412,8 +3412,8 @@
     "struct:19F1B0"
    ],
    "jp": "このターン相手の     カード1枚が使用禁止{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Seals 1 opponent card{nl}this turn{end}",
+   "status": "done"
   },
   {
    "id": "f1_169E6C",
@@ -3425,8 +3425,8 @@
     "struct:19EFA8"
    ],
    "jp": "攻撃力が手札の      チョキ✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Scissors{nl}in your hand{end}",
+   "status": "done"
   },
   {
    "id": "f1_169EFC",
@@ -3438,8 +3438,8 @@
     "struct:19EFE4"
    ],
    "jp": "攻撃力が捨て札の     チョキ✕100アップ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Attack +100 per Scissors{nl}in your discard pile{end}",
+   "status": "done"
   },
   {
    "id": "f1_16A5E0",
@@ -3453,8 +3453,8 @@
     "struct:1946EC"
    ],
    "jp": "キャラクターのグラフィックを見ることができます。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "View character artwork.{end}",
+   "status": "done"
   },
   {
    "id": "f1_180190",

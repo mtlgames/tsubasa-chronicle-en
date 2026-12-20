@@ -13,8 +13,8 @@
     "lucky:2"
    ],
    "jp": "{color:0600}黄{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0600}Yellow{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_151CC0",
@@ -26,8 +26,8 @@
     "lucky:3"
    ],
    "jp": "{color:0400}緑{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Green{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_152128",
@@ -39,8 +39,8 @@
     "lucky:1"
    ],
    "jp": "{color:0100}青{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0100}Blue{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_1524C4",
@@ -52,8 +52,8 @@
     "lucky:5"
    ],
    "jp": "{color:0700}白{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0700}White{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_152500",
@@ -65,8 +65,8 @@
     "lucky:0"
    ],
    "jp": "{color:0200}赤{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0200}Red{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_152698",
@@ -78,8 +78,8 @@
     "lucky:6"
    ],
    "jp": "{color:0000}黒{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0000}Black{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_15279C",
@@ -91,8 +91,8 @@
     "lucky:7"
    ],
    "jp": "{color:0400}小狼{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Syaoran{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_1528BC",
@@ -104,8 +104,8 @@
     "lucky:9"
    ],
    "jp": "{color:0400}知世{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Tomoyo{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_15295C",
@@ -117,8 +117,8 @@
     "lucky:13"
    ],
    "jp": "{color:0400}黒鋼{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Kurogane{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_152DFC",
@@ -130,8 +130,8 @@
     "lucky:10"
    ],
    "jp": "{color:0400}桃矢{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Touya{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_15379C",
@@ -143,8 +143,8 @@
     "lucky:11"
    ],
    "jp": "{color:0400}サクラ{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Sakura{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_1537CC",
@@ -156,8 +156,8 @@
     "lucky:8"
    ],
    "jp": "{color:0400}ファイ{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Fai{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_153FFC",
@@ -169,8 +169,8 @@
     "lucky:4"
    ],
    "jp": "{color:0300}ピンク{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0300}Pink{color:0700}{end}",
+   "status": "done"
   },
   {
    "id": "f1_157604",
@@ -182,8 +182,8 @@
     "lucky:12"
    ],
    "jp": "{color:0400}モコナ＝モドキ{color:0700}{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "{color:0400}Mokona Modoki{color:0700}{end}",
+   "status": "done"
   }
  ]
 }

@@ -13,8 +13,8 @@
     "tbl102:55"
    ],
    "jp": "闘{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Battle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2580",
@@ -26,8 +26,8 @@
     "tbl102:25"
    ],
    "jp": "闘{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Battle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2584",
@@ -39,8 +39,8 @@
     "tbl102:78"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A258C",
@@ -52,8 +52,8 @@
     "tbl102:16"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2594",
@@ -65,8 +65,8 @@
     "tbl102:70"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A259C",
@@ -78,8 +78,8 @@
     "tbl102:4"
    ],
    "jp": "雪兎{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Yukito{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25A4",
@@ -91,8 +91,8 @@
     "tbl102:24"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25AC",
@@ -104,8 +104,8 @@
     "tbl102:75"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25B4",
@@ -127,8 +127,8 @@
     "tbl102:101"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25BC",
@@ -140,8 +140,8 @@
     "tbl102:61"
    ],
    "jp": "店主{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shopkeeper{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25C4",
@@ -153,8 +153,8 @@
     "tbl102:14"
    ],
    "jp": "蘇摩{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Souma{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25CC",
@@ -166,8 +166,8 @@
     "wtable:0"
    ],
    "jp": "対戦{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Battle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25D4",
@@ -179,8 +179,8 @@
     "tbl102:27"
    ],
    "jp": "蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25DC",
@@ -192,8 +192,8 @@
     "tbl102:10"
    ],
    "jp": "国民{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Citizen{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25E4",
@@ -205,8 +205,8 @@
     "tbl102:81"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25EC",
@@ -218,8 +218,8 @@
     "tbl102:79"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25F4",
@@ -231,8 +231,8 @@
     "code:06FB60"
    ],
    "jp": "自分{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A25FC",
@@ -244,8 +244,8 @@
     "code:06FB5C"
    ],
    "jp": "相手{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2604",
@@ -257,8 +257,8 @@
     "tbl102:7"
    ],
    "jp": "藤隆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fujitaka{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A260C",
@@ -270,8 +270,8 @@
     "tbl102:82"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2614",
@@ -283,8 +283,8 @@
     "tbl102:28"
    ],
    "jp": "正義{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Masayoshi{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A261C",
@@ -296,8 +296,8 @@
     "tbl102:23"
    ],
    "jp": "小狼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Syaoran{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2624",
@@ -309,8 +309,8 @@
     "tbl102:71"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A262C",
@@ -322,8 +322,8 @@
     "tbl102:74"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2634",
@@ -335,8 +335,8 @@
     "tbl102:54"
    ],
    "jp": "空汰{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sorata{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A263C",
@@ -348,8 +348,8 @@
     "tbl102:67"
    ],
    "jp": "星火{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Xing Huo{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2644",
@@ -361,8 +361,8 @@
     "tbl102:52"
    ],
    "jp": "兵士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A264C",
@@ -374,8 +374,8 @@
     "tbl102:77"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2654",
@@ -387,8 +387,8 @@
     "tbl102:68"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A265C",
@@ -400,8 +400,8 @@
     "tbl102:17"
    ],
    "jp": "マル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Maru{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2664",
@@ -413,8 +413,8 @@
     "tbl102:60"
    ],
    "jp": "町長{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mayor{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A266C",
@@ -426,8 +426,8 @@
     "tbl102:22"
    ],
    "jp": "チィ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chii{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2674",
@@ -439,8 +439,8 @@
     "tbl102:53"
    ],
    "jp": "怪物{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Monster{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A267C",
@@ -452,8 +452,8 @@
     "tbl102:80"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2684",
@@ -465,8 +465,8 @@
     "tbl102:66"
    ],
    "jp": "飛王{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fei Wang{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A268C",
@@ -478,8 +478,8 @@
     "tbl102:3"
    ],
    "jp": "桃矢{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Touya{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2694",
@@ -491,8 +491,8 @@
     "tbl102:59"
    ],
    "jp": "若者{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Young Man{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A269C",
@@ -504,8 +504,8 @@
     "tbl102:76"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26A4",
@@ -517,8 +517,8 @@
     "tbl102:64"
    ],
    "jp": "母親{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mother{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26AC",
@@ -530,8 +530,8 @@
     "tbl102:18"
    ],
    "jp": "モロ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Moro{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26B4",
@@ -543,8 +543,8 @@
     "tbl102:73"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26BC",
@@ -556,8 +556,8 @@
     "tbl102:69"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26C4",
@@ -569,8 +569,8 @@
     "tbl102:13"
    ],
    "jp": "知世{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tomoyo{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26CC",
@@ -582,8 +582,8 @@
     "tbl102:12"
    ],
    "jp": "黒鋼{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kurogane{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26D4",
@@ -595,8 +595,8 @@
     "tbl102:72"
    ],
    "jp": "店員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Clerk{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26DC",
@@ -608,8 +608,8 @@
     "tbl102:26"
    ],
    "jp": "笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26E4",
@@ -621,8 +621,8 @@
     "tbl102:56"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26EC",
@@ -634,8 +634,8 @@
     "tbl102:65"
    ],
    "jp": "町の人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Townsperson{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26F4",
@@ -649,8 +649,8 @@
     "code:071DDC"
    ],
    "jp": "さんと{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "-san:{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A26FC",
@@ -662,8 +662,8 @@
     "tbl102:5"
    ],
    "jp": "女主人{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Landlady{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2704",
@@ -675,8 +675,8 @@
     "tbl102:94"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A270C",
@@ -688,8 +688,8 @@
     "tbl102:6"
    ],
    "jp": "飛王兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "F.Wang Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2714",
@@ -701,8 +701,8 @@
     "tbl102:62"
    ],
    "jp": "女の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Girl{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A271C",
@@ -714,8 +714,8 @@
     "tbl102:2"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2724",
@@ -727,8 +727,8 @@
     "tbl102:31"
    ],
    "jp": "親衛隊{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Royal Guard{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A272C",
@@ -742,8 +742,8 @@
     "code:0723E8"
    ],
    "jp": "さんに{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "-san:{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2734",
@@ -755,8 +755,8 @@
     "tbl102:63"
    ],
    "jp": "男の子{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Boy{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A273C",
@@ -768,8 +768,8 @@
     "tbl102:11"
    ],
    "jp": "警備兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Guard{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2744",
@@ -781,8 +781,8 @@
     "tbl102:21"
    ],
    "jp": "ファイ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Fai{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A274C",
@@ -794,8 +794,8 @@
     "tbl102:49"
    ],
    "jp": "秘術兵{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Arcane Soldier{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2754",
@@ -807,8 +807,8 @@
     "tbl102:0"
    ],
    "jp": "サクラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A275C",
@@ -820,8 +820,8 @@
     "tbl102:46"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2764",
@@ -833,8 +833,8 @@
     "tbl102:47"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A276C",
@@ -846,8 +846,8 @@
     "tbl102:48"
    ],
    "jp": "密偵衆{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Spies{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2774",
@@ -859,8 +859,8 @@
     "tbl102:95"
    ],
    "jp": "カイル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kyle{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A277C",
@@ -872,8 +872,8 @@
     "tbl102:36"
    ],
    "jp": "竜の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Dragon Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2788",
@@ -885,8 +885,8 @@
     "tbl102:93"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2794",
@@ -898,8 +898,8 @@
     "tbl102:39"
    ],
    "jp": "翼竜巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wyvern Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27A0",
@@ -911,8 +911,8 @@
     "tbl102:40"
    ],
    "jp": "声の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Voice Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27AC",
@@ -924,8 +924,8 @@
     "tbl102:84"
    ],
    "jp": "浅黄笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo Asagi{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27B8",
@@ -937,8 +937,8 @@
     "tbl102:57"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27C4",
@@ -950,8 +950,8 @@
     "tbl102:83"
    ],
    "jp": "浅黄笙悟{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Shogo Asagi{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27D0",
@@ -963,8 +963,8 @@
     "tbl102:96"
    ],
    "jp": "グロサム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Grosam{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27DC",
@@ -976,8 +976,8 @@
     "tbl102:44"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27E8",
@@ -989,8 +989,8 @@
     "tbl102:42"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A27F4",
@@ -1021,8 +1021,8 @@
     "tbl102:37"
    ],
    "jp": "甲殻巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Carapace Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A280C",
@@ -1034,8 +1034,8 @@
     "tbl102:33"
    ],
    "jp": "災の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Calamity Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2818",
@@ -1064,8 +1064,8 @@
     "tbl102:35"
    ],
    "jp": "中華巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "China Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2830",
@@ -1077,8 +1077,8 @@
     "tbl102:88"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A283C",
@@ -1090,8 +1090,8 @@
     "tbl102:43"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2848",
@@ -1103,8 +1103,8 @@
     "tbl102:34"
    ],
    "jp": "水の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Water Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2854",
@@ -1116,8 +1116,8 @@
     "tbl102:90"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2860",
@@ -1131,8 +1131,8 @@
     "code:072184"
    ],
    "jp": "さんから{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "-san:{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A286C",
@@ -1144,8 +1144,8 @@
     "tbl102:38"
    ],
    "jp": "風の巧断{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wind Kudan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2878",
@@ -1157,8 +1157,8 @@
     "tbl102:91"
    ],
    "jp": "ブルガル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Bulgal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2884",
@@ -1170,8 +1170,8 @@
     "tbl102:89"
    ],
    "jp": "タンバル{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Tambal{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2890",
@@ -1183,8 +1183,8 @@
     "tbl102:51"
    ],
    "jp": "町の勇士{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Town Hero{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A289C",
@@ -1196,8 +1196,8 @@
     "tbl102:92"
    ],
    "jp": "キィシム{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kiishim{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28A8",
@@ -1209,8 +1209,8 @@
     "tbl102:29"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28B4",
@@ -1222,8 +1222,8 @@
     "tbl102:9"
    ],
    "jp": "遺跡調査員{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Researcher{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28C0",
@@ -1235,8 +1235,8 @@
     "tbl102:15"
    ],
    "jp": "次元の魔女{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Witch{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28CC",
@@ -1248,8 +1248,8 @@
     "tbl102:85"
    ],
    "jp": "海老原蟹夫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio Ebihara{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28D8",
@@ -1261,8 +1261,8 @@
     "tbl102:86"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28E4",
@@ -1274,8 +1274,8 @@
     "tbl102:30"
    ],
    "jp": "蟹夫の手下{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Kanio's Lackey{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28F0",
@@ -1287,8 +1287,8 @@
     "tbl102:32"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A28FC",
@@ -1300,8 +1300,8 @@
     "tbl102:87"
    ],
    "jp": "プリメーラ{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Primera{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2908",
@@ -1313,8 +1313,8 @@
     "tbl102:41"
    ],
    "jp": "チュニャン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chun Hyang{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2914",
@@ -1326,8 +1326,8 @@
     "tbl102:45"
    ],
    "jp": "チェニャン{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Chenyan{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2920",
@@ -1339,8 +1339,8 @@
     "tbl102:50"
    ],
    "jp": "おやじさん{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pops{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A292C",
@@ -1352,8 +1352,8 @@
     "tbl102:8"
    ],
    "jp": "サクラの父{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sakura's Dad{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2938",
@@ -1365,8 +1365,8 @@
     "tbl102:58"
    ],
    "jp": "エメロード姫{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Emeraude-hime{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2948",
@@ -1378,8 +1378,8 @@
     "tbl102:19"
    ],
    "jp": "モコナ（白）{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "White Mokona{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2958",
@@ -1391,8 +1391,8 @@
     "tbl102:20"
    ],
    "jp": "モコナ（黒）{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Black Mokona{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2968",
@@ -1404,8 +1404,8 @@
     "code:073794"
    ],
    "jp": "トレード開始{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Start Trade{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2978",
@@ -1417,8 +1417,8 @@
     "code:072190"
    ],
    "jp": "受けますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Accept?{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2988",
@@ -1430,8 +1430,8 @@
     "code:071BC4"
    ],
    "jp": "を行います。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " will begin.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2998",
@@ -1443,8 +1443,8 @@
     "wtable:2"
    ],
    "jp": "ヘルプカード{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Help Card{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A29A8",
@@ -1456,8 +1456,8 @@
     "code:071BDC"
    ],
    "jp": "を断りました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " declined.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A29B8",
@@ -1469,8 +1469,8 @@
     "wtable:1"
    ],
    "jp": "カードトレード{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Card Trade{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A29C8",
@@ -1482,8 +1482,8 @@
     "code:071BD4"
    ],
    "jp": "を断られました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " was declined.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A29DC",
@@ -1495,8 +1495,8 @@
     "code:0713EC"
    ],
    "jp": "を終了しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " has ended.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A29F0",
@@ -1508,8 +1508,8 @@
     "code:0723F0"
    ],
    "jp": "を申し込みました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " requested.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A04",
@@ -1521,8 +1521,8 @@
     "code:077FF0"
    ],
    "jp": "送信が終了しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Transfer complete.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A1C",
@@ -1538,8 +1538,8 @@
     "code:077FBC"
    ],
    "jp": "もう一度やりますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Play again?{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A34",
@@ -1551,8 +1551,8 @@
     "code:077F80"
    ],
    "jp": "のカードを取得した。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "'s card obtained.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A4C",
@@ -1564,8 +1564,8 @@
     "code:0692C8"
    ],
    "jp": "ルームを見つけたの！{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Mokona found a room!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A64",
@@ -1577,8 +1577,8 @@
     "code:0688F8"
    ],
    "jp": "ルームを探してるよ。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Looking for a room!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A7C",
@@ -1590,8 +1590,8 @@
     "code:0692D4"
    ],
    "jp": "通信を断られました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Connection was refused.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2A94",
@@ -1603,8 +1603,8 @@
     "code:071DE0"
    ],
    "jp": "続けて対戦しますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Battle again?{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2AAC",
@@ -1616,8 +1616,8 @@
     "code:0692B0"
    ],
    "jp": "参加者を見つけたの。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Found a player!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2AC4",
@@ -1629,8 +1629,8 @@
     "code:0692B4"
    ],
    "jp": "通信相手を選んでね。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Pick a partner!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2ADC",
@@ -1642,8 +1642,8 @@
     "code:07218C"
    ],
    "jp": "を申し込まれました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": " request received.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2AF4",
@@ -1655,8 +1655,8 @@
     "code:06E530"
    ],
    "jp": "データを送信します。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sending data.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B0C",
@@ -1668,8 +1668,8 @@
     "code:06EF14"
    ],
    "jp": "送信を拒否されました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Transfer was refused.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B24",
@@ -1681,8 +1681,8 @@
     "code:06EF18"
    ],
    "jp": "ヘルプに成功しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Help succeeded.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B3C",
@@ -1694,8 +1694,8 @@
     "code:06E4FC"
    ],
    "jp": "ヘルプに失敗しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Help failed.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B54",
@@ -1709,8 +1709,8 @@
     "code:077FB8"
    ],
    "jp": "セーブに失敗しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Save failed.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B6C",
@@ -1722,8 +1722,8 @@
     "code:0692DC"
    ],
    "jp": "接続できませんでした。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Could not connect.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B84",
@@ -1735,8 +1735,8 @@
     "code:06889C"
    ],
    "jp": "現在通信は出来ません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Wireless is unavailable now.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2B9C",
@@ -1750,8 +1750,8 @@
     "code:06C6EC"
    ],
    "jp": "通信が切断されました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Connection lost.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2BB4",
@@ -1763,8 +1763,8 @@
     "code:0688F0"
    ],
    "jp": "参加者を募集してるよ。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Looking for players!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2BCC",
@@ -1776,8 +1776,8 @@
     "code:06E4E4"
    ],
    "jp": "データ受信しています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Receiving data...{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2BE4",
@@ -1789,8 +1789,8 @@
     "code:0737A4"
    ],
    "jp": "トレードに失敗しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trade failed.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C00",
@@ -1802,8 +1802,8 @@
     "code:0737C0"
    ],
    "jp": "トレードに成功しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Trade succeeded.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C1C",
@@ -1815,8 +1815,8 @@
     "code:07106C"
    ],
    "jp": "しばらくお待ちください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please wait a moment.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C38",
@@ -1828,8 +1828,8 @@
     "code:06C6FC"
    ],
    "jp": "相手がデッキ編集中です。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent is editing their deck.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C54",
@@ -1841,8 +1841,8 @@
     "code:0713F0"
    ],
    "jp": "メニュー画面に戻ります。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Returning to the menu.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C70",
@@ -1854,8 +1854,8 @@
     "code:0723F4"
    ],
    "jp": "そのままお待ちください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please hold on.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2C8C",
@@ -1867,8 +1867,8 @@
     "code:07377C"
    ],
    "jp": "相手がカードを選択中です。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent is choosing a card.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2CA8",
@@ -1880,8 +1880,8 @@
     "code:073CC4"
    ],
    "jp": "相手の決定を待っています。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Waiting for opponent's choice.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2CC4",
@@ -1893,8 +1893,8 @@
     "code:077FDC"
    ],
    "jp": "カードデータを送信中です。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Sending card data...{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2CE0",
@@ -1910,8 +1910,8 @@
     "code:077F8C"
    ],
    "jp": "画面をタッチしてください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please touch the screen.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2CFC",
@@ -1923,8 +1923,8 @@
     "code:068850"
    ],
    "jp": "メニューを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please choose from the menu.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2D18",
@@ -1938,8 +1938,8 @@
     "code:06CCE0"
    ],
    "jp": "メニューを選んでください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Please choose from the menu.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2D34",
@@ -1951,8 +1951,8 @@
     "code:077F98"
    ],
    "jp": "これ以上カードが持てません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You can't hold any more cards.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2D54",
@@ -1964,8 +1964,8 @@
     "code:0692CC"
    ],
    "jp": "通信相手の操作を待ってるの。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Waiting for the other player!{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2D74",
@@ -1977,8 +1977,8 @@
     "code:06EF08"
    ],
    "jp": "2人であげる事はできません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You can't both give at once.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2D94",
@@ -1990,8 +1990,8 @@
     "code:06EF04"
    ],
    "jp": "2人でもらう事はできません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "You can't both receive at once.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2F94",
@@ -2003,8 +2003,8 @@
     "code:0737D4"
    ],
    "jp": "相手にトレードを拒否されました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent refused the trade.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2FB8",
@@ -2016,8 +2016,8 @@
     "code:077F9C"
    ],
    "jp": "いらないカードを捨ててください。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Discard cards you don't need.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A2FDC",
@@ -2029,8 +2029,8 @@
     "code:077FD4"
    ],
    "jp": "通信相手がセーブに失敗しました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Partner's save failed.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A3000",
@@ -2042,8 +2042,8 @@
     "code:06C6D8"
    ],
    "jp": "相手にセーブデータがありません。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent has no save data.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A3024",
@@ -2055,8 +2055,8 @@
     "code:06FB58"
    ],
    "jp": "相手がヘルプカードを選択中です。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Opponent is picking a Help Card.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A3048",
@@ -2070,8 +2070,8 @@
     "code:070790"
    ],
    "jp": "ヘルプカードデータをあげますか？{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "Give Help Card data?{end}",
+   "status": "done"
   },
   {
    "id": "f2_1A306C",
@@ -2083,8 +2083,8 @@
     "code:06EF10"
    ],
    "jp": "データ受け取りを拒否されました。{end}",
-   "en": "",
-   "status": "untranslated"
+   "en": "They refused to receive data.{end}",
+   "status": "done"
   },
   {
    "id": "f2_1AA3AC",
