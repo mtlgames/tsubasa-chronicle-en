@@ -3,3 +3,4 @@
 One line each: the reference file it belongs in, then the fact.
 
 - SKILL.md Step 0 / doctor.py: doctor fails "instructions" on any `$SKILL` mention in AGENTS.md, even prose (`` `$SKILL` = the directory... ``); the template's own line 3 trips it. Write `$(python tools/skill.py)` everywhere.
+- references/platform-nds.md / ndsrom.py: on NitroSDK 2.01 ROMs (e.g. Tsubasa Chronicle ATBJ), `ndsrom.save()` leaves `0xFF` in the 5 inter-section alignment gaps (after ARM9, ARM7, FNT, FAT, ICON) where the retail dump has `0x00`; zeroing those 5 gaps yields a byte-exact identity rebuild.
