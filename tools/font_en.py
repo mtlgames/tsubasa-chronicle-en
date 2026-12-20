@@ -375,30 +375,44 @@ class DigraphAllocator:
         return bytes(bank), total_glyphs
 
 
-F2_ASCII_6X12_OFF = 0x0E7C5C
 F2_DIGRAPH_BASE = 0x0222  # right after the 546 original Font 2 glyphs (0x0000..0x0221)
 F2_MAX_GLYPH = 0x0FFF
 
+# 5px-wide MIT variants of the four 6px-wide glyphs so every Font 2 6x12 half-cell keeps col 5 blank (1px gap).
+_F2_NARROW_5: Dict[str, List[str]] = {
+    "M": [".....", "#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#", "#...#", "#...#", ".....", "....."],
+    "W": [".....", "#...#", "#...#", "#...#", "#...#", "#.#.#", "#.#.#", "##.##", "#...#", ".....", "....."],
+    "m": [".....", ".....", ".....", "##.#.", "#.#.#", "#.#.#", "#.#.#", "#.#.#", "#...#", ".....", "....."],
+    "w": [".....", ".....", ".....", "#...#", "#...#", "#.#.#", "#.#.#", "##.##", "#...#", ".....", "....."],
+}
+
 
 class Font2DigraphAllocator:
-    """Packs pairs of built-in 6x12 1bpp ASCII glyphs (ARM9 0x0E7C5C) into 12x12 1bpp Font 2 glyphs."""
+    """Packs pairs of MIT 6x12 1bpp ASCII glyphs (from GLYPHS) into 12x12 1bpp Font 2 glyphs (18 B each)."""
 
-    def __init__(self, orig_arm9: bytes) -> None:
-        self._arm9 = orig_arm9
+    def __init__(self, orig_arm9: Optional[bytes] = None) -> None:
+        self._arm9 = orig_arm9  # kept optional for caller compatibility; zero retail pixels are copied
         self.pair_to_id: Dict[str, int] = {}
         self.id_to_pair: Dict[int, str] = {}
 
-    def _unpack_6x12(self, ch: str) -> List[List[int]]:
+    def _render_6x12(self, ch: str) -> List[List[int]]:
         o = ord(ch)
         if not (0x20 <= o <= 0x7E):
             raise ValueError(f"Unencodable Font 2 ASCII char {ch!r}")
-        raw = self._arm9[F2_ASCII_6X12_OFF + (o - 0x20) * 9 : F2_ASCII_6X12_OFF + (o - 0x1F) * 9]
-        bits = [(b >> i) & 1 for b in raw for i in range(8)]
-        return [bits[r * 6 : (r + 1) * 6] for r in range(12)]
+        rows = _F2_NARROW_5.get(ch, GLYPHS[ch])
+        w = len(rows[0])
+        assert w <= 5, f"Font 2 char {ch!r} wider than 5px"
+        x0 = (5 - w) // 2
+        grid = [[0] * 6 for _ in range(12)]
+        for ry, row in enumerate(rows):
+            for rx, px in enumerate(row):
+                if px == "#":
+                    grid[ry + 1][x0 + rx] = 1
+        return grid
 
     def _pack_pair_12x12(self, pair: str) -> bytes:
-        r1 = self._unpack_6x12(pair[0])
-        r2 = self._unpack_6x12(pair[1])
+        r1 = self._render_6x12(pair[0])
+        r2 = self._render_6x12(pair[1])
         bits = [bit for a, b in zip(r1, r2) for bit in (a + b)]
         assert len(bits) == 144
         out = bytearray(18)

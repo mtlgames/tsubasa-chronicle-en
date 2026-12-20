@@ -1,4 +1,4 @@
-"""check.py: the one-command check (pre-commit hook runs it): every test, then batches.py check once script/ exists."""
+"""check.py: the one-command check (pre-commit hook runs it): every test, then batches.py lint once script/ exists."""
 import subprocess
 import sys
 from pathlib import Path
@@ -17,9 +17,9 @@ def main():
         r = run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "tests"])
         rc |= r if r != 5 else 0  # 5 = no tests collected
     if (ROOT / "script").is_dir():
-        rc |= run([sys.executable, "-X", "utf8", "tools/batches.py", "check"])
+        rc |= run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"])
     sys.exit(1 if rc else 0)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

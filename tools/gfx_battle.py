@@ -185,7 +185,7 @@ TABS = {
 }
 CREAM = {
     "obj_283": "Please choose a card", "obj_284": "Next", "obj_285": "No discards",
-    "obj_286": "No deck", "obj_289": "Overtime!",
+    "obj_286": "No deck", "obj_287": "WIN!!", "obj_288": "LOSE...", "obj_289": "Overtime!",
 }
 
 

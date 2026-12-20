@@ -376,10 +376,12 @@ def build_rom(
                     target_text = entry["jp"]
 
             if target_text is None:
-                if bank.startswith("f1_") and F1_POOL_LO <= ptr_off < F1_POOL_HI:
-                    f1_reserved.append((ptr_off, ptr_off + orig_len))
-                elif bank == "f2_wireless" and F2_POOL_LO <= ptr_off < F2_POOL_HI:
-                    f2_reserved.append((ptr_off, ptr_off + orig_len))
+                # Only reserve entries that still have live pointer slots (skip 0-slot BAD_SLOTS suffix targets)
+                if groups.valid_slots(entry):
+                    if bank.startswith("f1_") and F1_POOL_LO <= ptr_off < F1_POOL_HI:
+                        f1_reserved.append((ptr_off, ptr_off + orig_len))
+                    elif bank == "f2_wireless" and F2_POOL_LO <= ptr_off < F2_POOL_HI:
+                        f2_reserved.append((ptr_off, ptr_off + orig_len))
                 continue
 
             if bank.startswith("f1_"):
@@ -388,6 +390,12 @@ def build_rom(
                     raw = struct.pack("<4H", 0x000B, 0x000B, 0x0000, 0xFFFF)
                 else:
                     raw = alloc.encode_f1(target_text)
+                    if eid == "f1_15B924" and not marker:
+                        # 0x02062E9C loops 0..13 (cmp r0, #0x0E) without checking 0xFFFF!
+                        glyphs = len(raw) // 2 - 1
+                        assert glyphs == 14, (
+                            f"f1_15B924 (ending_line) must encode to exactly 14 glyphs for 0x02062E9C, got {glyphs}"
+                        )
                 encoded_f1.append((entry, raw, bank))
             elif bank == "f2_wireless":
                 term = 0xFF9D if entry["jp"].endswith("{end_alt}") else 0xFFFF

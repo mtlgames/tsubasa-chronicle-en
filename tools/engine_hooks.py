@@ -1,15 +1,18 @@
 """engine_hooks.py: ARM9 engine hooks and resident NitroSDK autoload builder for Tsubasa Chronicle (NDS).
 
-Installs a 3rd NitroSDK autoload block at RESIDENT_BASE (0x02375880) containing:
+Installs a 3rd NitroSDK autoload block at RESIDENT_BASE (0x023A8000) containing:
   1. Extended Font 1 VRAM cache hooks (4,096 extra chunks 0x8D59..0x9D58 = 5,346 total Font 1 glyphs;
      8 KiB main + 8 KiB sub extension tables zeroed in autoload BSS and initialized to -1 on cache clear).
-  2. Font 1 single-char +7 px advance hooks for sub/main/boot string drawers and dialogue/choices
-     (so odd-length digraph strings and concatenations have zero half-cell gap), plus safe >= 0xE0 dialogue wrap.
-  3. Font 2 6x12 halfwidth ASCII hooks for both 0x02066B00 (u16 codes 0x0420..0x047E) and
-     0x02066B64 (null-terminated ASCII bytes 0x20..0x7E) using the game's built-in 0x020671C0 renderer.
+  2. Font 1 single-char +7 px advance hooks for sub/main/boot string drawers, dialogue/choices, and
+     direct-glyph battle/level-up banners (so odd-length digraph strings and concatenations have zero
+     half-cell gap), safe >= 0xE0 dialogue wrap, and pre-control-code auto-wrap suppression in
+     0x020148E0 / 0x02014A88 (preventing double-wrap before {nl}/{nl2}).
+  3. Font 2 12x12 digraph hooks for 0x02066B00 (u16 codes 0x0222..0x0FFF), 0x02066B64 (0x7F-tagged
+     Shift-JIS strings redirected to 0x02066B00), and 0x02067388 (18-byte 1bpp digraph bank in the
+     resident autoload block).
   4. Real-hardware-safe DCache clean + ICache invalidate in dead BLZ code (0x02000920) called from
-     do_autoload's return (0x02000A08) so resident code at 0x02375880 is visible to ICache on real NDS.
-  5. Optional overflow string pool placed right after the hook code inside the resident autoload block.
+     do_autoload's return (0x02000A08) so resident code at 0x023A8000 is visible to ICache on real NDS.
+  5. Optional overflow string pool placed right after the hook code and Font 2 bank inside the resident block.
 
 Assembles with keystone (named labels only) and verifies every assembled block with capstone.
 """
@@ -51,9 +54,38 @@ ADDR_SUB_CACHE_EVICT = 0x0201648C
 ADDR_SUB_CACHE_CLEAR = 0x020166C4
 ADDR_SUB_CACHE_CLEAR_TAIL = 0x0201675C
 
+ADDR_STR_SUB_WRAP = 0x02014908
+ADDR_STR_MAIN_WRAP = 0x02014AB0
 ADDR_STR_SUB_ADV = 0x02014A40
 ADDR_STR_MAIN_ADV = 0x02014BE8
 ADDR_STR_BOOT_ADV = 0x02016C18
+ADDR_DRAW_GLYPH_SUB = 0x02014C30
+ADDR_DRAW_GLYPH_MAIN = 0x02014DE0
+
+# Direct-glyph battle/level-up banner sites converted from +14 px full-cell to +7 px half-cell stepping
+BANNER_PITCH_R0_SITES = (
+    0x0203F20C, 0x0203F31C, 0x0203F3D8,
+    0x0205F378, 0x0205F414, 0x0205F4C4,
+    0x020602C0, 0x0206035C, 0x0206040C, 0x020604C4,
+    0x020605E0, 0x0206069C, 0x0206076C, 0x02060844,
+    0x02060AAC, 0x02060BAC, 0x02060C68, 0x02060D80,
+)
+BANNER_PITCH_R2_SITES = (0x0203F298, 0x02060B28, 0x02060CF0)
+BANNER_NUM_ADV_SITES = (
+    (0x0203F2D4, "r4", 0xE0840000),  # add r0, r4, r0 -> add r0, r4, r0, lsl #1
+    (0x02060B64, "r5", 0xE0850000),  # add r0, r5, r0 -> add r0, r5, r0, lsl #1
+    (0x02060D38, "r5", 0xE0850000),  # add r0, r5, r0 -> add r0, r5, r0, lsl #1
+)
+ADDR_BANNER_HP_MUL = 0x02060CF4  # smulbb r2, r4, r2 -> smulbb r2, r5, r2 (use col counter r5)
+BANNER_DRAW_MAIN_R4_SITES = (0x0203F25C, 0x0203F36C, 0x0203F434)
+BANNER_DRAW_SUB_R5_SITES = (
+    0x0205F3B8, 0x0205F458, 0x0205F510,
+    0x02060300, 0x020603A0, 0x02060458, 0x02060510,
+)
+BANNER_DRAW_MAIN_R5_SITES = (
+    0x02060640, 0x02060700, 0x020607D8, 0x020608B0,
+    0x02060AFC, 0x02060BFC, 0x02060CC4, 0x02060DDC,
+)
 
 ADDR_DLG_ADV = 0x0200E07C
 ADDR_DLG_WRAP = 0x0200E0A8
@@ -82,6 +114,8 @@ EXPECTED_ORIG: Dict[int, int] = {
     ADDR_SUB_CACHE_SET: 0xE18200B1,     # strh r0, [r2, r1]
     ADDR_SUB_CACHE_EVICT: 0xE18120B0,   # strh r2, [r1, r0]
     ADDR_SUB_CACHE_CLEAR: 0xEB000024,   # bl #0x201675c
+    ADDR_STR_SUB_WRAP: 0xE59D0044,      # ldr r0, [sp, #0x44]
+    ADDR_STR_MAIN_WRAP: 0xE59D0044,     # ldr r0, [sp, #0x44]
     ADDR_STR_SUB_ADV: 0xE285000E,       # add r0, r5, #0xe
     ADDR_STR_MAIN_ADV: 0xE285000E,      # add r0, r5, #0xe
     ADDR_STR_BOOT_ADV: 0xE285000E,      # add r0, r5, #0xe
@@ -91,6 +125,29 @@ EXPECTED_ORIG: Dict[int, int] = {
     ADDR_F2_U16_CMP: 0xE3540E23,        # cmp r4, #0x230
     ADDR_F2_SJIS_LD: 0xE1D000D0,        # ldrsb r0, [r0]
     ADDR_F2_GLYPH_LD: 0xE7D00001,       # ldrb r0, [r0, r1]
+    # Direct-glyph battle/level-up banner sites
+    **{a: 0xE3A0000E for a in BANNER_PITCH_R0_SITES},
+    **{a: 0xE3A0200E for a in BANNER_PITCH_R2_SITES},
+    **{a: w for a, _, w in BANNER_NUM_ADV_SITES},
+    ADDR_BANNER_HP_MUL: 0xE1620284,     # smulbb r2, r4, r2
+    0x0203F25C: 0xEBFF56DF,             # bl #0x2014de0
+    0x0203F36C: 0xEBFF569B,             # bl #0x2014de0
+    0x0203F434: 0xEBFF5669,             # bl #0x2014de0
+    0x0205F3B8: 0xEBFED61C,             # bl #0x2014c30
+    0x0205F458: 0xEBFED5F4,             # bl #0x2014c30
+    0x0205F510: 0xEBFED5C6,             # bl #0x2014c30
+    0x02060300: 0xEBFED24A,             # bl #0x2014c30
+    0x020603A0: 0xEBFED222,             # bl #0x2014c30
+    0x02060458: 0xEBFED1F4,             # bl #0x2014c30
+    0x02060510: 0xEBFED1C6,             # bl #0x2014c30
+    0x02060640: 0xEBFED1E6,             # bl #0x2014de0
+    0x02060700: 0xEBFED1B6,             # bl #0x2014de0
+    0x020607D8: 0xEBFED180,             # bl #0x2014de0
+    0x020608B0: 0xEBFED14A,             # bl #0x2014de0
+    0x02060AFC: 0xEBFED0B7,             # bl #0x2014de0
+    0x02060BFC: 0xEBFED077,             # bl #0x2014de0
+    0x02060CC4: 0xEBFED045,             # bl #0x2014de0
+    0x02060DDC: 0xEBFECFFF,             # bl #0x2014de0
 }
 
 
@@ -253,7 +310,49 @@ def assemble_hook_blob(ext_main_addr: int, ext_sub_addr: int, f2_bank_addr: int)
         buf.extend(encode_arm_branch(RESIDENT_BASE + len(buf), tail_addr, link=False))
         buf.extend(struct.pack("<2I", ext_addr, ext_addr + EXT_TABLE_BYTES))
 
-    # ---- 2. Font 1 single-char +7px advance & safe dialogue wrap ----
+    # ---- 2. Font 1 single-char +7px advance, safe wrap, and direct-glyph banner helpers ----
+    # str_wrap_check: replaces `ldr r0, [sp, #0x44]` at 0x02014908 / 0x02014AB0.
+    # Suppresses auto-wrap when the next halfword is a control code (>= 0x8000, e.g. {nl}, {color}, {end}),
+    # so an exact-width line before {nl} never double-wraps. Clobbers r0, r1 (both dead at the call sites).
+    emit_fn(
+        "str_wrap_check",
+        """
+        ldr r0, [sp, #0x44]
+        cmp r0, #0
+        bxeq lr
+        lsl r1, r4, #1
+        ldrh r1, [r6, r1]
+        cmp r1, #0x8000
+        movhs r0, #0
+        bx lr
+        """,
+    )
+
+    # banner_draw_*: tail-call wrappers for direct-glyph battle/level-up loops converted to 7px half-cells.
+    # Single-char glyphs 0x000C..0x007F let caller add +1 (+7px); digraphs/spaces/digits add +1 here (+14px total).
+    for tag, reg, draw_fn in (
+        ("banner_draw_main_r4", "r4", ADDR_DRAW_GLYPH_MAIN),
+        ("banner_draw_sub_r5", "r5", ADDR_DRAW_GLYPH_SUB),
+        ("banner_draw_main_r5", "r5", ADDR_DRAW_GLYPH_MAIN),
+    ):
+        fn_addr = RESIDENT_BASE + len(buf)
+        syms[tag] = fn_addr
+        part = _asm(
+            f"""
+            cmp r2, #0x0C
+            blo add_extra
+            cmp r2, #0x7F
+            bls tail_call
+            add_extra:
+            add {reg}, {reg}, #1
+            tail_call:
+            """,
+            fn_addr,
+        )
+        assert len(part) == 20
+        buf.extend(part)
+        buf.extend(encode_arm_branch(RESIDENT_BASE + len(buf), draw_fn, link=False))
+
     # f1_advance_str: inputs r6=str_ptr, r4=idx, r5=cur_x; returns r0=next_x; clobbers r0, r1
     emit_fn(
         "f1_advance_str",
@@ -453,6 +552,8 @@ def install_engine_hooks(
         (ADDR_SUB_CACHE_SET, syms["sub_cache_set"], True, "hook:sub_cache_set"),
         (ADDR_SUB_CACHE_EVICT, syms["sub_cache_evict"], True, "hook:sub_cache_evict"),
         (ADDR_SUB_CACHE_CLEAR, syms["sub_cache_clear"], True, "hook:sub_cache_clear"),
+        (ADDR_STR_SUB_WRAP, syms["str_wrap_check"], True, "hook:str_sub_wrap"),
+        (ADDR_STR_MAIN_WRAP, syms["str_wrap_check"], True, "hook:str_main_wrap"),
         (ADDR_STR_SUB_ADV, syms["f1_advance_str"], True, "hook:str_sub_adv"),
         (ADDR_STR_MAIN_ADV, syms["f1_advance_str"], True, "hook:str_main_adv"),
         (ADDR_STR_BOOT_ADV, syms["f1_advance_str"], True, "hook:str_boot_adv"),
@@ -461,11 +562,22 @@ def install_engine_hooks(
         (ADDR_CHOICE_ADV, syms["f1_advance_dlg"], True, "hook:choice_adv"),
         (ADDR_F2_SJIS_LD, syms["f2_sjis"], False, "hook:f2_sjis"),
         (ADDR_F2_GLYPH_LD, syms["f2_glyph_byte"], True, "hook:f2_glyph_byte"),
+        *[(a, syms["banner_draw_main_r4"], True, f"hook:banner_main_r4_{a:X}") for a in BANNER_DRAW_MAIN_R4_SITES],
+        *[(a, syms["banner_draw_sub_r5"], True, f"hook:banner_sub_r5_{a:X}") for a in BANNER_DRAW_SUB_R5_SITES],
+        *[(a, syms["banner_draw_main_r5"], True, f"hook:banner_main_r5_{a:X}") for a in BANNER_DRAW_MAIN_R5_SITES],
     ]
     for src, dst, is_bl, label in patches:
         verify_no_swallowed_branch(orig_arm9, src, 4)
         put(arm9, src - BASE, encode_arm_branch(src, dst, link=is_bl), label)
-    # Raise Font 2 max glyph_id clamp from 0x230 to 0xFFF (`cmp r4, #0x1000` -> 0xE3540B04? Wait: 0x0FF0 or 0x1000: `cmp r4, #0x1000` = rot 20 imm 0x01 -> 0xE3540A01)
+    # Direct-glyph battle/level-up banner pitch (14px -> 7px half-cells) and digit-count advance (*2)
+    for addr in BANNER_PITCH_R0_SITES:
+        put(arm9, addr - BASE, _asm("mov r0, #7", addr), f"hook:banner_pitch7_r0_{addr:X}")
+    for addr in BANNER_PITCH_R2_SITES:
+        put(arm9, addr - BASE, _asm("mov r2, #7", addr), f"hook:banner_pitch7_r2_{addr:X}")
+    for addr, reg, _ in BANNER_NUM_ADV_SITES:
+        put(arm9, addr - BASE, _asm(f"add r0, {reg}, r0, lsl #1", addr), f"hook:banner_num2x_{addr:X}")
+    put(arm9, ADDR_BANNER_HP_MUL - BASE, _asm("smulbb r2, r5, r2", ADDR_BANNER_HP_MUL), "hook:banner_hp_col_r5")
+    # Raise Font 2 max glyph_id clamp from 0x230 to 0x1000 (`cmp r4, #0x1000`)
     put(arm9, ADDR_F2_U16_CMP - BASE, _asm("cmp r4, #0x1000", ADDR_F2_U16_CMP), "hook:f2_max_glyph")
 
     # 3. Lower OS_GetInitArenaHi(MAIN) literal at 0x020890C0 from 0x023E0000 to RESIDENT_BASE

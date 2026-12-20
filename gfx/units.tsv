@@ -72,6 +72,8 @@ obj_283	obj	283	battle	カードを選択してください
 obj_284	obj	284	battle	次へ
 obj_285	obj	285	battle	捨て札がありません
 obj_286	obj	286	battle	デッキがありません
+obj_287	obj	287	battle	WIN！！
+obj_288	obj	288	battle	LOSE。。。
 obj_289	obj	289	battle	延長戦に入ります！
 obj_295	obj	295	battle	バトル開始
 obj_296	obj	296	battle	バトル開始

@@ -1378,7 +1378,7 @@
     "tbl122:18"
    ],
    "jp": "攻撃力が1上昇する証。{end}",
-   "en": "A mark that raises{nl}attack by 1.{end}",
+   "en": "Mark that raises{nl}attack by 1.{end}",
    "status": "done"
   },
   {
@@ -1391,7 +1391,7 @@
     "tbl122:19"
    ],
    "jp": "攻撃力が3上昇する証。{end}",
-   "en": "A mark that raises{nl}attack by 3.{end}",
+   "en": "Mark that raises{nl}attack by 3.{end}",
    "status": "done"
   },
   {
@@ -1404,7 +1404,7 @@
     "tbl122:20"
    ],
    "jp": "攻撃力が5上昇する証。{end}",
-   "en": "A mark that raises{nl}attack by 5.{end}",
+   "en": "Mark that raises{nl}attack by 5.{end}",
    "status": "done"
   },
   {
@@ -1417,7 +1417,7 @@
     "tbl122:21"
    ],
    "jp": "防御力が1上昇する証。{end}",
-   "en": "A mark that raises{nl}defense by 1.{end}",
+   "en": "Mark that raises{nl}defense by 1.{end}",
    "status": "done"
   },
   {
@@ -1430,7 +1430,7 @@
     "tbl122:22"
    ],
    "jp": "防御力が3上昇する証。{end}",
-   "en": "A mark that raises{nl}defense by 3.{end}",
+   "en": "Mark that raises{nl}defense by 3.{end}",
    "status": "done"
   },
   {
@@ -1443,7 +1443,7 @@
     "tbl122:23"
    ],
    "jp": "防御力が5上昇する証。{end}",
-   "en": "A mark that raises{nl}defense by 5.{end}",
+   "en": "Mark that raises{nl}defense by 5.{end}",
    "status": "done"
   },
   {
@@ -1456,7 +1456,7 @@
     "tbl122:24"
    ],
    "jp": "攻撃力、防御力がそれぞれ10上昇する。{end}",
-   "en": "Attack and defense{nl}each rise by 10.{end}",
+   "en": "Raises attack and{nl}defense by 10.{end}",
    "status": "done"
   },
   {
@@ -1482,7 +1482,7 @@
     "tbl122:34"
    ],
    "jp": "対象のカードの属性を「パー」に変更する書。{end}",
-   "en": "A book that turns{nl}the target card's{nl}type into \"Paper\".{end}",
+   "en": "A book that turns{nl}the target card's{nl}type into{nl}\"Paper\".{end}",
    "status": "done"
   },
   {
@@ -1547,7 +1547,7 @@
     "tbl122:29"
    ],
    "jp": "HPが最大値まで回復する薬。どんな怪我でもすぐに治してしまう。{end}",
-   "en": "Fully restores HP.{nl}Heals any wound{nl}in an instant.{end}",
+   "en": "Restores full HP.{nl}Heals any wound{nl}in an instant.{end}",
    "status": "done"
   },
   {
@@ -1560,7 +1560,7 @@
     "tbl122:30"
    ],
    "jp": "最大HPが20上昇する雫。めったに手に入らない貴重なアイテム。{end}",
-   "en": "A drop that raises{nl}max HP by 20. A{nl}precious item that{nl}is rarely found.{end}",
+   "en": "Drop that raises{nl}max HP by 20. A{nl}precious, rarely{nl}found item.{end}",
    "status": "done"
   },
   {
@@ -1586,7 +1586,7 @@
     "tbl122:35"
    ],
    "jp": "クロウ国特産のリンゴ。食べるとHPを25回復する。とても美味しそうだ。{end}",
-   "en": "An apple, a Clow{nl}Country specialty.{nl}Restores 25 HP.{nl}Looks delicious!{end}",
+   "en": "A Clow Country{nl}specialty apple.{nl}Restores 25 HP.{nl}Looks delicious!{end}",
    "status": "done"
   }
  ]

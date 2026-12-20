@@ -30,10 +30,10 @@ f2_sjis_prompt	none	30	work/qa/boxes/wireless_menu.png	Wireless confirmation pro
 gallery_bgm	none	22	work/qa/boxes/camp_gallery_bgm.png	Gallery BGM list row; same gold bar as gallery_char -> 22 cells (154 px)
 gallery_cat	none	20	work/qa/boxes/shop_card.png	Gallery Shop category row (with icon); same width as camp menu row -> 20 cells (140 px)
 gallery_char	none	22	work/qa/boxes/camp_gallery_char.png	Gallery Character list row (no icon); ruler fits 22 cells (154 px), char 23 crosses border
-item_desc	self	18	work/qa/boxes/camp_items.png	Top-screen item description beside sword icon; auto-wraps at 18 cells (x=0x68..0xE0 = 126 px); pre-wrap EN <=18
+item_desc	self	17	work/qa/boxes/camp_items.png	Top-screen item description beside sword icon; auto-wraps at 18 cells (x=0x68..0xE0 = 126 px); pre-wrap EN <=17 to avoid double-wrap before {nl}
 item_name	none	17	work/qa/boxes/camp_items.png	Item list row (Camp & Shop); ruler cell 18 touches quantity digit -> max 17 cells (119 px)
 map_name	none	12	work/qa/boxes/camp_menu.png	Bottom-left location box (centered, 84 px interior); ruler fits 12 cells (JP max 12)
-menu_desc	self	28	work/qa/boxes/title_newgame_warn.png	Multi-line camp/config/gallery description box (x=0x20..0xE0); auto-wraps at 28 cells; pre-wrap EN <=28
+menu_desc	self	27	work/qa/boxes/title_newgame_warn.png	Multi-line camp/config/gallery description box (x=0x20..0xE0); auto-wraps at 28 cells; pre-wrap EN <=27 to avoid double-wrap before {nl}
 menu_header	none	12	work/qa/boxes/camp_menu.png	Camp/shop labels shown in both menu row (20) and bottom-left box (12); takes smaller budget = 12 cells
-popup_msg	self	28	work/qa/boxes/title_newgame_warn.png	Multi-line warning/save popup (x=0x20..0xE0); auto-wraps at 28 cells (196 px); pre-wrap EN <=28
+popup_msg	self	27	work/qa/boxes/title_newgame_warn.png	Multi-line warning/save popup (x=0x20..0xE0); auto-wraps at 28 cells (196 px); pre-wrap EN <=27 to avoid double-wrap before {nl}
 ui_prompt	none	28	work/qa/boxes/shop_item.png	1-line top gold prompt bar (Shop / Battle Pre / Title); auto-wraps onto border at 29 -> max 28 cells

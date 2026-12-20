@@ -96,7 +96,7 @@ def test_english_rom_build_romdiff_and_allowed_ranges(orig_bytes, built_english)
     assert stats["f1_inserted"] == 5648
     assert stats["f2_inserted"] == 155
     assert stats["sjis_inserted"] == 5
-    assert stats["gfx_applied"] == 257
+    assert stats["gfx_applied"] == 259
     assert stats["total_f1_glyphs"] <= 1250 + engine_hooks.EXT_CHUNK_COUNT
     assert stats["f2_digraphs_allocated"] <= 0x1000 - 0x0222
     assert stats["resident_end"] <= engine_hooks.MAIN_ARENA_HI
@@ -229,6 +229,57 @@ def test_zero_reachable_japanese_in_built_rom(orig_bytes, built_english):
                 assert 0x0222 <= v <= max_f2_glyph, f"{eid}: non-EN tagged SJIS glyph 0x{v:04X}"
 
     assert checked == stats["repointed_slots"] == 5850
+
+
+def test_ending_line_exact_14_glyphs():
+    """0x02062E9C draws f1_15B924 for 0..13 (cmp r0, #0x0E) without checking 0xFFFF."""
+    scripts = insert.load_all_scripts()
+    entry = next(e for e in scripts["f1_literals"] if e["id"] == "f1_15B924")
+    raw = font_en.DigraphAllocator().encode_f1(entry["en"])
+    assert len(raw) // 2 - 1 == 14, f"f1_15B924 encodes to {len(raw)//2 - 1} glyphs, expected 14"
+
+
+def test_relocated_strings_leave_no_reader_behind(orig_bytes, built_english):
+    """Every 4-aligned word in orig_arm9 code and data tables pointing into the relocated text pools
+    must be repointed in slots.tsv, in groups.BAD_SLOTS (or known u16 data pair), or an excluded entry."""
+    _, _, _, slots_path, _ = built_english
+    orig_arm9 = bytes(ndspy.rom.NintendoDSRom(orig_bytes).arm9)
+    BASE = engine_hooks.BASE
+
+    repointed_slots = {int(line.split("\t")[0], 16) for line in slots_path.read_text(encoding="utf-8").splitlines()}
+    scripts = insert.load_all_scripts()
+    excluded_ptrs = {
+        int(e["ptr"], 16)
+        for b, es in scripts.items()
+        for e in es
+        if groups.classify_entry(b, e) is None and groups.valid_slots(e)
+    }
+    # Non-pointer u16 table pair (400, 536) == 0x02180190 in battle/effect struct data (same pair as BAD_SLOT 0x198C98)
+    non_ptr_data = set(groups.BAD_SLOTS) | {0x1AFEDC}
+    sjis_live = {BASE + o for o in (0x1AA114, 0x1AA36C, 0x1AA38C, 0x1B5CA0, 0x1B5CD8)}
+
+    def in_relocated_pool(w: int) -> bool:
+        if w & 1:
+            return False  # F1/F2 strings are 2-byte aligned u16 arrays
+        if BASE + insert.F1_POOL_LO <= w < BASE + insert.F1_POOL_HI:
+            return True
+        if BASE + insert.F2_POOL_LO <= w < BASE + insert.F2_POOL_HI:
+            if BASE + 0x1A27F4 <= w < BASE + 0x1A283C:
+                return False
+            if BASE + insert.F2_NON_TEXT[0] <= w < BASE + insert.F2_NON_TEXT[1]:
+                return False
+            return True
+        return w in sjis_live
+
+    missed = []
+    for lo, hi in ((0, 0x9DAD4), (0x184C74, len(orig_arm9))):
+        for off in range(lo, hi - 3, 4):
+            if insert.F2_POOL_LO <= off < insert.F2_POOL_HI:
+                continue
+            w = struct.unpack_from("<I", orig_arm9, off)[0]
+            if in_relocated_pool(w) and off not in repointed_slots and off not in non_ptr_data and w not in excluded_ptrs:
+                missed.append((f"0x{off:06X}", f"0x{w:08X}"))
+    assert not missed, f"Un-repointed ARM9 readers into relocated text pools: {missed[:10]}"
 
 
 def test_boxes_width_gate_on_english(tmp_path):

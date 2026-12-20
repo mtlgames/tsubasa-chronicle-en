@@ -113,6 +113,9 @@ def write_doc(path, doc):
 
 ANNOTATED = ("box", "max", "_bank")  # set from tools/groups.py + docs/boxes.tsv on load, never written back
 LINES = {"dialogue": 2, "ability_desc": 2, "menu_desc": 2, "item_desc": 4, "popup_msg": 7}  # lines per page
+# Auto-wrap edge (cells) in self-wrapping drawers (0x020148E0 / 0x02014A88 / 0x0200E0A8): a line at or past this
+# width immediately before {nl}/{nl2} double-wraps in the unhooked engine and skips a row.
+SELF_WRAP_EDGE = {"item_desc": 18, "popup_msg": 28, "menu_desc": 28, "ability_desc": 28, "dialogue": 32}
 OPT_MAX = 20  # choice_opt bar, docs/boxes.tsv
 _BOXES = None
 
@@ -192,6 +195,14 @@ def width_problems(entry, en):
                     out.append(f"choice line over the {limit} limit: {TOKEN.sub('', part)!r}")
     elif entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         out.append(f"over the {entry['max']} limit")
+    if box in SELF_WRAP_EDGE:
+        edge = SELF_WRAP_EDGE[box]
+        raw_parts = re.split(r"\{nl2?\}", en)
+        for raw in raw_parts[:-1]:
+            plain = TOKEN.sub("", raw)
+            if width(plain, entry) >= edge:
+                out.append(f"line before {{nl}} hits self-wrap edge ({width(plain, entry)} >= {edge}): {plain!r}")
+                break
     if box in LINES:
         for page in en.split("{page}"):
             n = len([x for x in lines(page) if x.strip()])
@@ -700,6 +711,8 @@ def _selftest():
     assert problems(c, "Do it{eff_on}?{nl}{opt_begin:0000}Pay the price right now{opt_end:D400}{eff_off}{end}", [])
     f2 = {"jp": "闘{end}", "box": "f2_card_name", "max": 14, "_bank": "f2_wireless"}
     assert problems(f2, "Fight…{end}", []) == ["Font 2 text: ASCII only"]
+    it = {"jp": "攻撃力が1上昇する証。{end}", "box": "item_desc", "max": 18, "_bank": "f1_secondary"}
+    assert any("self-wrap edge" in p for p in problems(it, "A mark that raises{nl}attack by 1.{end}", []))
     assert needs_english({"jp": "」{end}", "box": "ui_prompt"}) and not needs_english({"jp": "闘{end}", "box": None})
     print("selftest ok")
 

@@ -76,7 +76,9 @@ Each sprite `obj_NNN` is defined by an OAM descriptor in ARM9 `0x09DAD4..0x0C331
 | `obj_284` | `次へ` | Next strip |
 | `obj_285` | `捨て札がありません` | No discard pile strip |
 | `obj_286` | `デッキがありません` | No deck strip |
-| `obj_289` | `延長戦に入ります！` | Entering overtime strip (`obj_287`=`WIN！！`, `obj_288`=`LOSE。。。` already EN; check fullwidth punctuation) |
+| `obj_287` | `WIN！！` | Battle win banner (fullwidth `！！` -> ASCII `WIN!!`) |
+| `obj_288` | `LOSE。。。` | Battle lose banner (ideographic `。。。` -> ASCII `LOSE...`) |
+| `obj_289` | `延長戦に入ります！` | Entering overtime strip |
 | `obj_295`, `obj_296` | `バトル開始` | Start Battle button (2 states) |
 | `obj_297`, `obj_298` | `デッキ編集` | Edit Deck button (2 states) |
 | `obj_303`, `obj_304` | `編集終了` | Finish Editing button (2 states) |
