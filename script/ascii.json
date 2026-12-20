@@ -1,0 +1,46 @@
+{
+ "group": "ascii",
+ "description": "ASCII literals (already English / debug)",
+ "table": "tbl/ascii.tbl",
+ "entries": [
+  {
+   "id": "ascii_1A256C",
+   "ptr": "0x021A256C",
+   "slots": [
+    "0x06A324"
+   ],
+   "sources": [
+    "ascii:06A324"
+   ],
+   "jp": "Level{end}",
+   "en": "Level{end}",
+   "status": "keep"
+  },
+  {
+   "id": "ascii_1A2574",
+   "ptr": "0x021A2574",
+   "slots": [
+    "0x06A328"
+   ],
+   "sources": [
+    "ascii:06A328"
+   ],
+   "jp": "HP   {end}",
+   "en": "HP   {end}",
+   "status": "keep"
+  },
+  {
+   "id": "ascii_1B5CBC",
+   "ptr": "0x021B5CBC",
+   "slots": [
+    "0x07C6FC"
+   ],
+   "sources": [
+    "ascii:07C6FC"
+   ],
+   "jp": "*VRAM OVER!  file size0x{end}",
+   "en": "*VRAM OVER!  file size0x{end}",
+   "status": "keep"
+  }
+ ]
+}

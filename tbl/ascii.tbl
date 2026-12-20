@@ -1,0 +1,23 @@
+# ASCII null-terminated literals (Level, HP, debug Flash Player message)
+00={end}
+20=\s
+21=!
+2A=*
+30=0
+41=A
+45=E
+48=H
+4C=L
+4D=M
+4F=O
+50=P
+52=R
+56=V
+65=e
+66=f
+69=i
+6C=l
+73=s
+76=v
+78=x
+7A=z

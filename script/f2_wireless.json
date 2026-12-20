@@ -1,0 +1,2103 @@
+{
+ "group": "f2_wireless",
+ "description": "Font 2 wireless/card-trade strings (u16 glyph indices)",
+ "table": "tbl/jp_f2.tbl",
+ "entries": [
+  {
+   "id": "f2_1A257C",
+   "ptr": "0x021A257C",
+   "slots": [
+    "0x1AC5C8"
+   ],
+   "sources": [
+    "tbl102:55"
+   ],
+   "jp": "闘{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2580",
+   "ptr": "0x021A2580",
+   "slots": [
+    "0x1AC550"
+   ],
+   "sources": [
+    "tbl102:25"
+   ],
+   "jp": "闘{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2584",
+   "ptr": "0x021A2584",
+   "slots": [
+    "0x1AC624"
+   ],
+   "sources": [
+    "tbl102:78"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A258C",
+   "ptr": "0x021A258C",
+   "slots": [
+    "0x1AC52C"
+   ],
+   "sources": [
+    "tbl102:16"
+   ],
+   "jp": "小狼{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2594",
+   "ptr": "0x021A2594",
+   "slots": [
+    "0x1AC604"
+   ],
+   "sources": [
+    "tbl102:70"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A259C",
+   "ptr": "0x021A259C",
+   "slots": [
+    "0x1AC4FC"
+   ],
+   "sources": [
+    "tbl102:4"
+   ],
+   "jp": "雪兎{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25A4",
+   "ptr": "0x021A25A4",
+   "slots": [
+    "0x1AC54C"
+   ],
+   "sources": [
+    "tbl102:24"
+   ],
+   "jp": "空汰{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25AC",
+   "ptr": "0x021A25AC",
+   "slots": [
+    "0x1AC618"
+   ],
+   "sources": [
+    "tbl102:75"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25B4",
+   "ptr": "0x021A25B4",
+   "slots": [
+    "0x1AC4F0",
+    "0x1AC670",
+    "0x1AC674",
+    "0x1AC678",
+    "0x1AC67C",
+    "0x1AC680"
+   ],
+   "sources": [
+    "tbl102:1",
+    "tbl102:97",
+    "tbl102:98",
+    "tbl102:99",
+    "tbl102:100",
+    "tbl102:101"
+   ],
+   "jp": "小狼{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25BC",
+   "ptr": "0x021A25BC",
+   "slots": [
+    "0x1AC5E0"
+   ],
+   "sources": [
+    "tbl102:61"
+   ],
+   "jp": "店主{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25C4",
+   "ptr": "0x021A25C4",
+   "slots": [
+    "0x1AC524"
+   ],
+   "sources": [
+    "tbl102:14"
+   ],
+   "jp": "蘇摩{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25CC",
+   "ptr": "0x021A25CC",
+   "slots": [
+    "0x1AA130"
+   ],
+   "sources": [
+    "wtable:0"
+   ],
+   "jp": "対戦{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25D4",
+   "ptr": "0x021A25D4",
+   "slots": [
+    "0x1AC558"
+   ],
+   "sources": [
+    "tbl102:27"
+   ],
+   "jp": "蟹夫{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25DC",
+   "ptr": "0x021A25DC",
+   "slots": [
+    "0x1AC514"
+   ],
+   "sources": [
+    "tbl102:10"
+   ],
+   "jp": "国民{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25E4",
+   "ptr": "0x021A25E4",
+   "slots": [
+    "0x1AC630"
+   ],
+   "sources": [
+    "tbl102:81"
+   ],
+   "jp": "チィ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25EC",
+   "ptr": "0x021A25EC",
+   "slots": [
+    "0x1AC628"
+   ],
+   "sources": [
+    "tbl102:79"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25F4",
+   "ptr": "0x021A25F4",
+   "slots": [
+    "0x06FB60"
+   ],
+   "sources": [
+    "code:06FB60"
+   ],
+   "jp": "自分{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A25FC",
+   "ptr": "0x021A25FC",
+   "slots": [
+    "0x06FB5C"
+   ],
+   "sources": [
+    "code:06FB5C"
+   ],
+   "jp": "相手{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2604",
+   "ptr": "0x021A2604",
+   "slots": [
+    "0x1AC508"
+   ],
+   "sources": [
+    "tbl102:7"
+   ],
+   "jp": "藤隆{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A260C",
+   "ptr": "0x021A260C",
+   "slots": [
+    "0x1AC634"
+   ],
+   "sources": [
+    "tbl102:82"
+   ],
+   "jp": "チィ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2614",
+   "ptr": "0x021A2614",
+   "slots": [
+    "0x1AC55C"
+   ],
+   "sources": [
+    "tbl102:28"
+   ],
+   "jp": "正義{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A261C",
+   "ptr": "0x021A261C",
+   "slots": [
+    "0x1AC548"
+   ],
+   "sources": [
+    "tbl102:23"
+   ],
+   "jp": "小狼{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2624",
+   "ptr": "0x021A2624",
+   "slots": [
+    "0x1AC608"
+   ],
+   "sources": [
+    "tbl102:71"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A262C",
+   "ptr": "0x021A262C",
+   "slots": [
+    "0x1AC614"
+   ],
+   "sources": [
+    "tbl102:74"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2634",
+   "ptr": "0x021A2634",
+   "slots": [
+    "0x1AC5C4"
+   ],
+   "sources": [
+    "tbl102:54"
+   ],
+   "jp": "空汰{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A263C",
+   "ptr": "0x021A263C",
+   "slots": [
+    "0x1AC5F8"
+   ],
+   "sources": [
+    "tbl102:67"
+   ],
+   "jp": "星火{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2644",
+   "ptr": "0x021A2644",
+   "slots": [
+    "0x1AC5BC"
+   ],
+   "sources": [
+    "tbl102:52"
+   ],
+   "jp": "兵士{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A264C",
+   "ptr": "0x021A264C",
+   "slots": [
+    "0x1AC620"
+   ],
+   "sources": [
+    "tbl102:77"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2654",
+   "ptr": "0x021A2654",
+   "slots": [
+    "0x1AC5FC"
+   ],
+   "sources": [
+    "tbl102:68"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A265C",
+   "ptr": "0x021A265C",
+   "slots": [
+    "0x1AC530"
+   ],
+   "sources": [
+    "tbl102:17"
+   ],
+   "jp": "マル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2664",
+   "ptr": "0x021A2664",
+   "slots": [
+    "0x1AC5DC"
+   ],
+   "sources": [
+    "tbl102:60"
+   ],
+   "jp": "町長{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A266C",
+   "ptr": "0x021A266C",
+   "slots": [
+    "0x1AC544"
+   ],
+   "sources": [
+    "tbl102:22"
+   ],
+   "jp": "チィ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2674",
+   "ptr": "0x021A2674",
+   "slots": [
+    "0x1AC5C0"
+   ],
+   "sources": [
+    "tbl102:53"
+   ],
+   "jp": "怪物{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A267C",
+   "ptr": "0x021A267C",
+   "slots": [
+    "0x1AC62C"
+   ],
+   "sources": [
+    "tbl102:80"
+   ],
+   "jp": "桃矢{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2684",
+   "ptr": "0x021A2684",
+   "slots": [
+    "0x1AC5F4"
+   ],
+   "sources": [
+    "tbl102:66"
+   ],
+   "jp": "飛王{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A268C",
+   "ptr": "0x021A268C",
+   "slots": [
+    "0x1AC4F8"
+   ],
+   "sources": [
+    "tbl102:3"
+   ],
+   "jp": "桃矢{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2694",
+   "ptr": "0x021A2694",
+   "slots": [
+    "0x1AC5D8"
+   ],
+   "sources": [
+    "tbl102:59"
+   ],
+   "jp": "若者{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A269C",
+   "ptr": "0x021A269C",
+   "slots": [
+    "0x1AC61C"
+   ],
+   "sources": [
+    "tbl102:76"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26A4",
+   "ptr": "0x021A26A4",
+   "slots": [
+    "0x1AC5EC"
+   ],
+   "sources": [
+    "tbl102:64"
+   ],
+   "jp": "母親{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26AC",
+   "ptr": "0x021A26AC",
+   "slots": [
+    "0x1AC534"
+   ],
+   "sources": [
+    "tbl102:18"
+   ],
+   "jp": "モロ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26B4",
+   "ptr": "0x021A26B4",
+   "slots": [
+    "0x1AC610"
+   ],
+   "sources": [
+    "tbl102:73"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26BC",
+   "ptr": "0x021A26BC",
+   "slots": [
+    "0x1AC600"
+   ],
+   "sources": [
+    "tbl102:69"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26C4",
+   "ptr": "0x021A26C4",
+   "slots": [
+    "0x1AC520"
+   ],
+   "sources": [
+    "tbl102:13"
+   ],
+   "jp": "知世{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26CC",
+   "ptr": "0x021A26CC",
+   "slots": [
+    "0x1AC51C"
+   ],
+   "sources": [
+    "tbl102:12"
+   ],
+   "jp": "黒鋼{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26D4",
+   "ptr": "0x021A26D4",
+   "slots": [
+    "0x1AC60C"
+   ],
+   "sources": [
+    "tbl102:72"
+   ],
+   "jp": "店員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26DC",
+   "ptr": "0x021A26DC",
+   "slots": [
+    "0x1AC554"
+   ],
+   "sources": [
+    "tbl102:26"
+   ],
+   "jp": "笙悟{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26E4",
+   "ptr": "0x021A26E4",
+   "slots": [
+    "0x1AC5CC"
+   ],
+   "sources": [
+    "tbl102:56"
+   ],
+   "jp": "カイル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26EC",
+   "ptr": "0x021A26EC",
+   "slots": [
+    "0x1AC5F0"
+   ],
+   "sources": [
+    "tbl102:65"
+   ],
+   "jp": "町の人{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26F4",
+   "ptr": "0x021A26F4",
+   "slots": [
+    "0x071BBC",
+    "0x071DDC"
+   ],
+   "sources": [
+    "code:071BBC",
+    "code:071DDC"
+   ],
+   "jp": "さんと{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A26FC",
+   "ptr": "0x021A26FC",
+   "slots": [
+    "0x1AC500"
+   ],
+   "sources": [
+    "tbl102:5"
+   ],
+   "jp": "女主人{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2704",
+   "ptr": "0x021A2704",
+   "slots": [
+    "0x1AC664"
+   ],
+   "sources": [
+    "tbl102:94"
+   ],
+   "jp": "カイル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A270C",
+   "ptr": "0x021A270C",
+   "slots": [
+    "0x1AC504"
+   ],
+   "sources": [
+    "tbl102:6"
+   ],
+   "jp": "飛王兵{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2714",
+   "ptr": "0x021A2714",
+   "slots": [
+    "0x1AC5E4"
+   ],
+   "sources": [
+    "tbl102:62"
+   ],
+   "jp": "女の子{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A271C",
+   "ptr": "0x021A271C",
+   "slots": [
+    "0x1AC4F4"
+   ],
+   "sources": [
+    "tbl102:2"
+   ],
+   "jp": "サクラ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2724",
+   "ptr": "0x021A2724",
+   "slots": [
+    "0x1AC568"
+   ],
+   "sources": [
+    "tbl102:31"
+   ],
+   "jp": "親衛隊{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A272C",
+   "ptr": "0x021A272C",
+   "slots": [
+    "0x071BD8",
+    "0x0723E8"
+   ],
+   "sources": [
+    "code:071BD8",
+    "code:0723E8"
+   ],
+   "jp": "さんに{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2734",
+   "ptr": "0x021A2734",
+   "slots": [
+    "0x1AC5E8"
+   ],
+   "sources": [
+    "tbl102:63"
+   ],
+   "jp": "男の子{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A273C",
+   "ptr": "0x021A273C",
+   "slots": [
+    "0x1AC518"
+   ],
+   "sources": [
+    "tbl102:11"
+   ],
+   "jp": "警備兵{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2744",
+   "ptr": "0x021A2744",
+   "slots": [
+    "0x1AC540"
+   ],
+   "sources": [
+    "tbl102:21"
+   ],
+   "jp": "ファイ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A274C",
+   "ptr": "0x021A274C",
+   "slots": [
+    "0x1AC5B0"
+   ],
+   "sources": [
+    "tbl102:49"
+   ],
+   "jp": "秘術兵{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2754",
+   "ptr": "0x021A2754",
+   "slots": [
+    "0x1AC4EC"
+   ],
+   "sources": [
+    "tbl102:0"
+   ],
+   "jp": "サクラ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A275C",
+   "ptr": "0x021A275C",
+   "slots": [
+    "0x1AC5A4"
+   ],
+   "sources": [
+    "tbl102:46"
+   ],
+   "jp": "密偵衆{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2764",
+   "ptr": "0x021A2764",
+   "slots": [
+    "0x1AC5A8"
+   ],
+   "sources": [
+    "tbl102:47"
+   ],
+   "jp": "密偵衆{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A276C",
+   "ptr": "0x021A276C",
+   "slots": [
+    "0x1AC5AC"
+   ],
+   "sources": [
+    "tbl102:48"
+   ],
+   "jp": "密偵衆{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2774",
+   "ptr": "0x021A2774",
+   "slots": [
+    "0x1AC668"
+   ],
+   "sources": [
+    "tbl102:95"
+   ],
+   "jp": "カイル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A277C",
+   "ptr": "0x021A277C",
+   "slots": [
+    "0x1AC57C"
+   ],
+   "sources": [
+    "tbl102:36"
+   ],
+   "jp": "竜の巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2788",
+   "ptr": "0x021A2788",
+   "slots": [
+    "0x1AC660"
+   ],
+   "sources": [
+    "tbl102:93"
+   ],
+   "jp": "キィシム{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2794",
+   "ptr": "0x021A2794",
+   "slots": [
+    "0x1AC588"
+   ],
+   "sources": [
+    "tbl102:39"
+   ],
+   "jp": "翼竜巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27A0",
+   "ptr": "0x021A27A0",
+   "slots": [
+    "0x1AC58C"
+   ],
+   "sources": [
+    "tbl102:40"
+   ],
+   "jp": "声の巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27AC",
+   "ptr": "0x021A27AC",
+   "slots": [
+    "0x1AC63C"
+   ],
+   "sources": [
+    "tbl102:84"
+   ],
+   "jp": "浅黄笙悟{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27B8",
+   "ptr": "0x021A27B8",
+   "slots": [
+    "0x1AC5D0"
+   ],
+   "sources": [
+    "tbl102:57"
+   ],
+   "jp": "グロサム{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27C4",
+   "ptr": "0x021A27C4",
+   "slots": [
+    "0x1AC638"
+   ],
+   "sources": [
+    "tbl102:83"
+   ],
+   "jp": "浅黄笙悟{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27D0",
+   "ptr": "0x021A27D0",
+   "slots": [
+    "0x1AC66C"
+   ],
+   "sources": [
+    "tbl102:96"
+   ],
+   "jp": "グロサム{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27DC",
+   "ptr": "0x021A27DC",
+   "slots": [
+    "0x1AC59C"
+   ],
+   "sources": [
+    "tbl102:44"
+   ],
+   "jp": "キィシム{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27E8",
+   "ptr": "0x021A27E8",
+   "slots": [
+    "0x1AC594"
+   ],
+   "sources": [
+    "tbl102:42"
+   ],
+   "jp": "タンバル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A27F4",
+   "ptr": "0x021A27F4",
+   "slots": [
+    "0x068888",
+    "0x0695A8",
+    "0x06CD24",
+    "0x072580"
+   ],
+   "sources": [
+    "code:068888",
+    "code:0695A8",
+    "code:06CD24",
+    "code:072580"
+   ],
+   "jp": "＝　〜｜{end_alt}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2800",
+   "ptr": "0x021A2800",
+   "slots": [
+    "0x1AC580"
+   ],
+   "sources": [
+    "tbl102:37"
+   ],
+   "jp": "甲殻巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A280C",
+   "ptr": "0x021A280C",
+   "slots": [
+    "0x1AC570"
+   ],
+   "sources": [
+    "tbl102:33"
+   ],
+   "jp": "災の巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2818",
+   "ptr": "0x021A2818",
+   "slots": [
+    "0x068884",
+    "0x06CD0C",
+    "0x077F90"
+   ],
+   "sources": [
+    "code:068884",
+    "code:06CD0C",
+    "code:077F90"
+   ],
+   "jp": "＝　〜。{end_alt}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2824",
+   "ptr": "0x021A2824",
+   "slots": [
+    "0x1AC578"
+   ],
+   "sources": [
+    "tbl102:35"
+   ],
+   "jp": "中華巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2830",
+   "ptr": "0x021A2830",
+   "slots": [
+    "0x1AC64C"
+   ],
+   "sources": [
+    "tbl102:88"
+   ],
+   "jp": "タンバル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A283C",
+   "ptr": "0x021A283C",
+   "slots": [
+    "0x1AC598"
+   ],
+   "sources": [
+    "tbl102:43"
+   ],
+   "jp": "ブルガル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2848",
+   "ptr": "0x021A2848",
+   "slots": [
+    "0x1AC574"
+   ],
+   "sources": [
+    "tbl102:34"
+   ],
+   "jp": "水の巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2854",
+   "ptr": "0x021A2854",
+   "slots": [
+    "0x1AC654"
+   ],
+   "sources": [
+    "tbl102:90"
+   ],
+   "jp": "ブルガル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2860",
+   "ptr": "0x021A2860",
+   "slots": [
+    "0x071BD0",
+    "0x072184"
+   ],
+   "sources": [
+    "code:071BD0",
+    "code:072184"
+   ],
+   "jp": "さんから{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A286C",
+   "ptr": "0x021A286C",
+   "slots": [
+    "0x1AC584"
+   ],
+   "sources": [
+    "tbl102:38"
+   ],
+   "jp": "風の巧断{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2878",
+   "ptr": "0x021A2878",
+   "slots": [
+    "0x1AC658"
+   ],
+   "sources": [
+    "tbl102:91"
+   ],
+   "jp": "ブルガル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2884",
+   "ptr": "0x021A2884",
+   "slots": [
+    "0x1AC650"
+   ],
+   "sources": [
+    "tbl102:89"
+   ],
+   "jp": "タンバル{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2890",
+   "ptr": "0x021A2890",
+   "slots": [
+    "0x1AC5B8"
+   ],
+   "sources": [
+    "tbl102:51"
+   ],
+   "jp": "町の勇士{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A289C",
+   "ptr": "0x021A289C",
+   "slots": [
+    "0x1AC65C"
+   ],
+   "sources": [
+    "tbl102:92"
+   ],
+   "jp": "キィシム{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28A8",
+   "ptr": "0x021A28A8",
+   "slots": [
+    "0x1AC560"
+   ],
+   "sources": [
+    "tbl102:29"
+   ],
+   "jp": "蟹夫の手下{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28B4",
+   "ptr": "0x021A28B4",
+   "slots": [
+    "0x1AC510"
+   ],
+   "sources": [
+    "tbl102:9"
+   ],
+   "jp": "遺跡調査員{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28C0",
+   "ptr": "0x021A28C0",
+   "slots": [
+    "0x1AC528"
+   ],
+   "sources": [
+    "tbl102:15"
+   ],
+   "jp": "次元の魔女{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28CC",
+   "ptr": "0x021A28CC",
+   "slots": [
+    "0x1AC640"
+   ],
+   "sources": [
+    "tbl102:85"
+   ],
+   "jp": "海老原蟹夫{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28D8",
+   "ptr": "0x021A28D8",
+   "slots": [
+    "0x1AC644"
+   ],
+   "sources": [
+    "tbl102:86"
+   ],
+   "jp": "プリメーラ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28E4",
+   "ptr": "0x021A28E4",
+   "slots": [
+    "0x1AC564"
+   ],
+   "sources": [
+    "tbl102:30"
+   ],
+   "jp": "蟹夫の手下{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28F0",
+   "ptr": "0x021A28F0",
+   "slots": [
+    "0x1AC56C"
+   ],
+   "sources": [
+    "tbl102:32"
+   ],
+   "jp": "プリメーラ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A28FC",
+   "ptr": "0x021A28FC",
+   "slots": [
+    "0x1AC648"
+   ],
+   "sources": [
+    "tbl102:87"
+   ],
+   "jp": "プリメーラ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2908",
+   "ptr": "0x021A2908",
+   "slots": [
+    "0x1AC590"
+   ],
+   "sources": [
+    "tbl102:41"
+   ],
+   "jp": "チュニャン{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2914",
+   "ptr": "0x021A2914",
+   "slots": [
+    "0x1AC5A0"
+   ],
+   "sources": [
+    "tbl102:45"
+   ],
+   "jp": "チェニャン{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2920",
+   "ptr": "0x021A2920",
+   "slots": [
+    "0x1AC5B4"
+   ],
+   "sources": [
+    "tbl102:50"
+   ],
+   "jp": "おやじさん{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A292C",
+   "ptr": "0x021A292C",
+   "slots": [
+    "0x1AC50C"
+   ],
+   "sources": [
+    "tbl102:8"
+   ],
+   "jp": "サクラの父{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2938",
+   "ptr": "0x021A2938",
+   "slots": [
+    "0x1AC5D4"
+   ],
+   "sources": [
+    "tbl102:58"
+   ],
+   "jp": "エメロード姫{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2948",
+   "ptr": "0x021A2948",
+   "slots": [
+    "0x1AC538"
+   ],
+   "sources": [
+    "tbl102:19"
+   ],
+   "jp": "モコナ（白）{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2958",
+   "ptr": "0x021A2958",
+   "slots": [
+    "0x1AC53C"
+   ],
+   "sources": [
+    "tbl102:20"
+   ],
+   "jp": "モコナ（黒）{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2968",
+   "ptr": "0x021A2968",
+   "slots": [
+    "0x073794"
+   ],
+   "sources": [
+    "code:073794"
+   ],
+   "jp": "トレード開始{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2978",
+   "ptr": "0x021A2978",
+   "slots": [
+    "0x072190"
+   ],
+   "sources": [
+    "code:072190"
+   ],
+   "jp": "受けますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2988",
+   "ptr": "0x021A2988",
+   "slots": [
+    "0x071BC4"
+   ],
+   "sources": [
+    "code:071BC4"
+   ],
+   "jp": "を行います。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2998",
+   "ptr": "0x021A2998",
+   "slots": [
+    "0x1AA138"
+   ],
+   "sources": [
+    "wtable:2"
+   ],
+   "jp": "ヘルプカード{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A29A8",
+   "ptr": "0x021A29A8",
+   "slots": [
+    "0x071BDC"
+   ],
+   "sources": [
+    "code:071BDC"
+   ],
+   "jp": "を断りました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A29B8",
+   "ptr": "0x021A29B8",
+   "slots": [
+    "0x1AA134"
+   ],
+   "sources": [
+    "wtable:1"
+   ],
+   "jp": "カードトレード{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A29C8",
+   "ptr": "0x021A29C8",
+   "slots": [
+    "0x071BD4"
+   ],
+   "sources": [
+    "code:071BD4"
+   ],
+   "jp": "を断られました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A29DC",
+   "ptr": "0x021A29DC",
+   "slots": [
+    "0x0713EC"
+   ],
+   "sources": [
+    "code:0713EC"
+   ],
+   "jp": "を終了しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A29F0",
+   "ptr": "0x021A29F0",
+   "slots": [
+    "0x0723F0"
+   ],
+   "sources": [
+    "code:0723F0"
+   ],
+   "jp": "を申し込みました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A04",
+   "ptr": "0x021A2A04",
+   "slots": [
+    "0x077FF0"
+   ],
+   "sources": [
+    "code:077FF0"
+   ],
+   "jp": "送信が終了しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A1C",
+   "ptr": "0x021A2A1C",
+   "slots": [
+    "0x06E500",
+    "0x0737A8",
+    "0x077FBC"
+   ],
+   "sources": [
+    "code:06E500",
+    "code:0737A8",
+    "code:077FBC"
+   ],
+   "jp": "もう一度やりますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A34",
+   "ptr": "0x021A2A34",
+   "slots": [
+    "0x077F80"
+   ],
+   "sources": [
+    "code:077F80"
+   ],
+   "jp": "のカードを取得した。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A4C",
+   "ptr": "0x021A2A4C",
+   "slots": [
+    "0x0692C8"
+   ],
+   "sources": [
+    "code:0692C8"
+   ],
+   "jp": "ルームを見つけたの！{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A64",
+   "ptr": "0x021A2A64",
+   "slots": [
+    "0x0688F8"
+   ],
+   "sources": [
+    "code:0688F8"
+   ],
+   "jp": "ルームを探してるよ。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A7C",
+   "ptr": "0x021A2A7C",
+   "slots": [
+    "0x0692D4"
+   ],
+   "sources": [
+    "code:0692D4"
+   ],
+   "jp": "通信を断られました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2A94",
+   "ptr": "0x021A2A94",
+   "slots": [
+    "0x071DE0"
+   ],
+   "sources": [
+    "code:071DE0"
+   ],
+   "jp": "続けて対戦しますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2AAC",
+   "ptr": "0x021A2AAC",
+   "slots": [
+    "0x0692B0"
+   ],
+   "sources": [
+    "code:0692B0"
+   ],
+   "jp": "参加者を見つけたの。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2AC4",
+   "ptr": "0x021A2AC4",
+   "slots": [
+    "0x0692B4"
+   ],
+   "sources": [
+    "code:0692B4"
+   ],
+   "jp": "通信相手を選んでね。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2ADC",
+   "ptr": "0x021A2ADC",
+   "slots": [
+    "0x07218C"
+   ],
+   "sources": [
+    "code:07218C"
+   ],
+   "jp": "を申し込まれました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2AF4",
+   "ptr": "0x021A2AF4",
+   "slots": [
+    "0x06E530"
+   ],
+   "sources": [
+    "code:06E530"
+   ],
+   "jp": "データを送信します。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B0C",
+   "ptr": "0x021A2B0C",
+   "slots": [
+    "0x06EF14"
+   ],
+   "sources": [
+    "code:06EF14"
+   ],
+   "jp": "送信を拒否されました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B24",
+   "ptr": "0x021A2B24",
+   "slots": [
+    "0x06EF18"
+   ],
+   "sources": [
+    "code:06EF18"
+   ],
+   "jp": "ヘルプに成功しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B3C",
+   "ptr": "0x021A2B3C",
+   "slots": [
+    "0x06E4FC"
+   ],
+   "sources": [
+    "code:06E4FC"
+   ],
+   "jp": "ヘルプに失敗しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B54",
+   "ptr": "0x021A2B54",
+   "slots": [
+    "0x071078",
+    "0x077FB8"
+   ],
+   "sources": [
+    "code:071078",
+    "code:077FB8"
+   ],
+   "jp": "セーブに失敗しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B6C",
+   "ptr": "0x021A2B6C",
+   "slots": [
+    "0x0692DC"
+   ],
+   "sources": [
+    "code:0692DC"
+   ],
+   "jp": "接続できませんでした。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B84",
+   "ptr": "0x021A2B84",
+   "slots": [
+    "0x06889C"
+   ],
+   "sources": [
+    "code:06889C"
+   ],
+   "jp": "現在通信は出来ません。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2B9C",
+   "ptr": "0x021A2B9C",
+   "slots": [
+    "0x0692F0",
+    "0x06C6EC"
+   ],
+   "sources": [
+    "code:0692F0",
+    "code:06C6EC"
+   ],
+   "jp": "通信が切断されました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2BB4",
+   "ptr": "0x021A2BB4",
+   "slots": [
+    "0x0688F0"
+   ],
+   "sources": [
+    "code:0688F0"
+   ],
+   "jp": "参加者を募集してるよ。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2BCC",
+   "ptr": "0x021A2BCC",
+   "slots": [
+    "0x06E4E4"
+   ],
+   "sources": [
+    "code:06E4E4"
+   ],
+   "jp": "データ受信しています。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2BE4",
+   "ptr": "0x021A2BE4",
+   "slots": [
+    "0x0737A4"
+   ],
+   "sources": [
+    "code:0737A4"
+   ],
+   "jp": "トレードに失敗しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C00",
+   "ptr": "0x021A2C00",
+   "slots": [
+    "0x0737C0"
+   ],
+   "sources": [
+    "code:0737C0"
+   ],
+   "jp": "トレードに成功しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C1C",
+   "ptr": "0x021A2C1C",
+   "slots": [
+    "0x07106C"
+   ],
+   "sources": [
+    "code:07106C"
+   ],
+   "jp": "しばらくお待ちください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C38",
+   "ptr": "0x021A2C38",
+   "slots": [
+    "0x06C6FC"
+   ],
+   "sources": [
+    "code:06C6FC"
+   ],
+   "jp": "相手がデッキ編集中です。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C54",
+   "ptr": "0x021A2C54",
+   "slots": [
+    "0x0713F0"
+   ],
+   "sources": [
+    "code:0713F0"
+   ],
+   "jp": "メニュー画面に戻ります。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C70",
+   "ptr": "0x021A2C70",
+   "slots": [
+    "0x0723F4"
+   ],
+   "sources": [
+    "code:0723F4"
+   ],
+   "jp": "そのままお待ちください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2C8C",
+   "ptr": "0x021A2C8C",
+   "slots": [
+    "0x07377C"
+   ],
+   "sources": [
+    "code:07377C"
+   ],
+   "jp": "相手がカードを選択中です。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2CA8",
+   "ptr": "0x021A2CA8",
+   "slots": [
+    "0x073CC4"
+   ],
+   "sources": [
+    "code:073CC4"
+   ],
+   "jp": "相手の決定を待っています。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2CC4",
+   "ptr": "0x021A2CC4",
+   "slots": [
+    "0x077FDC"
+   ],
+   "sources": [
+    "code:077FDC"
+   ],
+   "jp": "カードデータを送信中です。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2CE0",
+   "ptr": "0x021A2CE0",
+   "slots": [
+    "0x0713F4",
+    "0x071BC8",
+    "0x077F8C"
+   ],
+   "sources": [
+    "code:0713F4",
+    "code:071BC8",
+    "code:077F8C"
+   ],
+   "jp": "画面をタッチしてください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2CFC",
+   "ptr": "0x021A2CFC",
+   "slots": [
+    "0x068850"
+   ],
+   "sources": [
+    "code:068850"
+   ],
+   "jp": "メニューを選んでください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2D18",
+   "ptr": "0x021A2D18",
+   "slots": [
+    "0x06C6E8",
+    "0x06CCE0"
+   ],
+   "sources": [
+    "code:06C6E8",
+    "code:06CCE0"
+   ],
+   "jp": "メニューを選んでください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2D34",
+   "ptr": "0x021A2D34",
+   "slots": [
+    "0x077F98"
+   ],
+   "sources": [
+    "code:077F98"
+   ],
+   "jp": "これ以上カードが持てません。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2D54",
+   "ptr": "0x021A2D54",
+   "slots": [
+    "0x0692CC"
+   ],
+   "sources": [
+    "code:0692CC"
+   ],
+   "jp": "通信相手の操作を待ってるの。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2D74",
+   "ptr": "0x021A2D74",
+   "slots": [
+    "0x06EF08"
+   ],
+   "sources": [
+    "code:06EF08"
+   ],
+   "jp": "2人であげる事はできません。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2D94",
+   "ptr": "0x021A2D94",
+   "slots": [
+    "0x06EF04"
+   ],
+   "sources": [
+    "code:06EF04"
+   ],
+   "jp": "2人でもらう事はできません。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2F94",
+   "ptr": "0x021A2F94",
+   "slots": [
+    "0x0737D4"
+   ],
+   "sources": [
+    "code:0737D4"
+   ],
+   "jp": "相手にトレードを拒否されました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2FB8",
+   "ptr": "0x021A2FB8",
+   "slots": [
+    "0x077F9C"
+   ],
+   "sources": [
+    "code:077F9C"
+   ],
+   "jp": "いらないカードを捨ててください。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A2FDC",
+   "ptr": "0x021A2FDC",
+   "slots": [
+    "0x077FD4"
+   ],
+   "sources": [
+    "code:077FD4"
+   ],
+   "jp": "通信相手がセーブに失敗しました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A3000",
+   "ptr": "0x021A3000",
+   "slots": [
+    "0x06C6D8"
+   ],
+   "sources": [
+    "code:06C6D8"
+   ],
+   "jp": "相手にセーブデータがありません。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A3024",
+   "ptr": "0x021A3024",
+   "slots": [
+    "0x06FB58"
+   ],
+   "sources": [
+    "code:06FB58"
+   ],
+   "jp": "相手がヘルプカードを選択中です。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A3048",
+   "ptr": "0x021A3048",
+   "slots": [
+    "0x06E524",
+    "0x070790"
+   ],
+   "sources": [
+    "code:06E524",
+    "code:070790"
+   ],
+   "jp": "ヘルプカードデータをあげますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1A306C",
+   "ptr": "0x021A306C",
+   "slots": [
+    "0x06EF10"
+   ],
+   "sources": [
+    "code:06EF10"
+   ],
+   "jp": "データ受け取りを拒否されました。{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f2_1AA3AC",
+   "ptr": "0x021AA3AC",
+   "slots": [
+    "0x074908"
+   ],
+   "sources": [
+    "code:074908"
+   ],
+   "jp": "；　　　{end}",
+   "en": "",
+   "status": "untranslated"
+  }
+ ]
+}

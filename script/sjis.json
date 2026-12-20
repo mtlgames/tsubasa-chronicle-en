@@ -1,0 +1,189 @@
+{
+ "group": "sjis",
+ "description": "Shift-JIS (CP932) live wireless/debug strings",
+ "table": "tbl/jp_sjis.tbl",
+ "entries": [
+  {
+   "id": "sjis_18B328",
+   "ptr": "0x0218B328",
+   "slots": [
+    "0x18B414"
+   ],
+   "sources": [
+    "sjis:18B414"
+   ],
+   "jp": "８　３３Ｄ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B334",
+   "ptr": "0x0218B334",
+   "slots": [
+    "0x18B3FC"
+   ],
+   "sources": [
+    "sjis:18B3FC"
+   ],
+   "jp": "２　９ＥＦ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B340",
+   "ptr": "0x0218B340",
+   "slots": [
+    "0x18B40C"
+   ],
+   "sources": [
+    "sjis:18B40C"
+   ],
+   "jp": "６　Ｂ７４{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B34C",
+   "ptr": "0x0218B34C",
+   "slots": [
+    "0x18B410"
+   ],
+   "sources": [
+    "sjis:18B410"
+   ],
+   "jp": "７　Ｄ９０{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B358",
+   "ptr": "0x0218B358",
+   "slots": [
+    "0x18B418"
+   ],
+   "sources": [
+    "sjis:18B418"
+   ],
+   "jp": "９　４０３{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B364",
+   "ptr": "0x0218B364",
+   "slots": [
+    "0x18B3F8"
+   ],
+   "sources": [
+    "sjis:18B3F8"
+   ],
+   "jp": "１　Ｄ９０{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B370",
+   "ptr": "0x0218B370",
+   "slots": [
+    "0x18B404"
+   ],
+   "sources": [
+    "sjis:18B404"
+   ],
+   "jp": "４　２４９Ｂ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B380",
+   "ptr": "0x0218B380",
+   "slots": [
+    "0x18B408"
+   ],
+   "sources": [
+    "sjis:18B408"
+   ],
+   "jp": "５　１Ｃ８Ｂ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_18B390",
+   "ptr": "0x0218B390",
+   "slots": [
+    "0x18B400"
+   ],
+   "sources": [
+    "sjis:18B400"
+   ],
+   "jp": "３　０５０９{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_1AA114",
+   "ptr": "0x021AA114",
+   "slots": [
+    "0x06E4D8"
+   ],
+   "sources": [
+    "sjis:06E4D8"
+   ],
+   "jp": "このデータをもらいますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_1AA36C",
+   "ptr": "0x021AA36C",
+   "slots": [
+    "0x07378C"
+   ],
+   "sources": [
+    "sjis:07378C"
+   ],
+   "jp": "このカードでトレードしますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_1AA38C",
+   "ptr": "0x021AA38C",
+   "slots": [
+    "0x073790"
+   ],
+   "sources": [
+    "sjis:073790"
+   ],
+   "jp": "このカードでトレードしますか？{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_1B5CA0",
+   "ptr": "0x021B5CA0",
+   "slots": [
+    "0x07C6F8"
+   ],
+   "sources": [
+    "sjis:07C6F8"
+   ],
+   "jp": "ＦＬＡＳＨ　ＰＬＡＹＥＲ{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "sjis_1B5CD8",
+   "ptr": "0x021B5CD8",
+   "slots": [
+    "0x07C700"
+   ],
+   "sources": [
+    "sjis:07C700"
+   ],
+   "jp": "れんぞく：{end}",
+   "en": "",
+   "status": "untranslated"
+  }
+ ]
+}

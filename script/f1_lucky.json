@@ -1,0 +1,189 @@
+{
+ "group": "f1_lucky",
+ "description": "Font 1 boot screen lucky colors/characters (tbl23[0..13])",
+ "table": "tbl/jp.tbl",
+ "entries": [
+  {
+   "id": "f1_151CB4",
+   "ptr": "0x02151CB4",
+   "slots": [
+    "0x18B3C8"
+   ],
+   "sources": [
+    "lucky:2"
+   ],
+   "jp": "{color:0600}黄{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_151CC0",
+   "ptr": "0x02151CC0",
+   "slots": [
+    "0x18B3CC"
+   ],
+   "sources": [
+    "lucky:3"
+   ],
+   "jp": "{color:0400}緑{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_152128",
+   "ptr": "0x02152128",
+   "slots": [
+    "0x18B3C4"
+   ],
+   "sources": [
+    "lucky:1"
+   ],
+   "jp": "{color:0100}青{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_1524C4",
+   "ptr": "0x021524C4",
+   "slots": [
+    "0x18B3D4"
+   ],
+   "sources": [
+    "lucky:5"
+   ],
+   "jp": "{color:0700}白{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_152500",
+   "ptr": "0x02152500",
+   "slots": [
+    "0x18B3C0"
+   ],
+   "sources": [
+    "lucky:0"
+   ],
+   "jp": "{color:0200}赤{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_152698",
+   "ptr": "0x02152698",
+   "slots": [
+    "0x18B3D8"
+   ],
+   "sources": [
+    "lucky:6"
+   ],
+   "jp": "{color:0000}黒{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_15279C",
+   "ptr": "0x0215279C",
+   "slots": [
+    "0x18B3DC"
+   ],
+   "sources": [
+    "lucky:7"
+   ],
+   "jp": "{color:0400}小娘{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_1528BC",
+   "ptr": "0x021528BC",
+   "slots": [
+    "0x18B3E4"
+   ],
+   "sources": [
+    "lucky:9"
+   ],
+   "jp": "{color:0400}知世{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_15295C",
+   "ptr": "0x0215295C",
+   "slots": [
+    "0x18B3F4"
+   ],
+   "sources": [
+    "lucky:13"
+   ],
+   "jp": "{color:0400}黒鋼{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_152DFC",
+   "ptr": "0x02152DFC",
+   "slots": [
+    "0x18B3E8"
+   ],
+   "sources": [
+    "lucky:10"
+   ],
+   "jp": "{color:0400}桃矢{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_15379C",
+   "ptr": "0x0215379C",
+   "slots": [
+    "0x18B3EC"
+   ],
+   "sources": [
+    "lucky:11"
+   ],
+   "jp": "{color:0400}サクラ{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_1537CC",
+   "ptr": "0x021537CC",
+   "slots": [
+    "0x18B3E0"
+   ],
+   "sources": [
+    "lucky:8"
+   ],
+   "jp": "{color:0400}ファイ{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_153FFC",
+   "ptr": "0x02153FFC",
+   "slots": [
+    "0x18B3D0"
+   ],
+   "sources": [
+    "lucky:4"
+   ],
+   "jp": "{color:0300}ピンク{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  },
+  {
+   "id": "f1_157604",
+   "ptr": "0x02157604",
+   "slots": [
+    "0x18B3F0"
+   ],
+   "sources": [
+    "lucky:12"
+   ],
+   "jp": "{color:0400}モコナ＝モドキ{color:0700}{end}",
+   "en": "",
+   "status": "untranslated"
+  }
+ ]
+}
