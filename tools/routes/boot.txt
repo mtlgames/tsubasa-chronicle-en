@@ -1,0 +1,4 @@
+# Cold boot to the title screen
+600 -
+4 start
+600 -
