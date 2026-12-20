@@ -67,5 +67,5 @@ The castle, the truth behind the disappearances, the feather, the ending.
 
 ## System and menus
 main: 0-238
-scripts: f1_literals.json f1_secondary.json f1_structs.json f1_lucky.json f2_wireless.json sjis.json
+scripts: f1_literals.json f1_secondary.json f1_structs.json f1_lucky.json f2_wireless.json sjis.json ascii.json
 Gallery names, BGM list, menus, items, cards, abilities, shops, save prompts, wireless play.

@@ -127,6 +127,13 @@ Not enforced by `check` (also common words): 正義 = Masayoshi (timid boy, Hans
 | 甲殻巧断 | Carapace Kudan | | | Shell Kudan |
 | 秘術兵 | Arcane Soldier | | | Sorcery Soldier |
 | 異空間 | Other Realm | | | |
+| 町の勇士 | Town Hero | | | Town Warrior |
+| 親衛隊 | Royal Guard | | Primera's fan bodyguards | Guard Squad |
+| アシュラ王 | King Ashura | | | |
+| 銀竜 | Ginryu | | Kurogane's sword | |
+| 秘術の鏡 | Mirror of Sorcery | | | |
+| 食べ物市場 | Food Market | | | |
+| ダブルアタック | Double Attack | | | |
 | 対価 | price | | what the Witch takes for a wish | payment, cost |
 | 羽根 | feather | | Sakura's memory feathers | plume |
 | 秘術 | sorcery | | | |

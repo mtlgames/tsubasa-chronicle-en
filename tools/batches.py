@@ -183,9 +183,12 @@ def width_problems(entry, en):
     box = entry.get("box")
     if box == "dialogue_choice":
         for raw in en.split(NEWLINE):
-            limit = OPT_MAX if "{opt_begin:" in raw else entry["max"]
-            if width(TOKEN.sub("", raw), entry) > limit:
-                out.append(f"choice line over the {limit} limit: {TOKEN.sub('', raw)!r}")
+            # text before {opt_begin:} is the question in the dialogue box; the option sits in a 20-cell bar
+            ask, sep, opt = raw.partition("{opt_begin:")
+            opt = sep + opt
+            for part, limit in ((ask, entry["max"]), (opt, OPT_MAX)):
+                if width(TOKEN.sub("", part), entry) > limit:
+                    out.append(f"choice line over the {limit} limit: {TOKEN.sub('', part)!r}")
     elif entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
         out.append(f"over the {entry['max']} limit")
     if box in LINES:
