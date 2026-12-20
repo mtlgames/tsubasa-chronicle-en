@@ -18,6 +18,7 @@ def main():
         rc |= r if r != 5 else 0  # 5 = no tests collected
     if (ROOT / "script").is_dir():
         rc |= run([sys.executable, "-X", "utf8", "tools/batches.py", "lint"])
+        rc |= run([sys.executable, "-X", "utf8", "tools/export_boxes.py"])  # release.py's boxes step reads it
     sys.exit(1 if rc else 0)
 
 
